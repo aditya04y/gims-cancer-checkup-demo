@@ -1,0 +1,402 @@
+{
+  "model": "gpt-4.1-2025-04-14",
+  "strategy": "section_cropped_few_shot_document_understanding",
+  "schema_path": "/Users/adityayadav/Downloads/soap_conversations_100/cancer_checkup_schema.json",
+  "total_schema_keys": 53,
+  "documents": [
+    {
+      "patient": "ManojKumar",
+      "exemplars": [
+        "Swarnima"
+      ],
+      "non_null_or_non_empty": 35,
+      "schema_errors": [],
+      "tokens": 18151
+    },
+    {
+      "patient": "Praveen",
+      "exemplars": [
+        "Swarnima",
+        "ManojKumar"
+      ],
+      "non_null_or_non_empty": 36,
+      "schema_errors": [],
+      "tokens": 25179
+    },
+    {
+      "patient": "Priyanshi",
+      "exemplars": [
+        "Swarnima",
+        "ManojKumar"
+      ],
+      "non_null_or_non_empty": 35,
+      "schema_errors": [],
+      "tokens": 25172
+    },
+    {
+      "patient": "Swarnima",
+      "exemplars": [
+        "ManojKumar"
+      ],
+      "non_null_or_non_empty": 37,
+      "schema_errors": [],
+      "tokens": 18199
+    },
+    {
+      "patient": "Uday",
+      "exemplars": [
+        "Swarnima",
+        "ManojKumar"
+      ],
+      "non_null_or_non_empty": 21,
+      "schema_errors": [],
+      "tokens": 25105
+    }
+  ],
+  "swarnima_unseen_vlm_vs_gold": {
+    "fields": 53,
+    "exact_match": 51,
+    "accuracy": 0.9623,
+    "non_null_gold": 37,
+    "non_null_correct": 35,
+    "mismatches": [
+      {
+        "field": "occupation",
+        "gold": "PGJR",
+        "pred": "PGR",
+        "match": false
+      },
+      {
+        "field": "foh_name",
+        "gold": "Raja Varshney",
+        "pred": "Raja Vaishrey",
+        "match": false
+      }
+    ],
+    "extra_keys": [],
+    "rows": [
+      {
+        "field": "form_id",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "cr_no",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "form_date",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "participant_code",
+        "gold": "Pt-2",
+        "pred": "Pt-2",
+        "match": true
+      },
+      {
+        "field": "name",
+        "gold": "Swarnima",
+        "pred": "Swarnima",
+        "match": true
+      },
+      {
+        "field": "age",
+        "gold": 30,
+        "pred": 30,
+        "match": true
+      },
+      {
+        "field": "dob",
+        "gold": "03/05/1995",
+        "pred": "03/05/1995",
+        "match": true
+      },
+      {
+        "field": "sex",
+        "gold": "F",
+        "pred": "F",
+        "match": true
+      },
+      {
+        "field": "education",
+        "gold": "MBBS",
+        "pred": "MBBS",
+        "match": true
+      },
+      {
+        "field": "occupation",
+        "gold": "PGJR",
+        "pred": "PGR",
+        "match": false
+      },
+      {
+        "field": "marital_status",
+        "gold": "Married",
+        "pred": "Married",
+        "match": true
+      },
+      {
+        "field": "address",
+        "gold": "Noida",
+        "pred": "Noida",
+        "match": true
+      },
+      {
+        "field": "self_mobile_no",
+        "gold": "9634551537",
+        "pred": "9634551537",
+        "match": true
+      },
+      {
+        "field": "foh_name",
+        "gold": "Raja Varshney",
+        "pred": "Raja Vaishrey",
+        "match": false
+      },
+      {
+        "field": "foh_mobile_no",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "monthly_fam_income",
+        "gold": 200000,
+        "pred": 200000,
+        "match": true
+      },
+      {
+        "field": "health_insurance",
+        "gold": "None",
+        "pred": "None",
+        "match": true
+      },
+      {
+        "field": "health_insurance_other",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "weight",
+        "gold": 64,
+        "pred": 64,
+        "match": true
+      },
+      {
+        "field": "height",
+        "gold": 157.5,
+        "pred": 157.5,
+        "match": true
+      },
+      {
+        "field": "bmi",
+        "gold": 25.8,
+        "pred": 25.8,
+        "match": true
+      },
+      {
+        "field": "pulse",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "rr",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "bp_systolic",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "bp_diastolic",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "past_medical_history",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "pmh_conditions",
+        "gold": [],
+        "pred": [],
+        "match": true
+      },
+      {
+        "field": "pmh_other_specify",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "pmh_duration",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "ever_screened_cancer",
+        "gold": "Y",
+        "pred": "Y",
+        "match": true
+      },
+      {
+        "field": "screened_cancer_types",
+        "gold": [
+          "Cervical"
+        ],
+        "pred": [
+          "Cervical"
+        ],
+        "match": true
+      },
+      {
+        "field": "family_history_cancer",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "family_history_specify",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "consume_tobacco_or_alcohol",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "tobacco_alcohol_duration",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "tobacco_use",
+        "gold": "No",
+        "pred": "No",
+        "match": true
+      },
+      {
+        "field": "tobacco_duration",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "physical_activity",
+        "gold": "Sedentary",
+        "pred": "Sedentary",
+        "match": true
+      },
+      {
+        "field": "alcohol_consumption",
+        "gold": "Never",
+        "pred": "Never",
+        "match": true
+      },
+      {
+        "field": "diet_pattern",
+        "gold": "Predominantly vegetarian",
+        "pred": "Predominantly vegetarian",
+        "match": true
+      },
+      {
+        "field": "frequent_fried_processed_food",
+        "gold": false,
+        "pred": false,
+        "match": true
+      },
+      {
+        "field": "fast_food_habit",
+        "gold": null,
+        "pred": null,
+        "match": true
+      },
+      {
+        "field": "unexplained_weight_loss",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "persistent_fever_fatigue",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "non_healing_ulcer",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "lump_or_swelling",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "persistent_pain",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "bleeding_any_site",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "known_chronic_illness",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "difficulty_opening_mouth",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "white_or_red_patch_mouth",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "mouth_ulcer_over_2_weeks",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      },
+      {
+        "field": "difficulty_chewing_swallowing",
+        "gold": "N",
+        "pred": "N",
+        "match": true
+      }
+    ]
+  }
+}

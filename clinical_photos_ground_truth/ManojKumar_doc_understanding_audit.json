@@ -1,0 +1,394 @@
+{
+  "patient": "ManojKumar",
+  "photo_file": "/Users/adityayadav/Downloads/soap_conversations_100/clinincal photos/ManojKumar.jpeg",
+  "model": "gpt-4.1-2025-04-14",
+  "strategy": "section_cropped_few_shot_document_understanding",
+  "few_shot_exemplars": [
+    "Swarnima"
+  ],
+  "usage": {
+    "by_band_tokens": {
+      "Band_1A_Header_Demographics": 5074,
+      "Band_1B_ClinAnthroIndicators": 4394,
+      "Band_2_History_RiskFactors": 4716,
+      "Band_3_Symptoms_OralCancer": 3967
+    },
+    "total_tokens": 18151
+  },
+  "schema_validation_errors": [],
+  "entities": {
+    "form_id": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "cr_no": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "form_date": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "participant_code": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "name": {
+      "raw_visual_text": "Manoj Kumar",
+      "extraction_type": "handwritten_text",
+      "value": "Manoj Kumar",
+      "confidence": 0.99
+    },
+    "age": {
+      "raw_visual_text": "36",
+      "extraction_type": "handwritten_text",
+      "value": 36,
+      "confidence": 0.99
+    },
+    "dob": {
+      "raw_visual_text": "20 05 1989",
+      "extraction_type": "handwritten_text",
+      "value": "20/05/1989",
+      "confidence": 0.99
+    },
+    "sex": {
+      "raw_visual_text": "M",
+      "extraction_type": "handwritten_text",
+      "value": "M",
+      "confidence": 0.99
+    },
+    "education": {
+      "raw_visual_text": "MSW",
+      "extraction_type": "handwritten_text",
+      "value": "MSW",
+      "confidence": 0.99
+    },
+    "occupation": {
+      "raw_visual_text": "MSW in Govt Medical",
+      "extraction_type": "handwritten_text",
+      "value": "MSW in Govt Medical",
+      "confidence": 0.99
+    },
+    "marital_status": {
+      "raw_visual_text": "Normal",
+      "extraction_type": "handwritten_text",
+      "value": null,
+      "confidence": 0.95
+    },
+    "address": {
+      "raw_visual_text": "Aligarh, UP",
+      "extraction_type": "handwritten_text",
+      "value": "Aligarh, UP",
+      "confidence": 0.99
+    },
+    "self_mobile_no": {
+      "raw_visual_text": "8707618568",
+      "extraction_type": "handwritten_text",
+      "value": "8707618568",
+      "confidence": 0.99
+    },
+    "foh_name": {
+      "raw_visual_text": "Nanu Singh.",
+      "extraction_type": "handwritten_text",
+      "value": "Nanu Singh.",
+      "confidence": 0.99
+    },
+    "foh_mobile_no": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "monthly_fam_income": {
+      "raw_visual_text": "40,000.",
+      "extraction_type": "handwritten_text",
+      "value": 40000,
+      "confidence": 0.99
+    },
+    "health_insurance": {
+      "raw_visual_text": "None",
+      "extraction_type": "handwritten_text",
+      "value": "None",
+      "confidence": 0.99
+    },
+    "health_insurance_other": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "weight": {
+      "raw_visual_text": "63.",
+      "extraction_type": "handwritten_text",
+      "value": 63,
+      "confidence": 0.98
+    },
+    "height": {
+      "raw_visual_text": "5.5\"",
+      "extraction_type": "handwritten_text",
+      "value": 165.1,
+      "confidence": 0.98
+    },
+    "bmi": {
+      "raw_visual_text": "[blank; derived 63 / (1.651^2) = 23.1]",
+      "extraction_type": "derived_calculation",
+      "value": 23.1,
+      "confidence": 0.98
+    },
+    "pulse": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "rr": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bp_systolic": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bp_diastolic": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "past_medical_history": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "pmh_conditions": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": [],
+      "confidence": 1.0
+    },
+    "pmh_other_specify": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "pmh_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "ever_screened_cancer": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "screened_cancer_types": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": [],
+      "confidence": 1.0
+    },
+    "family_history_cancer": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "family_history_specify": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "consume_tobacco_or_alcohol": {
+      "raw_visual_text": "No,",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "tobacco_alcohol_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "tobacco_use": {
+      "raw_visual_text": "[checkbox No ticked]",
+      "extraction_type": "checkbox",
+      "value": "No",
+      "confidence": 0.99
+    },
+    "tobacco_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "physical_activity": {
+      "raw_visual_text": "NOT .",
+      "extraction_type": "handwritten_text",
+      "value": "Sedentary",
+      "confidence": 0.98
+    },
+    "alcohol_consumption": {
+      "raw_visual_text": "[checkbox Never ticked]",
+      "extraction_type": "checkbox",
+      "value": "Never",
+      "confidence": 0.99
+    },
+    "diet_pattern": {
+      "raw_visual_text": "[checkbox Predominantly vegetarian ticked]",
+      "extraction_type": "checkbox",
+      "value": "Predominantly vegetarian",
+      "confidence": 0.99
+    },
+    "frequent_fried_processed_food": {
+      "raw_visual_text": "[checkbox unchecked]",
+      "extraction_type": "checkbox",
+      "value": false,
+      "confidence": 0.99
+    },
+    "fast_food_habit": {
+      "raw_visual_text": "[checkbox ticked] Y",
+      "extraction_type": "checkbox",
+      "value": "Y",
+      "confidence": 0.99
+    },
+    "unexplained_weight_loss": {
+      "raw_visual_text": "Y",
+      "extraction_type": "handwritten_text",
+      "value": "Y",
+      "confidence": 0.99
+    },
+    "persistent_fever_fatigue": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "non_healing_ulcer": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "lump_or_swelling": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "persistent_pain": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "bleeding_any_site": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "known_chronic_illness": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "difficulty_opening_mouth": {
+      "raw_visual_text": "NO.",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "white_or_red_patch_mouth": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "difficulty_chewing_swallowing": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    }
+  },
+  "record": {
+    "form_id": null,
+    "cr_no": null,
+    "form_date": null,
+    "participant_code": null,
+    "name": "Manoj Kumar",
+    "age": 36,
+    "dob": "20/05/1989",
+    "sex": "M",
+    "education": "MSW",
+    "occupation": "MSW in Govt Medical",
+    "marital_status": null,
+    "address": "Aligarh, UP",
+    "self_mobile_no": "8707618568",
+    "foh_name": "Nanu Singh.",
+    "foh_mobile_no": null,
+    "monthly_fam_income": 40000,
+    "health_insurance": "None",
+    "health_insurance_other": null,
+    "weight": 63,
+    "height": 165.1,
+    "bmi": 23.1,
+    "pulse": null,
+    "rr": null,
+    "bp_systolic": null,
+    "bp_diastolic": null,
+    "past_medical_history": "N",
+    "pmh_conditions": [],
+    "pmh_other_specify": null,
+    "pmh_duration": null,
+    "ever_screened_cancer": "N",
+    "screened_cancer_types": [],
+    "family_history_cancer": "N",
+    "family_history_specify": null,
+    "consume_tobacco_or_alcohol": "N",
+    "tobacco_alcohol_duration": null,
+    "tobacco_use": "No",
+    "tobacco_duration": null,
+    "physical_activity": "Sedentary",
+    "alcohol_consumption": "Never",
+    "diet_pattern": "Predominantly vegetarian",
+    "frequent_fried_processed_food": false,
+    "fast_food_habit": "Y",
+    "unexplained_weight_loss": "Y",
+    "persistent_fever_fatigue": "N",
+    "non_healing_ulcer": "N",
+    "lump_or_swelling": "N",
+    "persistent_pain": "N",
+    "bleeding_any_site": "N",
+    "known_chronic_illness": "N",
+    "difficulty_opening_mouth": "N",
+    "white_or_red_patch_mouth": "N",
+    "mouth_ulcer_over_2_weeks": "N",
+    "difficulty_chewing_swallowing": "N"
+  }
+}

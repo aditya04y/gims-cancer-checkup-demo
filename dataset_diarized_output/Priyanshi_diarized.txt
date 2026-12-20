@@ -1,0 +1,68 @@
+CLINICIAN: नमस्ते, मेरा नाम Dr. स्वर्णिमा है। मैं आपसे कुछ प्रश्न पूछना चाहूंगी। आपका नाम?
+RESPONDENT: प्रियान जी चौहान।
+CLINICIAN: आपकी उम्र?
+RESPONDENT: 26 साल।
+CLINICIAN: आपका date of birth?
+RESPONDENT: 6 July 2000.
+CLINICIAN: आपने कहाँ तक पढ़ाई की है?
+RESPONDENT: मैं MBBS graduate हूँ।
+CLINICIAN: आप काम क्या करते हो?
+RESPONDENT: मैं अभी PGJRO Community Medicine Department में हूँ।
+CLINICIAN: आपकी शादी हुई है?
+RESPONDENT: नहीं अभी मेरी शादी नहीं हुई।
+CLINICIAN: आपका पता क्या है?
+RESPONDENT: मैं संजय नगर गाजियाबाद में रहती हूँ।
+CLINICIAN: आपके पिता का नाम?
+RESPONDENT: Mr. Pramod Kumar.
+CLINICIAN: आपकी महीने की family income कितनी होगी?
+RESPONDENT: 1,00,000 करीब।
+CLINICIAN: आपका mobile number?
+RESPONDENT: 9315567783.
+CLINICIAN: आपने किसी भी government scheme में enroll कराया है जैसे Ayushman, insurance, ESI?
+RESPONDENT: नहीं।
+CLINICIAN: आपका वज़न?
+RESPONDENT: 70.
+CLINICIAN: आपकी height?
+RESPONDENT: 5 ft 2 in.
+CLINICIAN: आपको कोई ऐसी कोई लंबी बीमारी रही है जैसे diabetes, hypertension जैसी कोई?
+RESPONDENT: नहीं।
+CLINICIAN: आपने कभी भी cancer के लिए कहीं भी जांच कराई है? breast, oral, cervical जैसे?
+RESPONDENT: नहीं।
+CLINICIAN: आपकी family में किसी को cancer है?
+RESPONDENT: हाँ, मैं नानी को था। Breast Cancer का।
+CLINICIAN: आपने कभी भी alcohol या तंबाकू का सेवन किया है?
+RESPONDENT: नहीं।
+CLINICIAN: आपने कभी भी तंबाकू का सेवन किया है हाल फिलहाल में?
+RESPONDENT: नहीं।
+CLINICIAN: किसी भी form में, बीड़ी, cigarette.
+RESPONDENT: नहीं।
+CLINICIAN: शराब कभी लियो नहीं। आप शाकाहारी हैं या मांसाहारी हैं?
+RESPONDENT: मतलब शाकाहारी और मसालेदार दोनों खा।
+CLINICIAN: दोनों खाते हैं?
+RESPONDENT: हाँ।
+CLINICIAN: आप रोजाना कोई ऐसी शारीरिक मेहनत होती है जैसे घूमना, फिरना, चलना, दौड़ना?
+RESPONDENT: नहीं।
+CLINICIAN: आपका वज़न हाल फिलहाल पिछले 6 महीने में कम हुआ है?
+RESPONDENT: नहीं।
+CLINICIAN: आपको हाल फिलहाल में कभी बुखार बहुत लंबे समय तक रहा हो?
+RESPONDENT: नहीं।
+CLINICIAN: कोई ऐसी घाव जो कभी 6 महीने में हर हाल में भरा ना हो या बहुत समय लगा हो भरने में?
+RESPONDENT: नहीं है सब कुछ नहीं है।
+CLINICIAN: कहीं पे भी गांठ या कोई swelling जैसी?
+RESPONDENT: नहीं।
+CLINICIAN: शरीर में कहीं पर है। दर्द आपको पिछले 6 महीने में कहीं पर हुआ हो?
+RESPONDENT: नहीं।
+CLINICIAN: किसी भी जगह से खून निकलना, कभी कुछ ऐसा हुआ है?
+RESPONDENT: नहीं।
+CLINICIAN: कोई लंबी बीमारी है आपको?
+RESPONDENT: नहीं, नहीं रही है।
+CLINICIAN: आपको मुँह खोलने में दिक्कत हुई हो कभी?
+RESPONDENT: नहीं।
+CLINICIAN: मुंह के आसपास लाल या सफेद घाव, मुंह के अंदर?
+RESPONDENT: नहीं के अंदर। नहीं।
+CLINICIAN: कोई ऐसा घाव मुँह में हो जो पिछले 2 हफ़्ते तक सही ना हुआ हो या उसे लंबे समय तक?
+RESPONDENT: Yes.
+CLINICIAN: आपको कुछ खाने या चबाने में कभी दिक्कत आई हो?
+RESPONDENT: नहीं।
+CLINICIAN: आपका धन्यवाद।
+RESPONDENT: Thank you.

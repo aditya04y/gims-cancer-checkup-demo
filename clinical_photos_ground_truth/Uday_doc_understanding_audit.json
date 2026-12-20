@@ -1,0 +1,395 @@
+{
+  "patient": "Uday",
+  "photo_file": "/Users/adityayadav/Downloads/soap_conversations_100/clinincal photos/Uday.jpeg",
+  "model": "gpt-4.1-2025-04-14",
+  "strategy": "section_cropped_few_shot_document_understanding",
+  "few_shot_exemplars": [
+    "Swarnima",
+    "ManojKumar"
+  ],
+  "usage": {
+    "by_band_tokens": {
+      "Band_1A_Header_Demographics": 6909,
+      "Band_1B_ClinAnthroIndicators": 6137,
+      "Band_2_History_RiskFactors": 6528,
+      "Band_3_Symptoms_OralCancer": 5531
+    },
+    "total_tokens": 25105
+  },
+  "schema_validation_errors": [],
+  "entities": {
+    "form_id": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "cr_no": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "form_date": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "participant_code": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "name": {
+      "raw_visual_text": "uday",
+      "extraction_type": "handwritten_text",
+      "value": "uday",
+      "confidence": 0.99
+    },
+    "age": {
+      "raw_visual_text": "32",
+      "extraction_type": "handwritten_text",
+      "value": 32,
+      "confidence": 0.99
+    },
+    "dob": {
+      "raw_visual_text": "_  /  _  /  _",
+      "extraction_type": "handwritten_text",
+      "value": null,
+      "confidence": 1.0
+    },
+    "sex": {
+      "raw_visual_text": "male",
+      "extraction_type": "handwritten_text",
+      "value": "M",
+      "confidence": 0.99
+    },
+    "education": {
+      "raw_visual_text": "Graduation",
+      "extraction_type": "handwritten_text",
+      "value": "Graduation",
+      "confidence": 0.99
+    },
+    "occupation": {
+      "raw_visual_text": "Job",
+      "extraction_type": "handwritten_text",
+      "value": "Job",
+      "confidence": 0.99
+    },
+    "marital_status": {
+      "raw_visual_text": "Married",
+      "extraction_type": "handwritten_text",
+      "value": "Married",
+      "confidence": 0.99
+    },
+    "address": {
+      "raw_visual_text": "MW-2",
+      "extraction_type": "handwritten_text",
+      "value": "MW-2",
+      "confidence": 0.99
+    },
+    "self_mobile_no": {
+      "raw_visual_text": "9454821986.",
+      "extraction_type": "handwritten_text",
+      "value": "9454821986",
+      "confidence": 0.99
+    },
+    "foh_name": {
+      "raw_visual_text": "Mr. aulat prakas",
+      "extraction_type": "handwritten_text",
+      "value": "Mr. aulat prakas",
+      "confidence": 0.98
+    },
+    "foh_mobile_no": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "monthly_fam_income": {
+      "raw_visual_text": "25k.",
+      "extraction_type": "handwritten_text",
+      "value": 25000,
+      "confidence": 0.99
+    },
+    "health_insurance": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "None",
+      "confidence": 0.99
+    },
+    "health_insurance_other": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "weight": {
+      "raw_visual_text": "78",
+      "extraction_type": "handwritten_text",
+      "value": 78,
+      "confidence": 0.99
+    },
+    "height": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bmi": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "pulse": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "rr": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bp_systolic": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bp_diastolic": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "past_medical_history": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "pmh_conditions": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": [],
+      "confidence": 1.0
+    },
+    "pmh_other_specify": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "pmh_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "ever_screened_cancer": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "screened_cancer_types": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": [],
+      "confidence": 1.0
+    },
+    "family_history_cancer": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "family_history_specify": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "consume_tobacco_or_alcohol": {
+      "raw_visual_text": "No",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "tobacco_alcohol_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "tobacco_use": {
+      "raw_visual_text": "[checkbox No ticked]",
+      "extraction_type": "checkbox",
+      "value": "No",
+      "confidence": 0.99
+    },
+    "tobacco_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "physical_activity": {
+      "raw_visual_text": "[checkbox Sedentary ticked]",
+      "extraction_type": "checkbox",
+      "value": "Sedentary",
+      "confidence": 0.99
+    },
+    "alcohol_consumption": {
+      "raw_visual_text": "[checkbox Occasional ticked]",
+      "extraction_type": "checkbox",
+      "value": "Occasional",
+      "confidence": 0.99
+    },
+    "diet_pattern": {
+      "raw_visual_text": "[checkbox Mixed ticked]",
+      "extraction_type": "checkbox",
+      "value": "Mixed",
+      "confidence": 0.99
+    },
+    "frequent_fried_processed_food": {
+      "raw_visual_text": "[checkbox unchecked]",
+      "extraction_type": "checkbox",
+      "value": false,
+      "confidence": 0.99
+    },
+    "fast_food_habit": {
+      "raw_visual_text": "[checkbox unchecked; Y/N unmarked]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 0.99
+    },
+    "unexplained_weight_loss": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "persistent_fever_fatigue": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "non_healing_ulcer": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "lump_or_swelling": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "persistent_pain": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bleeding_any_site": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "known_chronic_illness": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "difficulty_opening_mouth": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "white_or_red_patch_mouth": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "difficulty_chewing_swallowing": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    }
+  },
+  "record": {
+    "form_id": null,
+    "cr_no": null,
+    "form_date": null,
+    "participant_code": null,
+    "name": "uday",
+    "age": 32,
+    "dob": null,
+    "sex": "M",
+    "education": "Graduation",
+    "occupation": "Job",
+    "marital_status": "Married",
+    "address": "MW-2",
+    "self_mobile_no": "9454821986",
+    "foh_name": "Mr. aulat prakas",
+    "foh_mobile_no": null,
+    "monthly_fam_income": 25000,
+    "health_insurance": "None",
+    "health_insurance_other": null,
+    "weight": 78,
+    "height": null,
+    "bmi": null,
+    "pulse": null,
+    "rr": null,
+    "bp_systolic": null,
+    "bp_diastolic": null,
+    "past_medical_history": "N",
+    "pmh_conditions": [],
+    "pmh_other_specify": null,
+    "pmh_duration": null,
+    "ever_screened_cancer": "N",
+    "screened_cancer_types": [],
+    "family_history_cancer": "N",
+    "family_history_specify": null,
+    "consume_tobacco_or_alcohol": "N",
+    "tobacco_alcohol_duration": null,
+    "tobacco_use": "No",
+    "tobacco_duration": null,
+    "physical_activity": "Sedentary",
+    "alcohol_consumption": "Occasional",
+    "diet_pattern": "Mixed",
+    "frequent_fried_processed_food": false,
+    "fast_food_habit": null,
+    "unexplained_weight_loss": null,
+    "persistent_fever_fatigue": null,
+    "non_healing_ulcer": null,
+    "lump_or_swelling": null,
+    "persistent_pain": null,
+    "bleeding_any_site": null,
+    "known_chronic_illness": null,
+    "difficulty_opening_mouth": null,
+    "white_or_red_patch_mouth": null,
+    "mouth_ulcer_over_2_weeks": null,
+    "difficulty_chewing_swallowing": null
+  }
+}

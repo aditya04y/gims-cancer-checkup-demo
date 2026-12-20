@@ -1,0 +1,829 @@
+{
+  "patient_id": "Kajal",
+  "original_file": "AudioFiles/Kajal.mpeg",
+  "wav_file": "AudioFiles_wav/Kajal.wav",
+  "asr_provider": "sarvam",
+  "asr_model": "saaras:v4",
+  "asr_mode": "codemix",
+  "language_code": "hi-IN",
+  "duration_seconds": 204.62,
+  "raw_transcript": "आपका नाम क्या है? काजल। उम्र क्या होगा? 26 साल। कितना पढ़ी हैं B.Sc. Nursing? Occupation Care Nursing Officer. शादी हो गई है? नहीं। पता बताइए बरेली। mobile number Father name Virendra Kumar. monthly income 25,000. आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह? नहीं। वजन कितना होगा 35-38 kg? पहले आपको कभी कोई ऐसी बीमारी BP sugar जैसे कुछ भी हुआ है BP की? कभी आपने cancer का कोई जांच कराया है? नहीं। आपके घर में कभी किसी को cancer हुआ है? नहीं। तंबाकू या शराब पी पीती हैं? नहीं। कभी cigarette पिया है, गुटखा खाया, खैनी? का खाया। शराब भी कभी नहीं पी। exercise वगैरह daily करती हैं कभी-कभी। कभी कभी। Daily. मांसाहारी हैं या शाकाहारी हैं? vegetarian. fast food वगैरह खाती हैं। हाँ। कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो? नहीं। बुखार, कमजोरी काफी लंबे समय से। नहीं। कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो। नहीं। body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो। नहीं। कहीं पे ऐसा दर्द हो रहा हो लेकिन पता नहीं कि क्यों दर्द हो रहा है। नहीं। कहीं से खून आ रहा हो शरीर में। में। लंबे समय से कोई बीमारी हो TB. नहीं। जैसे, मुँह खोलने में कोई समस्या हो रहा है। नहीं। मुंह में कहीं सफेद। नहीं। patches वगैरह या लाल ऐसा तो कुछ नहीं है। नहीं नहीं। मुंह में कोई घाव वगैरह? नहीं। कुछ चबाने या निगलने में दिक्कत तो नहीं होता है? नहीं। छाती में कोई गांठ वगैरह। नहीं। nipple से कोई discharge वगैरह तो नहीं आता है। नहीं। breast का जो भी shape size है इसमें तो कोई changes तो नहीं है। नहीं। breast में तो कभी दर्द नहीं होता है periods के time में। ना। नहीं। भैया इतना call करोगे तब ना। कोई abnormal bleeding वगैरह हुआ है? नहीं। पीते बैठते मैं भी पीता। नहीं। कोई ऐसा vaginal discharge हो रहा हो जिसमें से गंदी smell आती हो ऐसा तो कुछ भी नहीं है। ऐसा तो कुछ भी नहीं है। कभी cervical screening वगेरह कराए? Pap smear वगेरह जांच कराए अंदर से? नहीं। कराया। लंबे समय से खांसी तो नहीं आ रहा है? नहीं। बलगम में खून। नहीं। सांस लेने में दिक्कत। नहीं। सीने में दर्द। नहीं। नहीं, नहीं।",
+  "sarvam_diarized_entries": [
+    {
+      "transcript": "आपका नाम क्या है? काजल। उम्र क्या होगा? 26 साल।",
+      "start_time_seconds": 0.01,
+      "end_time_seconds": 4.37,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कितना पढ़ी हैं B.Sc. Nursing?",
+      "start_time_seconds": 8.15,
+      "end_time_seconds": 10.39,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "Occupation Care Nursing Officer.",
+      "start_time_seconds": 11.93,
+      "end_time_seconds": 14.65,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "शादी हो गई है? नहीं।",
+      "start_time_seconds": 15.69,
+      "end_time_seconds": 17.21,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "पता बताइए बरेली।",
+      "start_time_seconds": 18.77,
+      "end_time_seconds": 20.77,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "mobile number",
+      "start_time_seconds": 22.71,
+      "end_time_seconds": 23.71,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "Father name Virendra Kumar.",
+      "start_time_seconds": 27.07,
+      "end_time_seconds": 28.85,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "monthly income",
+      "start_time_seconds": 31.81,
+      "end_time_seconds": 32.79,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "25,000.",
+      "start_time_seconds": 33.99,
+      "end_time_seconds": 34.93,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह? नहीं।",
+      "start_time_seconds": 36.55,
+      "end_time_seconds": 41.27,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "वजन कितना होगा 35-38 kg?",
+      "start_time_seconds": 43.51,
+      "end_time_seconds": 47.15,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "पहले आपको कभी कोई ऐसी बीमारी BP sugar जैसे कुछ भी हुआ है BP की?",
+      "start_time_seconds": 48.89,
+      "end_time_seconds": 54.47,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कभी आपने cancer का कोई जांच कराया है? नहीं।",
+      "start_time_seconds": 57.33,
+      "end_time_seconds": 60.01,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "आपके घर में कभी किसी को cancer हुआ है? नहीं। तंबाकू या शराब पी पीती हैं? नहीं।",
+      "start_time_seconds": 61.53,
+      "end_time_seconds": 68.21,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कभी cigarette पिया है, गुटखा खाया, खैनी?",
+      "start_time_seconds": 71.23,
+      "end_time_seconds": 73.83,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "का खाया।",
+      "start_time_seconds": 72.67,
+      "end_time_seconds": 73.19,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "शराब भी कभी नहीं पी।",
+      "start_time_seconds": 74.87,
+      "end_time_seconds": 76.29,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "exercise वगैरह daily करती हैं कभी-कभी।",
+      "start_time_seconds": 77.39,
+      "end_time_seconds": 80.15,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कभी कभी।",
+      "start_time_seconds": 79.39,
+      "end_time_seconds": 79.97,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "Daily.",
+      "start_time_seconds": 80.39,
+      "end_time_seconds": 81.09,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "मांसाहारी हैं या शाकाहारी हैं? vegetarian.",
+      "start_time_seconds": 82.95,
+      "end_time_seconds": 85.77,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "fast food वगैरह खाती हैं।",
+      "start_time_seconds": 88.41,
+      "end_time_seconds": 91.27,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "हाँ।",
+      "start_time_seconds": 91.53,
+      "end_time_seconds": 92.03,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो?",
+      "start_time_seconds": 93.49,
+      "end_time_seconds": 97.75,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 97.89,
+      "end_time_seconds": 98.53,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "बुखार, कमजोरी काफी लंबे समय से।",
+      "start_time_seconds": 100.35,
+      "end_time_seconds": 102.91,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 103.55,
+      "end_time_seconds": 104.21,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो।",
+      "start_time_seconds": 104.77,
+      "end_time_seconds": 107.57,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 107.65,
+      "end_time_seconds": 108.23,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो।",
+      "start_time_seconds": 109.75,
+      "end_time_seconds": 113.05,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 112.81,
+      "end_time_seconds": 113.37,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कहीं पे ऐसा दर्द हो रहा हो लेकिन पता नहीं कि क्यों दर्द हो रहा है।",
+      "start_time_seconds": 116.87,
+      "end_time_seconds": 120.03,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 120.03,
+      "end_time_seconds": 120.65,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कहीं से खून आ रहा हो शरीर में।",
+      "start_time_seconds": 122.03,
+      "end_time_seconds": 123.91,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "में।",
+      "start_time_seconds": 123.35,
+      "end_time_seconds": 123.93,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "लंबे समय से कोई बीमारी हो TB.",
+      "start_time_seconds": 125.49,
+      "end_time_seconds": 127.51,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 127.51,
+      "end_time_seconds": 128.07,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "जैसे, मुँह खोलने में कोई समस्या हो रहा है।",
+      "start_time_seconds": 128.53,
+      "end_time_seconds": 131.59,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 131.53,
+      "end_time_seconds": 132.07,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "मुंह में कहीं सफेद।",
+      "start_time_seconds": 133.39,
+      "end_time_seconds": 134.91,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 134.85,
+      "end_time_seconds": 135.39,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "patches वगैरह या लाल ऐसा तो कुछ नहीं है।",
+      "start_time_seconds": 135.35,
+      "end_time_seconds": 137.77,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं नहीं।",
+      "start_time_seconds": 137.33,
+      "end_time_seconds": 138.11,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "मुंह में कोई घाव वगैरह?",
+      "start_time_seconds": 138.65,
+      "end_time_seconds": 140.17,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 140.17,
+      "end_time_seconds": 140.81,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?",
+      "start_time_seconds": 141.63,
+      "end_time_seconds": 144.01,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 144.01,
+      "end_time_seconds": 144.57,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "छाती में कोई गांठ वगैरह।",
+      "start_time_seconds": 147.69,
+      "end_time_seconds": 149.43,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 149.51,
+      "end_time_seconds": 150.09,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "nipple से कोई discharge वगैरह तो नहीं आता है।",
+      "start_time_seconds": 151.71,
+      "end_time_seconds": 153.91,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 153.91,
+      "end_time_seconds": 154.49,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "breast का जो भी shape size है इसमें तो कोई changes तो नहीं है।",
+      "start_time_seconds": 156.77,
+      "end_time_seconds": 160.63,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 160.63,
+      "end_time_seconds": 161.13,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "breast में तो कभी दर्द नहीं होता है periods के time में।",
+      "start_time_seconds": 162.45,
+      "end_time_seconds": 165.29,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "ना।",
+      "start_time_seconds": 165.61,
+      "end_time_seconds": 166.41,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 166.41,
+      "end_time_seconds": 166.83,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "भैया इतना call करोगे तब ना।",
+      "start_time_seconds": 167.03,
+      "end_time_seconds": 169.25,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कोई abnormal bleeding वगैरह हुआ है?",
+      "start_time_seconds": 171.47,
+      "end_time_seconds": 173.99,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 173.69,
+      "end_time_seconds": 174.11,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "पीते बैठते मैं भी पीता।",
+      "start_time_seconds": 174.13,
+      "end_time_seconds": 175.57,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 178.17,
+      "end_time_seconds": 178.69,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कोई ऐसा vaginal discharge हो रहा हो जिसमें से गंदी smell आती हो ऐसा तो कुछ भी नहीं है।",
+      "start_time_seconds": 181.47,
+      "end_time_seconds": 186.49,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "ऐसा तो कुछ भी नहीं है।",
+      "start_time_seconds": 185.37,
+      "end_time_seconds": 186.21,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "कभी cervical screening वगेरह कराए? Pap smear वगेरह जांच कराए अंदर से? नहीं।",
+      "start_time_seconds": 187.27,
+      "end_time_seconds": 192.29,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "कराया।",
+      "start_time_seconds": 190.75,
+      "end_time_seconds": 191.27,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "लंबे समय से खांसी तो नहीं आ रहा है?",
+      "start_time_seconds": 193.41,
+      "end_time_seconds": 195.27,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 195.27,
+      "end_time_seconds": 195.83,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "बलगम में खून।",
+      "start_time_seconds": 195.83,
+      "end_time_seconds": 197.03,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 197.03,
+      "end_time_seconds": 197.63,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "सांस लेने में दिक्कत।",
+      "start_time_seconds": 197.63,
+      "end_time_seconds": 198.89,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 198.85,
+      "end_time_seconds": 199.41,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "सीने में दर्द।",
+      "start_time_seconds": 199.49,
+      "end_time_seconds": 200.55,
+      "speaker_id": "1"
+    },
+    {
+      "transcript": "नहीं।",
+      "start_time_seconds": 200.55,
+      "end_time_seconds": 201.09,
+      "speaker_id": "0"
+    },
+    {
+      "transcript": "नहीं, नहीं।",
+      "start_time_seconds": 203.55,
+      "end_time_seconds": 204.53,
+      "speaker_id": "0"
+    }
+  ],
+  "diarized_text": "CLINICIAN: आपका नाम क्या है?\nRESPONDENT: काजल।\nCLINICIAN: उम्र क्या होगा?\nRESPONDENT: 26 साल।\nCLINICIAN: कितना पढ़ी हैं?\nRESPONDENT: B.Sc. Nursing.\nCLINICIAN: Occupation क्या है?\nRESPONDENT: Care Nursing Officer.\nCLINICIAN: शादी हो गई है?\nRESPONDENT: नहीं।\nCLINICIAN: पता बताइए?\nRESPONDENT: बरेली।\nCLINICIAN: mobile number?\nRESPONDENT: Father name Virendra Kumar.\nCLINICIAN: monthly income?\nRESPONDENT: 25,000.\nCLINICIAN: आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह?\nRESPONDENT: नहीं।\nCLINICIAN: वजन कितना होगा?\nRESPONDENT: 35-38 kg।\nCLINICIAN: पहले आपको कभी कोई ऐसी बीमारी BP sugar जैसे कुछ भी हुआ है BP की?\nRESPONDENT: नहीं।\nCLINICIAN: कभी आपने cancer का कोई जांच कराया है?\nRESPONDENT: नहीं।\nCLINICIAN: आपके घर में कभी किसी को cancer हुआ है?\nRESPONDENT: नहीं।\nCLINICIAN: तंबाकू या शराब पी पीती हैं?\nRESPONDENT: नहीं।\nCLINICIAN: कभी cigarette पिया है, गुटखा खाया, खैनी?\nRESPONDENT: का खाया।\nCLINICIAN: शराब भी कभी नहीं पी?\nRESPONDENT: नहीं।\nCLINICIAN: exercise वगैरह daily करती हैं, कभी-कभी?\nRESPONDENT: कभी कभी।\nCLINICIAN: Daily?\nRESPONDENT: Daily.\nCLINICIAN: मांसाहारी हैं या शाकाहारी हैं?\nRESPONDENT: vegetarian.\nCLINICIAN: fast food वगैरह खाती हैं?\nRESPONDENT: हाँ।\nCLINICIAN: कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो?\nRESPONDENT: नहीं।\nCLINICIAN: बुखार, कमजोरी काफी लंबे समय से?\nRESPONDENT: नहीं।\nCLINICIAN: कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो?\nRESPONDENT: नहीं।\nCLINICIAN: body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो?\nRESPONDENT: नहीं।\nCLINICIAN: कहीं पे ऐसा दर्द हो रहा हो लेकिन पता नहीं कि क्यों दर्द हो रहा है?\nRESPONDENT: नहीं।\nCLINICIAN: कहीं से खून आ रहा हो शरीर में?\nRESPONDENT: में।\nCLINICIAN: लंबे समय से कोई बीमारी हो TB?\nRESPONDENT: नहीं।\nCLINICIAN: जैसे, मुँह खोलने में कोई समस्या हो रहा है?\nRESPONDENT: नहीं।\nCLINICIAN: मुंह में कहीं सफेद?\nRESPONDENT: नहीं।\nCLINICIAN: patches वगैरह या लाल ऐसा तो कुछ नहीं है?\nRESPONDENT: नहीं नहीं।\nCLINICIAN: मुंह में कोई घाव वगैरह?\nRESPONDENT: नहीं।\nCLINICIAN: कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?\nRESPONDENT: नहीं।\nCLINICIAN: छाती में कोई गांठ वगैरह?\nRESPONDENT: नहीं।\nCLINICIAN: nipple से कोई discharge वगैरह तो नहीं आता है?\nRESPONDENT: नहीं।\nCLINICIAN: breast का जो भी shape size है इसमें तो कोई changes तो नहीं है?\nRESPONDENT: नहीं।\nCLINICIAN: breast में तो कभी दर्द नहीं होता है periods के time में?\nRESPONDENT: ना।\nCLINICIAN: नहीं?\nRESPONDENT: नहीं।\nRESPONDENT: भैया इतना call करोगे तब ना।\nCLINICIAN: कोई abnormal bleeding वगैरह हुआ है?\nRESPONDENT: नहीं।\nRESPONDENT: पीते बैठते मैं भी पीता। नहीं।\nCLINICIAN: कोई ऐसा vaginal discharge हो रहा हो जिसमें से गंदी smell आती हो ऐसा तो कुछ भी नहीं है?\nRESPONDENT: ऐसा तो कुछ भी नहीं है।\nCLINICIAN: कभी cervical screening वगेरह कराए? Pap smear वगेरह जांच कराए अंदर से?\nRESPONDENT: नहीं।\nRESPONDENT: कराया।\nCLINICIAN: लंबे समय से खांसी तो नहीं आ रहा है?\nRESPONDENT: नहीं।\nCLINICIAN: बलगम में खून?\nRESPONDENT: नहीं।\nCLINICIAN: सांस लेने में दिक्कत?\nRESPONDENT: नहीं।\nCLINICIAN: सीने में दर्द?\nRESPONDENT: नहीं।\nRESPONDENT: नहीं, नहीं।",
+  "total_turns": 92,
+  "turns": [
+    {
+      "speaker": "CLINICIAN",
+      "text": "आपका नाम क्या है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "काजल।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "उम्र क्या होगा?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "26 साल।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कितना पढ़ी हैं?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "B.Sc. Nursing."
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "Occupation क्या है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "Care Nursing Officer."
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "शादी हो गई है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "पता बताइए?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "बरेली।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "mobile number?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "Father name Virendra Kumar."
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "monthly income?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "25,000."
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "वजन कितना होगा?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "35-38 kg।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "पहले आपको कभी कोई ऐसी बीमारी BP sugar जैसे कुछ भी हुआ है BP की?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कभी आपने cancer का कोई जांच कराया है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "आपके घर में कभी किसी को cancer हुआ है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "तंबाकू या शराब पी पीती हैं?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कभी cigarette पिया है, गुटखा खाया, खैनी?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "का खाया।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "शराब भी कभी नहीं पी?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "exercise वगैरह daily करती हैं, कभी-कभी?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "कभी कभी।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "Daily?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "Daily."
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "मांसाहारी हैं या शाकाहारी हैं?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "vegetarian."
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "fast food वगैरह खाती हैं?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "हाँ।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "बुखार, कमजोरी काफी लंबे समय से?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कहीं पे ऐसा दर्द हो रहा हो लेकिन पता नहीं कि क्यों दर्द हो रहा है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कहीं से खून आ रहा हो शरीर में?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "में।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "लंबे समय से कोई बीमारी हो TB?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "जैसे, मुँह खोलने में कोई समस्या हो रहा है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "मुंह में कहीं सफेद?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "patches वगैरह या लाल ऐसा तो कुछ नहीं है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "मुंह में कोई घाव वगैरह?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "छाती में कोई गांठ वगैरह?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "nipple से कोई discharge वगैरह तो नहीं आता है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "breast का जो भी shape size है इसमें तो कोई changes तो नहीं है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "breast में तो कभी दर्द नहीं होता है periods के time में?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "ना।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "नहीं?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "भैया इतना call करोगे तब ना।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कोई abnormal bleeding वगैरह हुआ है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "पीते बैठते मैं भी पीता। नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कोई ऐसा vaginal discharge हो रहा हो जिसमें से गंदी smell आती हो ऐसा तो कुछ भी नहीं है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "ऐसा तो कुछ भी नहीं है।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "कभी cervical screening वगेरह कराए? Pap smear वगेरह जांच कराए अंदर से?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "कराया।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "लंबे समय से खांसी तो नहीं आ रहा है?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "बलगम में खून?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "सांस लेने में दिक्कत?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "CLINICIAN",
+      "text": "सीने में दर्द?"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं।"
+    },
+    {
+      "speaker": "RESPONDENT",
+      "text": "नहीं, नहीं।"
+    }
+  ]
+}

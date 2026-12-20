@@ -1,0 +1,65 @@
+CLINICIAN: आपका नाम क्या है?
+RESPONDENT: उदय सिंह।
+CLINICIAN: आपका उम्र क्या है?
+RESPONDENT: 32 साल।
+CLINICIAN: कितना पढ़े हैं?
+RESPONDENT: Masters.
+CLINICIAN: क्या काम करते हैं?
+RESPONDENT: Job करते हैं।
+CLINICIAN: शादी हो गई है?
+RESPONDENT: हाँ जी।
+CLINICIAN: कहाँ रहते हैं? पता क्या है?
+RESPONDENT: पता है यहां पर Mu2 sector Mu2।
+CLINICIAN: आपके पिताजी का नाम क्या है?
+RESPONDENT: Mr. L. K. Prakash.
+CLINICIAN: mobile number बता दीजिए।
+RESPONDENT: 9454. 892198.
+CLINICIAN: monthly income क्या होगा आपका?
+RESPONDENT: 25,000.
+CLINICIAN: आपके पास Ayushman card या ऐसा कुछ भी है?
+RESPONDENT: Yes.
+CLINICIAN: वजन क्या हुआ था?
+RESPONDENT: 78.
+CLINICIAN: पहले आपको कभी sugar, BP, ऐसी समस्या थी?
+RESPONDENT: नहीं, कभी नहीं।
+CLINICIAN: कभी आपने cancer का कोई जांच वगैरह कराया?
+RESPONDENT: तो कह रहे हैं कि ऐसा कुछ मिला।
+CLINICIAN: घर में किसी को asthma, allergy वगैरह?
+RESPONDENT: ऐसा तो अभी नहीं है। एक हुआ था relative में लेकिन वो last में पता चला तो उसके बाद वो expire हो गए।
+CLINICIAN: तंबाकू खाते हैं?
+RESPONDENT: नहीं।
+CLINICIAN: सर आप पीते हैं?
+RESPONDENT: Occasionally.
+CLINICIAN: बीड़ी पीते हैं?
+RESPONDENT: नहीं।
+CLINICIAN: Yoga, exercise ये सब ले लेते हैं?
+RESPONDENT: नहीं।
+CLINICIAN: खाने में क्या vegetarian है, non-vegetarian है?
+RESPONDENT: हाँ। Mix.
+CLINICIAN: ऐसा आपको लगा है कि 6 महीने में आपका अचानक से बहुत ज्यादा वज़न कम हो रहा हो?
+RESPONDENT: हाँ अभी कुछ time से लग रहा के कम हुआ है थोड़ा सा लेकिन वो तो.
+CLINICIAN: बुखार, कमजोरी 6 महीने से?
+RESPONDENT: seasonal.
+CLINICIAN: कोई ऐसा घाव वगैरह हो रहा हो तो देखना होगा?
+RESPONDENT: नहीं।
+CLINICIAN: कहीं ऐसा कोई गांठ है शरीर में 6 महीने से?
+RESPONDENT: नहीं।
+CLINICIAN: कहीं दर्द हो रहा हो?
+RESPONDENT: नहीं, ऐसा भी कुछ नहीं है।
+CLINICIAN: बहुत लंबे समय से कोई बीमारी हो, sugar, BP?
+RESPONDENT: नहीं, कुछ नहीं।
+CLINICIAN: Tuberculosis?
+RESPONDENT: नहीं कुछ नहीं।
+CLINICIAN: मुंह खोलने में कोई दिक्कत तो नहीं ना होता है? मुंह खोल के दिखाइए।
+RESPONDENT: और पूरी चार उंगलियां आती।
+CLINICIAN: मुंह में कोई लाल या सफेद ऐसा धब्बा तो नहीं दिख रहा है? कोई मुँह में कभी 2 हफ़्ते से लंबे कोई ulcer वग़ैरह तो नहीं हो रहा था? कुछ चबाने या निगलने में तो दर्द नहीं होता है?
+RESPONDENT: नहीं।
+CLINICIAN: लंबे समय से खांसी वगैरह तो लेना है?
+RESPONDENT: नहीं अभी तो नहीं है। कभी season पे ही हो जाती है।
+CLINICIAN: बलगम में खून वगैरह कभी आया?
+RESPONDENT: नहीं।
+CLINICIAN: सांस लेने में कोई दिक्कत?
+RESPONDENT: नहीं।
+CLINICIAN: सीने में दर्द?
+RESPONDENT: नहीं।
+CLINICIAN: ठीक है।

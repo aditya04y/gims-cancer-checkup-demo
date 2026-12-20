@@ -1,0 +1,878 @@
+{
+  "transcript": "ramesh_synthetic.txt",
+  "form": "Cancer Health Check up",
+  "schema_version": "1.0",
+  "reference_date": "2025-11-25",
+  "validation_errors": [],
+  "turns": [
+    {
+      "idx": 0,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "नमस्ते सर, आपका नाम क्या है?"
+    },
+    {
+      "idx": 1,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "रमेश कुमार"
+    },
+    {
+      "idx": 2,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "आपकी उम्र कितनी है"
+    },
+    {
+      "idx": 3,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "पैंतालीस साल"
+    },
+    {
+      "idx": 4,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "डेट ऑफ बर्थ बताइए"
+    },
+    {
+      "idx": 5,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "12/08/1980"
+    },
+    {
+      "idx": 6,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "कहां तक पढ़ाई की है"
+    },
+    {
+      "idx": 7,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "दसवीं तक"
+    },
+    {
+      "idx": 8,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "क्या काम करते हैं"
+    },
+    {
+      "idx": 9,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "मैं किसान हूँ, खेती करता हूँ"
+    },
+    {
+      "idx": 10,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "शादी हो गई है?"
+    },
+    {
+      "idx": 11,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "हाँ"
+    },
+    {
+      "idx": 12,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "कहाँ रहते हैं, एड्रेस बताइए"
+    },
+    {
+      "idx": 13,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "दादरी"
+    },
+    {
+      "idx": 14,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "अपना मोबाइल नंबर बताइए"
+    },
+    {
+      "idx": 15,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "98 7654 3210"
+    },
+    {
+      "idx": 16,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "महीने की फैमिली इनकम कितनी है"
+    },
+    {
+      "idx": 17,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "पच्चीस हजार"
+    },
+    {
+      "idx": 18,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "कोई health insurance है, आयुष्मान कार्ड?"
+    },
+    {
+      "idx": 19,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "हाँ आयुष्मान कार्ड है"
+    },
+    {
+      "idx": 20,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "वजन कितना है"
+    },
+    {
+      "idx": 21,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "72"
+    },
+    {
+      "idx": 22,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "और हाइट"
+    },
+    {
+      "idx": 23,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "5 फुट 7"
+    },
+    {
+      "idx": 24,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "बीपी देख लेते हैं, 130 by 86 है, पल्स 78"
+    },
+    {
+      "idx": 25,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "पहले कोई बिमारी रही है जैसे डायबिटीज, बीपी"
+    },
+    {
+      "idx": 26,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "हाँ शुगर है पांच साल से"
+    },
+    {
+      "idx": 27,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "कभी कैंसर की जांच कराई है"
+    },
+    {
+      "idx": 28,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "नहीं"
+    },
+    {
+      "idx": 29,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "परिवार में किसी को कैंसर रहा है"
+    },
+    {
+      "idx": 30,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "नहीं"
+    },
+    {
+      "idx": 31,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "शराब या तंबाकू का सेवन करते हैं"
+    },
+    {
+      "idx": 32,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "हाँ गुटखा खाता हूँ बारह साल से"
+    },
+    {
+      "idx": 33,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "एक्सरसाइज करते हैं"
+    },
+    {
+      "idx": 34,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "कभी कभी"
+    },
+    {
+      "idx": 35,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "पिछले छह महीने में बिना वजह वजन कम हुआ है"
+    },
+    {
+      "idx": 36,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "नहीं"
+    },
+    {
+      "idx": 37,
+      "speaker": "C",
+      "orig_label": "SPEAKER_00",
+      "relabeled": false,
+      "text": "मुंह खोलने में दिक्कत होती है"
+    },
+    {
+      "idx": 38,
+      "speaker": "R",
+      "orig_label": "SPEAKER_01",
+      "relabeled": false,
+      "text": "हाँ थोड़ी होती है"
+    }
+  ],
+  "fields": {
+    "form_id": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "cr_no": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "form_date": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "participant_code": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "name": {
+      "value": "Ramesh Kumar",
+      "status": "extracted",
+      "confidence": 0.5,
+      "question_turn": 0,
+      "answer_turns": [
+        1
+      ],
+      "question": "नमस्ते सर, आपका नाम क्या है?",
+      "answer": "रमेश कुमार",
+      "note": "transliterated from ASR 'रमेश कुमार' — verify spelling"
+    },
+    "age": {
+      "value": 45,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 2,
+      "answer_turns": [
+        3
+      ],
+      "question": "आपकी उम्र कितनी है",
+      "answer": "पैंतालीस साल",
+      "note": ""
+    },
+    "dob": {
+      "value": "12/08/1980",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 4,
+      "answer_turns": [
+        5
+      ],
+      "question": "डेट ऑफ बर्थ बताइए",
+      "answer": "12/08/1980",
+      "note": "consistent with stated age 45"
+    },
+    "sex": {
+      "value": "M",
+      "status": "inferred",
+      "confidence": 0.9,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": "inferred from address terms/grammar: सर, करता हूँ, खाता हूँ"
+    },
+    "education": {
+      "value": "10th",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 6,
+      "answer_turns": [
+        7
+      ],
+      "question": "कहां तक पढ़ाई की है",
+      "answer": "दसवीं तक",
+      "note": ""
+    },
+    "occupation": {
+      "value": "Farmer",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 8,
+      "answer_turns": [
+        9
+      ],
+      "question": "क्या काम करते हैं",
+      "answer": "मैं किसान हूँ, खेती करता हूँ",
+      "note": ""
+    },
+    "marital_status": {
+      "value": "Married",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 10,
+      "answer_turns": [
+        11
+      ],
+      "question": "शादी हो गई है?",
+      "answer": "हाँ",
+      "note": "yes/no answer 'हाँ' → Married"
+    },
+    "address": {
+      "value": "Dadri",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 12,
+      "answer_turns": [
+        13
+      ],
+      "question": "कहाँ रहते हैं, एड्रेस बताइए",
+      "answer": "दादरी",
+      "note": ""
+    },
+    "self_mobile_no": {
+      "value": "9876543210",
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 14,
+      "answer_turns": [
+        15
+      ],
+      "question": "अपना मोबाइल नंबर बताइए",
+      "answer": "98 7654 3210",
+      "note": "digit groups joined"
+    },
+    "foh_name": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "foh_mobile_no": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "monthly_fam_income": {
+      "value": 25000,
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 16,
+      "answer_turns": [
+        17
+      ],
+      "question": "महीने की फैमिली इनकम कितनी है",
+      "answer": "पच्चीस हजार",
+      "note": "spoken 'पच्चीस हजार' → 25000"
+    },
+    "health_insurance": {
+      "value": "Ayushman",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 18,
+      "answer_turns": [
+        19
+      ],
+      "question": "कोई health insurance है, आयुष्मान कार्ड?",
+      "answer": "हाँ आयुष्मान कार्ड है",
+      "note": ""
+    },
+    "health_insurance_other": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 18,
+      "answer_turns": [
+        19
+      ],
+      "question": "कोई health insurance है, आयुष्मान कार्ड?",
+      "answer": "हाँ आयुष्मान कार्ड है",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "weight": {
+      "value": 72,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 20,
+      "answer_turns": [
+        21
+      ],
+      "question": "वजन कितना है",
+      "answer": "72",
+      "note": ""
+    },
+    "height": {
+      "value": 170.2,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 22,
+      "answer_turns": [
+        23
+      ],
+      "question": "और हाइट",
+      "answer": "5 फुट 7",
+      "note": "5'7\" → cm"
+    },
+    "bmi": {
+      "value": 24.9,
+      "status": "derived",
+      "confidence": 0.9,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": "weight / (height/100)^2"
+    },
+    "pulse": {
+      "value": 78,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 24,
+      "answer_turns": [],
+      "question": "बीपी देख लेते हैं, 130 by 86 है, पल्स 78",
+      "answer": "",
+      "note": "value stated by clinician while measuring"
+    },
+    "rr": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bp_systolic": {
+      "value": 130,
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 24,
+      "answer_turns": [],
+      "question": "बीपी देख लेते हैं, 130 by 86 है, पल्स 78",
+      "answer": "",
+      "note": "via parent question 'bp'; value stated by clinician while measuring"
+    },
+    "bp_diastolic": {
+      "value": 86,
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 24,
+      "answer_turns": [],
+      "question": "बीपी देख लेते हैं, 130 by 86 है, पल्स 78",
+      "answer": "",
+      "note": "via parent question 'bp'; value stated by clinician while measuring"
+    },
+    "past_medical_history": {
+      "value": "Y",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 25,
+      "answer_turns": [
+        26
+      ],
+      "question": "पहले कोई बिमारी रही है जैसे डायबिटीज, बीपी",
+      "answer": "हाँ शुगर है पांच साल से",
+      "note": ""
+    },
+    "pmh_conditions": {
+      "value": [
+        "Diabetes"
+      ],
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 25,
+      "answer_turns": [
+        26
+      ],
+      "question": "पहले कोई बिमारी रही है जैसे डायबिटीज, बीपी",
+      "answer": "हाँ शुगर है पांच साल से",
+      "note": "via parent question 'past_medical_history'"
+    },
+    "pmh_other_specify": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 25,
+      "answer_turns": [
+        26
+      ],
+      "question": "पहले कोई बिमारी रही है जैसे डायबिटीज, बीपी",
+      "answer": "हाँ शुगर है पांच साल से",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "pmh_duration": {
+      "value": "5 years",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 25,
+      "answer_turns": [
+        26
+      ],
+      "question": "पहले कोई बिमारी रही है जैसे डायबिटीज, बीपी",
+      "answer": "हाँ शुगर है पांच साल से",
+      "note": "via parent question 'past_medical_history'"
+    },
+    "ever_screened_cancer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 27,
+      "answer_turns": [
+        28
+      ],
+      "question": "कभी कैंसर की जांच कराई है",
+      "answer": "नहीं",
+      "note": ""
+    },
+    "screened_cancer_types": {
+      "value": [],
+      "status": "hidden",
+      "confidence": 0.7,
+      "question_turn": 27,
+      "answer_turns": [
+        28
+      ],
+      "question": "कभी कैंसर की जांच कराई है",
+      "answer": "नहीं",
+      "note": "via parent question 'ever_screened_cancer'"
+    },
+    "family_history_cancer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 29,
+      "answer_turns": [
+        30
+      ],
+      "question": "परिवार में किसी को कैंसर रहा है",
+      "answer": "नहीं",
+      "note": ""
+    },
+    "family_history_specify": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 29,
+      "answer_turns": [
+        30
+      ],
+      "question": "परिवार में किसी को कैंसर रहा है",
+      "answer": "नहीं",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "consume_tobacco_or_alcohol": {
+      "value": "Y",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 31,
+      "answer_turns": [
+        32
+      ],
+      "question": "शराब या तंबाकू का सेवन करते हैं",
+      "answer": "हाँ गुटखा खाता हूँ बारह साल से",
+      "note": ""
+    },
+    "tobacco_alcohol_duration": {
+      "value": "12 years",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 31,
+      "answer_turns": [
+        32
+      ],
+      "question": "शराब या तंबाकू का सेवन करते हैं",
+      "answer": "हाँ गुटखा खाता हूँ बारह साल से",
+      "note": "via parent question 'consume_tobacco_or_alcohol'"
+    },
+    "tobacco_use": {
+      "value": "Smokeless",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 31,
+      "answer_turns": [
+        32
+      ],
+      "question": "शराब या तंबाकू का सेवन करते हैं",
+      "answer": "हाँ गुटखा खाता हूँ बारह साल से",
+      "note": ""
+    },
+    "tobacco_duration": {
+      "value": ">10 years",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 31,
+      "answer_turns": [
+        32
+      ],
+      "question": "शराब या तंबाकू का सेवन करते हैं",
+      "answer": "हाँ गुटखा खाता हूँ बारह साल से",
+      "note": "12 years → >10 years; via parent question 'tobacco_use'"
+    },
+    "physical_activity": {
+      "value": "Occasional",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 33,
+      "answer_turns": [
+        34
+      ],
+      "question": "एक्सरसाइज करते हैं",
+      "answer": "कभी कभी",
+      "note": ""
+    },
+    "alcohol_consumption": {
+      "value": "Never",
+      "status": "implicit_negative",
+      "confidence": 0.4,
+      "question_turn": 31,
+      "answer_turns": [
+        32
+      ],
+      "question": "शराब या तंबाकू का सेवन करते हैं",
+      "answer": "हाँ गुटखा खाता हूँ बारह साल से",
+      "note": "question asked, no answer recorded; treated as negative"
+    },
+    "diet_pattern": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "frequent_fried_processed_food": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "fast_food_habit": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "unexplained_weight_loss": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 35,
+      "answer_turns": [
+        36
+      ],
+      "question": "पिछले छह महीने में बिना वजह वजन कम हुआ है",
+      "answer": "नहीं",
+      "note": ""
+    },
+    "persistent_fever_fatigue": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "non_healing_ulcer": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "lump_or_swelling": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "persistent_pain": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bleeding_any_site": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "known_chronic_illness": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "difficulty_opening_mouth": {
+      "value": "Y",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 37,
+      "answer_turns": [
+        38
+      ],
+      "question": "मुंह खोलने में दिक्कत होती है",
+      "answer": "हाँ थोड़ी होती है",
+      "note": ""
+    },
+    "white_or_red_patch_mouth": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "difficulty_chewing_swallowing": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    }
+  },
+  "needs_review": [
+    "name",
+    "alcohol_consumption"
+  ]
+}

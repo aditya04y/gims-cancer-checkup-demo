@@ -1,0 +1,1257 @@
+{
+  "transcript": "Kajal_diarized.txt",
+  "form": "Cancer Health Check up",
+  "schema_version": "1.0",
+  "reference_date": "2025-11-25",
+  "validation_errors": [],
+  "turns": [
+    {
+      "idx": 0,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपका नाम क्या है?"
+    },
+    {
+      "idx": 1,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "काजल।"
+    },
+    {
+      "idx": 2,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "उम्र क्या होगा?"
+    },
+    {
+      "idx": 3,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "26 साल।"
+    },
+    {
+      "idx": 4,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कितना पढ़ी हैं?"
+    },
+    {
+      "idx": 5,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "B.Sc. Nursing."
+    },
+    {
+      "idx": 6,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "Occupation क्या है?"
+    },
+    {
+      "idx": 7,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "Care Nursing Officer."
+    },
+    {
+      "idx": 8,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "शादी हो गई है?"
+    },
+    {
+      "idx": 9,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 10,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "पता बताइए?"
+    },
+    {
+      "idx": 11,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "बरेली।"
+    },
+    {
+      "idx": 12,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "mobile number?"
+    },
+    {
+      "idx": 13,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "Father name Virendra Kumar."
+    },
+    {
+      "idx": 14,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "monthly income?"
+    },
+    {
+      "idx": 15,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "25,000."
+    },
+    {
+      "idx": 16,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह?"
+    },
+    {
+      "idx": 17,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 18,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "वजन कितना होगा?"
+    },
+    {
+      "idx": 19,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "35-38 kg।"
+    },
+    {
+      "idx": 20,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "पहले आपको कभी कोई ऐसी बीमारी BP sugar जैसे कुछ भी हुआ है BP की?"
+    },
+    {
+      "idx": 21,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 22,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कभी आपने cancer का कोई जांच कराया है?"
+    },
+    {
+      "idx": 23,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 24,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपके घर में कभी किसी को cancer हुआ है?"
+    },
+    {
+      "idx": 25,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 26,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "तंबाकू या शराब पी पीती हैं?"
+    },
+    {
+      "idx": 27,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 28,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कभी cigarette पिया है, गुटखा खाया, खैनी?"
+    },
+    {
+      "idx": 29,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "का खाया।"
+    },
+    {
+      "idx": 30,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "शराब भी कभी नहीं पी?"
+    },
+    {
+      "idx": 31,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 32,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "exercise वगैरह daily करती हैं, कभी-कभी?"
+    },
+    {
+      "idx": 33,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "कभी कभी।"
+    },
+    {
+      "idx": 34,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "Daily?"
+    },
+    {
+      "idx": 35,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "Daily."
+    },
+    {
+      "idx": 36,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "मांसाहारी हैं या शाकाहारी हैं?"
+    },
+    {
+      "idx": 37,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "vegetarian."
+    },
+    {
+      "idx": 38,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "fast food वगैरह खाती हैं?"
+    },
+    {
+      "idx": 39,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "हाँ।"
+    },
+    {
+      "idx": 40,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो?"
+    },
+    {
+      "idx": 41,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 42,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "बुखार, कमजोरी काफी लंबे समय से?"
+    },
+    {
+      "idx": 43,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 44,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो?"
+    },
+    {
+      "idx": 45,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 46,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो?"
+    },
+    {
+      "idx": 47,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 48,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कहीं पे ऐसा दर्द हो रहा हो लेकिन पता नहीं कि क्यों दर्द हो रहा है?"
+    },
+    {
+      "idx": 49,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 50,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कहीं से खून आ रहा हो शरीर में?"
+    },
+    {
+      "idx": 51,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "में।"
+    },
+    {
+      "idx": 52,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "लंबे समय से कोई बीमारी हो TB?"
+    },
+    {
+      "idx": 53,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 54,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "जैसे, मुँह खोलने में कोई समस्या हो रहा है?"
+    },
+    {
+      "idx": 55,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 56,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "मुंह में कहीं सफेद?"
+    },
+    {
+      "idx": 57,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 58,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "patches वगैरह या लाल ऐसा तो कुछ नहीं है?"
+    },
+    {
+      "idx": 59,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं नहीं।"
+    },
+    {
+      "idx": 60,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "मुंह में कोई घाव वगैरह?"
+    },
+    {
+      "idx": 61,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 62,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?"
+    },
+    {
+      "idx": 63,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 64,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "छाती में कोई गांठ वगैरह?"
+    },
+    {
+      "idx": 65,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 66,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "nipple से कोई discharge वगैरह तो नहीं आता है?"
+    },
+    {
+      "idx": 67,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 68,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "breast का जो भी shape size है इसमें तो कोई changes तो नहीं है?"
+    },
+    {
+      "idx": 69,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 70,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "breast में तो कभी दर्द नहीं होता है periods के time में?"
+    },
+    {
+      "idx": 71,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "ना।"
+    },
+    {
+      "idx": 72,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "नहीं?"
+    },
+    {
+      "idx": 73,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 74,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "भैया इतना call करोगे तब ना।"
+    },
+    {
+      "idx": 75,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कोई abnormal bleeding वगैरह हुआ है?"
+    },
+    {
+      "idx": 76,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 77,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "पीते बैठते मैं भी पीता। नहीं।"
+    },
+    {
+      "idx": 78,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कोई ऐसा vaginal discharge हो रहा हो जिसमें से गंदी smell आती हो ऐसा तो कुछ भी नहीं है?"
+    },
+    {
+      "idx": 79,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "ऐसा तो कुछ भी नहीं है।"
+    },
+    {
+      "idx": 80,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कभी cervical screening वगेरह कराए? Pap smear वगेरह जांच कराए अंदर से?"
+    },
+    {
+      "idx": 81,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 82,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "कराया।"
+    },
+    {
+      "idx": 83,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "लंबे समय से खांसी तो नहीं आ रहा है?"
+    },
+    {
+      "idx": 84,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 85,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "बलगम में खून?"
+    },
+    {
+      "idx": 86,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 87,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "सांस लेने में दिक्कत?"
+    },
+    {
+      "idx": 88,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 89,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "सीने में दर्द?"
+    },
+    {
+      "idx": 90,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 91,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं, नहीं।"
+    }
+  ],
+  "fields": {
+    "form_id": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "cr_no": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "form_date": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "participant_code": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "name": {
+      "value": "Kajal",
+      "status": "extracted",
+      "confidence": 0.75,
+      "question_turn": 0,
+      "answer_turns": [
+        1
+      ],
+      "question": "आपका नाम क्या है?",
+      "answer": "काजल।",
+      "note": "ASR 'काजल' (≈Kajl) reconciled with name hint 'Kajal' (sim 0.89)"
+    },
+    "age": {
+      "value": 26,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 2,
+      "answer_turns": [
+        3
+      ],
+      "question": "उम्र क्या होगा?",
+      "answer": "26 साल।",
+      "note": ""
+    },
+    "dob": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "sex": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "education": {
+      "value": "B Nursing",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 4,
+      "answer_turns": [
+        5
+      ],
+      "question": "कितना पढ़ी हैं?",
+      "answer": "B.Sc. Nursing.",
+      "note": ""
+    },
+    "occupation": {
+      "value": "Care Nursing Officer",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 6,
+      "answer_turns": [
+        7
+      ],
+      "question": "Occupation क्या है?",
+      "answer": "Care Nursing Officer.",
+      "note": ""
+    },
+    "marital_status": {
+      "value": "Single",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 8,
+      "answer_turns": [
+        9
+      ],
+      "question": "शादी हो गई है?",
+      "answer": "नहीं।",
+      "note": "yes/no answer 'नहीं।' → Single"
+    },
+    "address": {
+      "value": "Bareilly",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 10,
+      "answer_turns": [
+        11
+      ],
+      "question": "पता बताइए?",
+      "answer": "बरेली।",
+      "note": ""
+    },
+    "self_mobile_no": {
+      "value": null,
+      "status": "unanswered",
+      "confidence": 0.0,
+      "question_turn": 12,
+      "answer_turns": [
+        13
+      ],
+      "question": "mobile number?",
+      "answer": "Father name Virendra Kumar.",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "foh_name": {
+      "value": "Virendra Kumar",
+      "status": "llm_refined",
+      "confidence": 0.85,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "तंबाकू या शराब पी पीती हैं?",
+      "answer": "नहीं।",
+      "note": "transliterated from ASR 'नहीं' — verify spelling; refined & schema-validated by LLM"
+    },
+    "foh_mobile_no": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "monthly_fam_income": {
+      "value": 25000,
+      "status": "extracted",
+      "confidence": 0.7,
+      "question_turn": 14,
+      "answer_turns": [
+        15
+      ],
+      "question": "monthly income?",
+      "answer": "25,000.",
+      "note": ""
+    },
+    "health_insurance": {
+      "value": "None",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 16,
+      "answer_turns": [
+        17
+      ],
+      "question": "आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह?",
+      "answer": "नहीं।",
+      "note": "negative answer"
+    },
+    "health_insurance_other": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 16,
+      "answer_turns": [
+        17
+      ],
+      "question": "आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह?",
+      "answer": "नहीं।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "weight": {
+      "value": 35,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 18,
+      "answer_turns": [
+        19
+      ],
+      "question": "वजन कितना होगा?",
+      "answer": "35-38 kg।",
+      "note": ""
+    },
+    "height": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bmi": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "pulse": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "rr": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bp_systolic": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bp_diastolic": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "past_medical_history": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "pmh_conditions": {
+      "value": [],
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "pmh_other_specify": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "pmh_duration": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "ever_screened_cancer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 22,
+      "answer_turns": [
+        23
+      ],
+      "question": "कभी आपने cancer का कोई जांच कराया है?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "screened_cancer_types": {
+      "value": [],
+      "status": "hidden",
+      "confidence": 0.7,
+      "question_turn": 22,
+      "answer_turns": [
+        23
+      ],
+      "question": "कभी आपने cancer का कोई जांच कराया है?",
+      "answer": "नहीं।",
+      "note": "via parent question 'ever_screened_cancer'"
+    },
+    "family_history_cancer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 24,
+      "answer_turns": [
+        25
+      ],
+      "question": "आपके घर में कभी किसी को cancer हुआ है?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "family_history_specify": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 24,
+      "answer_turns": [
+        25
+      ],
+      "question": "आपके घर में कभी किसी को cancer हुआ है?",
+      "answer": "नहीं।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "consume_tobacco_or_alcohol": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "तंबाकू या शराब पी पीती हैं?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "tobacco_alcohol_duration": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "तंबाकू या शराब पी पीती हैं?",
+      "answer": "नहीं।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "tobacco_use": {
+      "value": "No",
+      "status": "inferred",
+      "confidence": 0.8,
+      "question_turn": 28,
+      "answer_turns": [
+        29
+      ],
+      "question": "कभी cigarette पिया है, गुटखा खाया, खैनी?",
+      "answer": "का खाया।",
+      "note": "consume_tobacco_or_alcohol = N"
+    },
+    "tobacco_duration": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 28,
+      "answer_turns": [
+        29
+      ],
+      "question": "कभी cigarette पिया है, गुटखा खाया, खैनी?",
+      "answer": "का खाया।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "physical_activity": {
+      "value": "Occasional",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 32,
+      "answer_turns": [
+        33
+      ],
+      "question": "exercise वगैरह daily करती हैं, कभी-कभी?",
+      "answer": "कभी कभी।",
+      "note": ""
+    },
+    "alcohol_consumption": {
+      "value": "Never",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 30,
+      "answer_turns": [
+        31
+      ],
+      "question": "शराब भी कभी नहीं पी?",
+      "answer": "नहीं।",
+      "note": "negative answer"
+    },
+    "diet_pattern": {
+      "value": "Predominantly vegetarian",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 36,
+      "answer_turns": [
+        37
+      ],
+      "question": "मांसाहारी हैं या शाकाहारी हैं?",
+      "answer": "vegetarian.",
+      "note": ""
+    },
+    "frequent_fried_processed_food": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "fast_food_habit": {
+      "value": "Y",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 38,
+      "answer_turns": [
+        39
+      ],
+      "question": "fast food वगैरह खाती हैं?",
+      "answer": "हाँ।",
+      "note": ""
+    },
+    "unexplained_weight_loss": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 40,
+      "answer_turns": [
+        41
+      ],
+      "question": "कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "persistent_fever_fatigue": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 42,
+      "answer_turns": [
+        43
+      ],
+      "question": "बुखार, कमजोरी काफी लंबे समय से?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "non_healing_ulcer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 44,
+      "answer_turns": [
+        45
+      ],
+      "question": "कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "lump_or_swelling": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 46,
+      "answer_turns": [
+        47
+      ],
+      "question": "body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "persistent_pain": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 70,
+      "answer_turns": [
+        71
+      ],
+      "question": "breast में तो कभी दर्द नहीं होता है periods के time में?",
+      "answer": "ना।",
+      "note": ""
+    },
+    "bleeding_any_site": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 75,
+      "answer_turns": [
+        76,
+        77
+      ],
+      "question": "कोई abnormal bleeding वगैरह हुआ है?",
+      "answer": "नहीं। पीते बैठते मैं भी पीता। नहीं।",
+      "note": ""
+    },
+    "known_chronic_illness": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 52,
+      "answer_turns": [
+        53
+      ],
+      "question": "लंबे समय से कोई बीमारी हो TB?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "difficulty_opening_mouth": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 54,
+      "answer_turns": [
+        55
+      ],
+      "question": "जैसे, मुँह खोलने में कोई समस्या हो रहा है?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "white_or_red_patch_mouth": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 58,
+      "answer_turns": [
+        59
+      ],
+      "question": "patches वगैरह या लाल ऐसा तो कुछ नहीं है?",
+      "answer": "नहीं नहीं।",
+      "note": ""
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "difficulty_chewing_swallowing": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 62,
+      "answer_turns": [
+        63
+      ],
+      "question": "कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?",
+      "answer": "नहीं।",
+      "note": ""
+    }
+  },
+  "needs_review": [
+    "foh_name"
+  ]
+}

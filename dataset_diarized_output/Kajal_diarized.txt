@@ -1,0 +1,92 @@
+CLINICIAN: आपका नाम क्या है?
+RESPONDENT: काजल।
+CLINICIAN: उम्र क्या होगा?
+RESPONDENT: 26 साल।
+CLINICIAN: कितना पढ़ी हैं?
+RESPONDENT: B.Sc. Nursing.
+CLINICIAN: Occupation क्या है?
+RESPONDENT: Care Nursing Officer.
+CLINICIAN: शादी हो गई है?
+RESPONDENT: नहीं।
+CLINICIAN: पता बताइए?
+RESPONDENT: बरेली।
+CLINICIAN: mobile number?
+RESPONDENT: Father name Virendra Kumar.
+CLINICIAN: monthly income?
+RESPONDENT: 25,000.
+CLINICIAN: आपके पास कोई health insurance है जैसे आयुष्मान card होगा ESI वगैरह?
+RESPONDENT: नहीं।
+CLINICIAN: वजन कितना होगा?
+RESPONDENT: 35-38 kg।
+CLINICIAN: पहले आपको कभी कोई ऐसी बीमारी BP sugar जैसे कुछ भी हुआ है BP की?
+RESPONDENT: नहीं।
+CLINICIAN: कभी आपने cancer का कोई जांच कराया है?
+RESPONDENT: नहीं।
+CLINICIAN: आपके घर में कभी किसी को cancer हुआ है?
+RESPONDENT: नहीं।
+CLINICIAN: तंबाकू या शराब पी पीती हैं?
+RESPONDENT: नहीं।
+CLINICIAN: कभी cigarette पिया है, गुटखा खाया, खैनी?
+RESPONDENT: का खाया।
+CLINICIAN: शराब भी कभी नहीं पी?
+RESPONDENT: नहीं।
+CLINICIAN: exercise वगैरह daily करती हैं, कभी-कभी?
+RESPONDENT: कभी कभी।
+CLINICIAN: Daily?
+RESPONDENT: Daily.
+CLINICIAN: मांसाहारी हैं या शाकाहारी हैं?
+RESPONDENT: vegetarian.
+CLINICIAN: fast food वगैरह खाती हैं?
+RESPONDENT: हाँ।
+CLINICIAN: कभी ऐसा हुआ कि 6 महीने में अचानक से आपका बहुत ज़्यादा वज़न कम हो गया हो?
+RESPONDENT: नहीं।
+CLINICIAN: बुखार, कमजोरी काफी लंबे समय से?
+RESPONDENT: नहीं।
+CLINICIAN: कोई ऐसा घाव वगैरह हुआ है जो ठीक ना हो रहा हो?
+RESPONDENT: नहीं।
+CLINICIAN: body में कहीं कोई गांठ, कोई सूजन बहुत लंबे समय से हो?
+RESPONDENT: नहीं।
+CLINICIAN: कहीं पे ऐसा दर्द हो रहा हो लेकिन पता नहीं कि क्यों दर्द हो रहा है?
+RESPONDENT: नहीं।
+CLINICIAN: कहीं से खून आ रहा हो शरीर में?
+RESPONDENT: में।
+CLINICIAN: लंबे समय से कोई बीमारी हो TB?
+RESPONDENT: नहीं।
+CLINICIAN: जैसे, मुँह खोलने में कोई समस्या हो रहा है?
+RESPONDENT: नहीं।
+CLINICIAN: मुंह में कहीं सफेद?
+RESPONDENT: नहीं।
+CLINICIAN: patches वगैरह या लाल ऐसा तो कुछ नहीं है?
+RESPONDENT: नहीं नहीं।
+CLINICIAN: मुंह में कोई घाव वगैरह?
+RESPONDENT: नहीं।
+CLINICIAN: कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?
+RESPONDENT: नहीं।
+CLINICIAN: छाती में कोई गांठ वगैरह?
+RESPONDENT: नहीं।
+CLINICIAN: nipple से कोई discharge वगैरह तो नहीं आता है?
+RESPONDENT: नहीं।
+CLINICIAN: breast का जो भी shape size है इसमें तो कोई changes तो नहीं है?
+RESPONDENT: नहीं।
+CLINICIAN: breast में तो कभी दर्द नहीं होता है periods के time में?
+RESPONDENT: ना।
+CLINICIAN: नहीं?
+RESPONDENT: नहीं।
+RESPONDENT: भैया इतना call करोगे तब ना।
+CLINICIAN: कोई abnormal bleeding वगैरह हुआ है?
+RESPONDENT: नहीं।
+RESPONDENT: पीते बैठते मैं भी पीता। नहीं।
+CLINICIAN: कोई ऐसा vaginal discharge हो रहा हो जिसमें से गंदी smell आती हो ऐसा तो कुछ भी नहीं है?
+RESPONDENT: ऐसा तो कुछ भी नहीं है।
+CLINICIAN: कभी cervical screening वगेरह कराए? Pap smear वगेरह जांच कराए अंदर से?
+RESPONDENT: नहीं।
+RESPONDENT: कराया।
+CLINICIAN: लंबे समय से खांसी तो नहीं आ रहा है?
+RESPONDENT: नहीं।
+CLINICIAN: बलगम में खून?
+RESPONDENT: नहीं।
+CLINICIAN: सांस लेने में दिक्कत?
+RESPONDENT: नहीं।
+CLINICIAN: सीने में दर्द?
+RESPONDENT: नहीं।
+RESPONDENT: नहीं, नहीं।

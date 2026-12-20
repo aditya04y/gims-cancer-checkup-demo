@@ -1,0 +1,557 @@
+{
+  "form_name": "Cancer Health Check up",
+  "institution": "Government Institute of Medical Science, G. Noida",
+  "schema_version": "1.0",
+  "sections": [
+    "Header",
+    "Demographics",
+    "ClinAnthroIndicators",
+    "History",
+    "RiskFactors",
+    "GeneralSymptoms",
+    "OralCancer"
+  ],
+  "fields": [
+    {
+      "field_id": "form_id",
+      "section": "Header",
+      "label_en": "ID",
+      "type": "string"
+    },
+    {
+      "field_id": "cr_no",
+      "section": "Header",
+      "label_en": "CR No",
+      "type": "string",
+      "description": "Central registration number of the hospital"
+    },
+    {
+      "field_id": "form_date",
+      "section": "Header",
+      "label_en": "Date",
+      "type": "string",
+      "format": "DD/MM/YYYY"
+    },
+    {
+      "field_id": "participant_code",
+      "section": "Header",
+      "label_en": "Participant code (handwritten at top, e.g. Pt-2)",
+      "type": "string",
+      "required": false
+    },
+    {
+      "field_id": "name",
+      "section": "Demographics",
+      "label_en": "Name",
+      "type": "string",
+      "required": true
+    },
+    {
+      "field_id": "age",
+      "section": "Demographics",
+      "label_en": "Age",
+      "type": "integer",
+      "unit": "years",
+      "min": 0,
+      "max": 120
+    },
+    {
+      "field_id": "dob",
+      "section": "Demographics",
+      "label_en": "DOB",
+      "type": "string",
+      "format": "DD/MM/YYYY"
+    },
+    {
+      "field_id": "sex",
+      "section": "Demographics",
+      "label_en": "Sex",
+      "type": "string",
+      "values": [
+        "M",
+        "F",
+        "T",
+        "U"
+      ]
+    },
+    {
+      "field_id": "education",
+      "section": "Demographics",
+      "label_en": "Education",
+      "type": "string"
+    },
+    {
+      "field_id": "occupation",
+      "section": "Demographics",
+      "label_en": "Occupation",
+      "type": "string"
+    },
+    {
+      "field_id": "marital_status",
+      "section": "Demographics",
+      "label_en": "Marital Status",
+      "type": "string",
+      "values": [
+        "Single",
+        "Married",
+        "Widowed",
+        "Divorced/Separated"
+      ]
+    },
+    {
+      "field_id": "address",
+      "section": "Demographics",
+      "label_en": "Address",
+      "type": "string"
+    },
+    {
+      "field_id": "self_mobile_no",
+      "section": "Demographics",
+      "label_en": "Mob",
+      "type": "string",
+      "pattern": "^[6-9][0-9]{9}$"
+    },
+    {
+      "field_id": "foh_name",
+      "section": "Demographics",
+      "label_en": "Father's/Husband's Name",
+      "type": "string",
+      "children": [
+        {
+          "field_id": "foh_mobile_no",
+          "section": "Demographics",
+          "label_en": "Mob",
+          "type": "string",
+          "pattern": "^[6-9][0-9]{9}$"
+        }
+      ]
+    },
+    {
+      "field_id": "monthly_fam_income",
+      "section": "Demographics",
+      "label_en": "Monthly Family Income",
+      "type": "number",
+      "unit": "INR",
+      "description": "Convert words to a number when entering, e.g. '2 lacs' = 200000"
+    },
+    {
+      "field_id": "health_insurance",
+      "section": "Demographics",
+      "label_en": "Health Insurance Ayushman/ESIC/Other",
+      "type": "string",
+      "values": [
+        "Ayushman",
+        "ESIC",
+        "Other",
+        "None"
+      ],
+      "children": [
+        {
+          "field_id": "health_insurance_other",
+          "section": "Demographics",
+          "label_en": "If Other, specify",
+          "type": "string",
+          "show_if": {
+            "health_insurance": "Other"
+          }
+        }
+      ]
+    },
+    {
+      "field_id": "weight",
+      "section": "ClinAnthroIndicators",
+      "label_en": "Weight",
+      "type": "number",
+      "unit": "kg"
+    },
+    {
+      "field_id": "height",
+      "section": "ClinAnthroIndicators",
+      "label_en": "Height",
+      "type": "number",
+      "unit": "cm",
+      "description": "If written in feet and inches, convert: 5'2\" = 157.5 cm"
+    },
+    {
+      "field_id": "bmi",
+      "section": "ClinAnthroIndicators",
+      "label_en": "BMI",
+      "type": "number",
+      "unit": "kg/m2",
+      "derived_from": [
+        "weight",
+        "height"
+      ],
+      "formula": "weight / (height/100)^2"
+    },
+    {
+      "field_id": "pulse",
+      "section": "ClinAnthroIndicators",
+      "label_en": "Pulse",
+      "type": "integer",
+      "unit": "beats/min",
+      "description": "Heart rate measured at the radial artery"
+    },
+    {
+      "field_id": "rr",
+      "section": "ClinAnthroIndicators",
+      "label_en": "RR",
+      "type": "integer",
+      "unit": "breaths/min",
+      "description": "Respiratory rate"
+    },
+    {
+      "field_id": "bp",
+      "section": "ClinAnthroIndicators",
+      "label_en": "BP",
+      "type": "object",
+      "description": "Blood pressure",
+      "children": [
+        {
+          "field_id": "bp_systolic",
+          "section": "ClinAnthroIndicators",
+          "label_en": "Systolic",
+          "type": "integer",
+          "unit": "mmHg"
+        },
+        {
+          "field_id": "bp_diastolic",
+          "section": "ClinAnthroIndicators",
+          "label_en": "Diastolic",
+          "type": "integer",
+          "unit": "mmHg"
+        }
+      ]
+    },
+    {
+      "field_id": "past_medical_history",
+      "section": "History",
+      "label_en": "Past medical history (Diabetes/Htn/Other)",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "children": [
+        {
+          "field_id": "pmh_conditions",
+          "section": "History",
+          "label_en": "If yes, specify",
+          "type": "array",
+          "multi": true,
+          "values": [
+            "Diabetes",
+            "Hypertension",
+            "Other"
+          ],
+          "show_if": {
+            "past_medical_history": "Y"
+          }
+        },
+        {
+          "field_id": "pmh_other_specify",
+          "section": "History",
+          "label_en": "Other, specify",
+          "type": "string",
+          "show_if": {
+            "pmh_conditions": "Other"
+          }
+        },
+        {
+          "field_id": "pmh_duration",
+          "section": "History",
+          "label_en": "Duration",
+          "type": "string",
+          "show_if": {
+            "past_medical_history": "Y"
+          }
+        }
+      ]
+    },
+    {
+      "field_id": "ever_screened_cancer",
+      "section": "History",
+      "label_en": "Ever screened for any cancer (Breast, Oral, Cervical)",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "children": [
+        {
+          "field_id": "screened_cancer_types",
+          "section": "History",
+          "label_en": "Which cancer(s)",
+          "type": "array",
+          "multi": true,
+          "values": [
+            "Breast",
+            "Oral",
+            "Cervical"
+          ],
+          "show_if": {
+            "ever_screened_cancer": "Y"
+          }
+        }
+      ]
+    },
+    {
+      "field_id": "family_history_cancer",
+      "section": "History",
+      "label_en": "Family history of cancer",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "children": [
+        {
+          "field_id": "family_history_specify",
+          "section": "History",
+          "label_en": "If yes",
+          "type": "string",
+          "show_if": {
+            "family_history_cancer": "Y"
+          }
+        }
+      ]
+    },
+    {
+      "field_id": "consume_tobacco_or_alcohol",
+      "section": "History",
+      "label_en": "Consume Tobacco or Alcohol",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "children": [
+        {
+          "field_id": "tobacco_alcohol_duration",
+          "section": "History",
+          "label_en": "Duration",
+          "type": "string",
+          "show_if": {
+            "consume_tobacco_or_alcohol": "Y"
+          }
+        }
+      ]
+    },
+    {
+      "field_id": "tobacco_use",
+      "section": "RiskFactors",
+      "label_en": "Do you currently use tobacco in any form?",
+      "type": "string",
+      "values": [
+        "No",
+        "Smoked",
+        "Smokeless",
+        "Both"
+      ],
+      "value_labels": {
+        "Smoked": "Yes - Smoked (cigarette/bidi)",
+        "Smokeless": "Yes - Smokeless (gutkha, khaini, pan with tobacco)"
+      },
+      "children": [
+        {
+          "field_id": "tobacco_duration",
+          "section": "RiskFactors",
+          "label_en": "Duration of tobacco use",
+          "type": "string",
+          "values": [
+            "<5 years",
+            "5-10 years",
+            ">10 years"
+          ],
+          "show_if": {
+            "tobacco_use": [
+              "Smoked",
+              "Smokeless",
+              "Both"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "field_id": "physical_activity",
+      "section": "RiskFactors",
+      "label_en": "Physical activity level",
+      "type": "string",
+      "values": [
+        "Regular",
+        "Occasional",
+        "Sedentary"
+      ],
+      "value_labels": {
+        "Regular": "Regular (>150 min/week)"
+      }
+    },
+    {
+      "field_id": "alcohol_consumption",
+      "section": "RiskFactors",
+      "label_en": "Alcohol consumption",
+      "type": "string",
+      "values": [
+        "Never",
+        "Occasional",
+        "Regular"
+      ],
+      "value_labels": {
+        "Regular": "Regular (>1 time/week)"
+      }
+    },
+    {
+      "field_id": "diet_pattern",
+      "section": "RiskFactors",
+      "label_en": "Dietary habits",
+      "type": "string",
+      "values": [
+        "Predominantly vegetarian",
+        "Mixed"
+      ]
+    },
+    {
+      "field_id": "frequent_fried_processed_food",
+      "section": "RiskFactors",
+      "label_en": "Frequent intake of fried/processed food",
+      "type": "boolean"
+    },
+    {
+      "field_id": "fast_food_habit",
+      "section": "RiskFactors",
+      "label_en": "Fast food habit (frequently fast food)",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ]
+    },
+    {
+      "field_id": "unexplained_weight_loss",
+      "section": "GeneralSymptoms",
+      "label_en": "Unexplained weight loss?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 1,
+      "recall_period": "6 months"
+    },
+    {
+      "field_id": "persistent_fever_fatigue",
+      "section": "GeneralSymptoms",
+      "label_en": "Persistent fever or fatigue?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 2,
+      "recall_period": "6 months"
+    },
+    {
+      "field_id": "non_healing_ulcer",
+      "section": "GeneralSymptoms",
+      "label_en": "Any non-healing ulcer or wound?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 3
+    },
+    {
+      "field_id": "lump_or_swelling",
+      "section": "GeneralSymptoms",
+      "label_en": "Any lump or swelling anywhere in the body?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 4,
+      "recall_period": "6 months"
+    },
+    {
+      "field_id": "persistent_pain",
+      "section": "GeneralSymptoms",
+      "label_en": "Persistent pain without known cause?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 5,
+      "recall_period": "6 months"
+    },
+    {
+      "field_id": "bleeding_any_site",
+      "section": "GeneralSymptoms",
+      "label_en": "Bleeding from any site",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 6,
+      "recall_period": "6 months"
+    },
+    {
+      "field_id": "known_chronic_illness",
+      "section": "GeneralSymptoms",
+      "label_en": "Known chronic illness (DM/HTN/TB)?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 7
+    },
+    {
+      "field_id": "difficulty_opening_mouth",
+      "section": "OralCancer",
+      "label_en": "Difficulty in opening mouth?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 1
+    },
+    {
+      "field_id": "white_or_red_patch_mouth",
+      "section": "OralCancer",
+      "label_en": "White or red patch in mouth?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 2
+    },
+    {
+      "field_id": "mouth_ulcer_over_2_weeks",
+      "section": "OralCancer",
+      "label_en": "Ulcer in mouth lasting >2 weeks?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 3
+    },
+    {
+      "field_id": "difficulty_chewing_swallowing",
+      "section": "OralCancer",
+      "label_en": "Difficulty in chewing or swallowing?",
+      "type": "string",
+      "values": [
+        "Y",
+        "N"
+      ],
+      "item_no": 4
+    }
+  ]
+}

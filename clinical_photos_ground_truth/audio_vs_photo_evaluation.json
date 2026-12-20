@@ -1,0 +1,1467 @@
+{
+  "paired_patients": [
+    "Praveen",
+    "Priyanshi",
+    "Swarnima",
+    "Uday"
+  ],
+  "audio_only_unpaired": [
+    "Kajal"
+  ],
+  "photo_only_unpaired": [
+    "ManojKumar"
+  ],
+  "schema_keys": 53,
+  "strict": {
+    "per_patient": {
+      "Praveen": {
+        "fields": 53,
+        "tp": 27,
+        "fp": 8,
+        "fn": 9,
+        "tn": 15,
+        "substitutions": 6,
+        "insertions": 2,
+        "deletions": 3,
+        "pred_populated": 35,
+        "gold_populated": 36,
+        "precision": 0.7714285714285715,
+        "recall": 0.75,
+        "f1": 0.7605633802816902,
+        "accuracy": 0.7924528301886793,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 6,
+            "fp": 6,
+            "fn": 5,
+            "tn": 1,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "tn": 4,
+            "fields": 7
+          },
+          "History": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "tn": 5,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 2,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "participant_code",
+            "section": "Header",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "Patient 3"
+          },
+          {
+            "field_id": "name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Dr Praveen Kumar Sharma",
+            "photo_gt": "Praveen KrShn"
+          },
+          {
+            "field_id": "sex",
+            "section": "Demographics",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "M",
+            "photo_gt": null
+          },
+          {
+            "field_id": "education",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "MBBS complete PGJ Community Medicine",
+            "photo_gt": "MBBS"
+          },
+          {
+            "field_id": "occupation",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "community medicine JR ship",
+            "photo_gt": "PGJR"
+          },
+          {
+            "field_id": "address",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Bareilly",
+            "photo_gt": "Bareily"
+          },
+          {
+            "field_id": "self_mobile_no",
+            "section": "Demographics",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "9557383341",
+            "photo_gt": null
+          },
+          {
+            "field_id": "foh_mobile_no",
+            "section": "Demographics",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "9537383341"
+          },
+          {
+            "field_id": "family_history_specify",
+            "section": "History",
+            "error_type": "substitution",
+            "audio_pred": "cancer mother",
+            "photo_gt": "Breast"
+          },
+          {
+            "field_id": "frequent_fried_processed_food",
+            "section": "RiskFactors",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": false
+          },
+          {
+            "field_id": "white_or_red_patch_mouth",
+            "section": "OralCancer",
+            "error_type": "substitution",
+            "audio_pred": "Y",
+            "photo_gt": "N"
+          }
+        ]
+      },
+      "Priyanshi": {
+        "fields": 53,
+        "tp": 24,
+        "fp": 11,
+        "fn": 11,
+        "tn": 15,
+        "substitutions": 8,
+        "insertions": 3,
+        "deletions": 3,
+        "pred_populated": 35,
+        "gold_populated": 35,
+        "precision": 0.6857142857142857,
+        "recall": 0.6857142857142857,
+        "f1": 0.6857142857142857,
+        "accuracy": 0.7358490566037735,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 5,
+            "fp": 7,
+            "fn": 7,
+            "tn": 1,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 0,
+            "tn": 4,
+            "fields": 7
+          },
+          "History": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "tn": 5,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 2,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "participant_code",
+            "section": "Header",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "Patient 1"
+          },
+          {
+            "field_id": "name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Priyanshi",
+            "photo_gt": "Priyanshi Chauhan"
+          },
+          {
+            "field_id": "dob",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "06/07/2000",
+            "photo_gt": "06/07/2006"
+          },
+          {
+            "field_id": "occupation",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "PGJRO Community Medicine Department",
+            "photo_gt": "PGJR community med"
+          },
+          {
+            "field_id": "address",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Ghaziabad",
+            "photo_gt": "Sanjay Nagar, Delhi"
+          },
+          {
+            "field_id": "self_mobile_no",
+            "section": "Demographics",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "9315567783",
+            "photo_gt": null
+          },
+          {
+            "field_id": "foh_name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Mr Pramod Kumar",
+            "photo_gt": "P. Banod"
+          },
+          {
+            "field_id": "foh_mobile_no",
+            "section": "Demographics",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "9315567883"
+          },
+          {
+            "field_id": "monthly_fam_income",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": 100000,
+            "photo_gt": 1250000
+          },
+          {
+            "field_id": "height",
+            "section": "ClinAnthroIndicators",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": 157.5,
+            "photo_gt": null
+          },
+          {
+            "field_id": "bmi",
+            "section": "ClinAnthroIndicators",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": 28.2,
+            "photo_gt": null
+          },
+          {
+            "field_id": "family_history_specify",
+            "section": "History",
+            "error_type": "substitution",
+            "audio_pred": "maternal grandmother had Breast Cancer",
+            "photo_gt": "Breast"
+          },
+          {
+            "field_id": "frequent_fried_processed_food",
+            "section": "RiskFactors",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": false
+          },
+          {
+            "field_id": "mouth_ulcer_over_2_weeks",
+            "section": "OralCancer",
+            "error_type": "substitution",
+            "audio_pred": "Y",
+            "photo_gt": "N"
+          }
+        ]
+      },
+      "Swarnima": {
+        "fields": 53,
+        "tp": 31,
+        "fp": 4,
+        "fn": 6,
+        "tn": 15,
+        "substitutions": 3,
+        "insertions": 1,
+        "deletions": 3,
+        "pred_populated": 35,
+        "gold_populated": 37,
+        "precision": 0.8857142857142857,
+        "recall": 0.8378378378378378,
+        "f1": 0.8611111111111112,
+        "accuracy": 0.8679245283018868,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 9,
+            "fp": 3,
+            "fn": 3,
+            "tn": 2,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "tn": 4,
+            "fields": 7
+          },
+          "History": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 0,
+            "tn": 1,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "participant_code",
+            "section": "Header",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "Pt-2"
+          },
+          {
+            "field_id": "dob",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "30/05/1995",
+            "photo_gt": "03/05/1995"
+          },
+          {
+            "field_id": "occupation",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "PG J R Community Medicine Department",
+            "photo_gt": "PGR"
+          },
+          {
+            "field_id": "foh_name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Raja Vashne",
+            "photo_gt": "Raja Vaishrey"
+          },
+          {
+            "field_id": "height",
+            "section": "ClinAnthroIndicators",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": 157.5
+          },
+          {
+            "field_id": "bmi",
+            "section": "ClinAnthroIndicators",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": 25.8
+          },
+          {
+            "field_id": "fast_food_habit",
+            "section": "RiskFactors",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          }
+        ]
+      },
+      "Uday": {
+        "fields": 53,
+        "tp": 12,
+        "fp": 16,
+        "fn": 9,
+        "tn": 22,
+        "substitutions": 6,
+        "insertions": 10,
+        "deletions": 3,
+        "pred_populated": 28,
+        "gold_populated": 21,
+        "precision": 0.42857142857142855,
+        "recall": 0.5714285714285714,
+        "f1": 0.48979591836734687,
+        "accuracy": 0.6415094339622641,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 4,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 6,
+            "fp": 5,
+            "fn": 5,
+            "tn": 3,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 6,
+            "fields": 7
+          },
+          "History": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "tn": 6,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "tn": 2,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 0,
+            "tn": 1,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "education",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Masters",
+            "photo_gt": "Graduation"
+          },
+          {
+            "field_id": "address",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Mu2 sector Mu2",
+            "photo_gt": "MW-2"
+          },
+          {
+            "field_id": "self_mobile_no",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "9454892198",
+            "photo_gt": "9454821986"
+          },
+          {
+            "field_id": "foh_name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "L K Prakash",
+            "photo_gt": "Mr. aulat prakas"
+          },
+          {
+            "field_id": "health_insurance",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Ayushman",
+            "photo_gt": "None"
+          },
+          {
+            "field_id": "past_medical_history",
+            "section": "History",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "N"
+          },
+          {
+            "field_id": "family_history_cancer",
+            "section": "History",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "N"
+          },
+          {
+            "field_id": "alcohol_consumption",
+            "section": "RiskFactors",
+            "error_type": "substitution",
+            "audio_pred": "Never",
+            "photo_gt": "Occasional"
+          },
+          {
+            "field_id": "frequent_fried_processed_food",
+            "section": "RiskFactors",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": false
+          },
+          {
+            "field_id": "unexplained_weight_loss",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "Y",
+            "photo_gt": null
+          },
+          {
+            "field_id": "persistent_fever_fatigue",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "non_healing_ulcer",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "lump_or_swelling",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "persistent_pain",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "bleeding_any_site",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "difficulty_opening_mouth",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "white_or_red_patch_mouth",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "mouth_ulcer_over_2_weeks",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "difficulty_chewing_swallowing",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          }
+        ]
+      }
+    },
+    "macro_mean": {
+      "precision": 0.6928571428571428,
+      "recall": 0.7112451737451737,
+      "f1": 0.6992961738686085,
+      "accuracy": 0.7594339622641509
+    },
+    "micro_pooled": {
+      "tp": 94,
+      "fp": 39,
+      "fn": 35,
+      "tn": 67,
+      "total_fields": 212,
+      "precision": 0.706766917293233,
+      "recall": 0.7286821705426356,
+      "f1": 0.717557251908397,
+      "accuracy": 0.7594339622641509
+    },
+    "by_section": {
+      "Header": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "tn": 13,
+        "fields": 16,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.8125
+      },
+      "Demographics": {
+        "tp": 26,
+        "fp": 21,
+        "fn": 20,
+        "tn": 7,
+        "fields": 56,
+        "precision": 0.5531914893617021,
+        "recall": 0.5652173913043478,
+        "f1": 0.5591397849462365,
+        "accuracy": 0.5892857142857143
+      },
+      "ClinAnthroIndicators": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2,
+        "tn": 18,
+        "fields": 28,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "accuracy": 0.8571428571428571
+      },
+      "History": {
+        "tp": 15,
+        "fp": 2,
+        "fn": 4,
+        "tn": 21,
+        "fields": 40,
+        "precision": 0.8823529411764706,
+        "recall": 0.7894736842105263,
+        "f1": 0.8333333333333333,
+        "accuracy": 0.9
+      },
+      "RiskFactors": {
+        "tp": 16,
+        "fp": 2,
+        "fn": 4,
+        "tn": 7,
+        "fields": 28,
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1": 0.8421052631578948,
+        "accuracy": 0.8214285714285714
+      },
+      "GeneralSymptoms": {
+        "tp": 21,
+        "fp": 6,
+        "fn": 0,
+        "tn": 1,
+        "fields": 28,
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1": 0.8750000000000001,
+        "accuracy": 0.7857142857142857
+      },
+      "OralCancer": {
+        "tp": 10,
+        "fp": 6,
+        "fn": 2,
+        "tn": 0,
+        "fields": 16,
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1": 0.7142857142857143,
+        "accuracy": 0.625
+      }
+    }
+  },
+  "clinically_normalized": {
+    "per_patient": {
+      "Praveen": {
+        "fields": 53,
+        "tp": 28,
+        "fp": 7,
+        "fn": 8,
+        "tn": 15,
+        "substitutions": 5,
+        "insertions": 2,
+        "deletions": 3,
+        "pred_populated": 35,
+        "gold_populated": 36,
+        "precision": 0.8,
+        "recall": 0.7777777777777778,
+        "f1": 0.7887323943661971,
+        "accuracy": 0.8113207547169812,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 4,
+            "tn": 1,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "tn": 4,
+            "fields": 7
+          },
+          "History": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "tn": 5,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 2,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "participant_code",
+            "section": "Header",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "Patient 3"
+          },
+          {
+            "field_id": "name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Dr Praveen Kumar Sharma",
+            "photo_gt": "Praveen KrShn"
+          },
+          {
+            "field_id": "sex",
+            "section": "Demographics",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "M",
+            "photo_gt": null
+          },
+          {
+            "field_id": "occupation",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "community medicine JR ship",
+            "photo_gt": "PGJR"
+          },
+          {
+            "field_id": "address",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Bareilly",
+            "photo_gt": "Bareily"
+          },
+          {
+            "field_id": "self_mobile_no",
+            "section": "Demographics",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "9557383341",
+            "photo_gt": null
+          },
+          {
+            "field_id": "foh_mobile_no",
+            "section": "Demographics",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "9537383341"
+          },
+          {
+            "field_id": "family_history_specify",
+            "section": "History",
+            "error_type": "substitution",
+            "audio_pred": "cancer mother",
+            "photo_gt": "Breast"
+          },
+          {
+            "field_id": "frequent_fried_processed_food",
+            "section": "RiskFactors",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": false
+          },
+          {
+            "field_id": "white_or_red_patch_mouth",
+            "section": "OralCancer",
+            "error_type": "substitution",
+            "audio_pred": "Y",
+            "photo_gt": "N"
+          }
+        ]
+      },
+      "Priyanshi": {
+        "fields": 53,
+        "tp": 25,
+        "fp": 10,
+        "fn": 10,
+        "tn": 15,
+        "substitutions": 7,
+        "insertions": 3,
+        "deletions": 3,
+        "pred_populated": 35,
+        "gold_populated": 35,
+        "precision": 0.7142857142857143,
+        "recall": 0.7142857142857143,
+        "f1": 0.7142857142857143,
+        "accuracy": 0.7547169811320755,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 6,
+            "fp": 6,
+            "fn": 6,
+            "tn": 1,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 0,
+            "tn": 4,
+            "fields": 7
+          },
+          "History": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 1,
+            "tn": 5,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 1,
+            "tn": 2,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 1,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "participant_code",
+            "section": "Header",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "Patient 1"
+          },
+          {
+            "field_id": "dob",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "06/07/2000",
+            "photo_gt": "06/07/2006"
+          },
+          {
+            "field_id": "occupation",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "PGJRO Community Medicine Department",
+            "photo_gt": "PGJR community med"
+          },
+          {
+            "field_id": "address",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Ghaziabad",
+            "photo_gt": "Sanjay Nagar, Delhi"
+          },
+          {
+            "field_id": "self_mobile_no",
+            "section": "Demographics",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "9315567783",
+            "photo_gt": null
+          },
+          {
+            "field_id": "foh_name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Mr Pramod Kumar",
+            "photo_gt": "P. Banod"
+          },
+          {
+            "field_id": "foh_mobile_no",
+            "section": "Demographics",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "9315567883"
+          },
+          {
+            "field_id": "monthly_fam_income",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": 100000,
+            "photo_gt": 1250000
+          },
+          {
+            "field_id": "height",
+            "section": "ClinAnthroIndicators",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": 157.5,
+            "photo_gt": null
+          },
+          {
+            "field_id": "bmi",
+            "section": "ClinAnthroIndicators",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": 28.2,
+            "photo_gt": null
+          },
+          {
+            "field_id": "family_history_specify",
+            "section": "History",
+            "error_type": "substitution",
+            "audio_pred": "maternal grandmother had Breast Cancer",
+            "photo_gt": "Breast"
+          },
+          {
+            "field_id": "frequent_fried_processed_food",
+            "section": "RiskFactors",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": false
+          },
+          {
+            "field_id": "mouth_ulcer_over_2_weeks",
+            "section": "OralCancer",
+            "error_type": "substitution",
+            "audio_pred": "Y",
+            "photo_gt": "N"
+          }
+        ]
+      },
+      "Swarnima": {
+        "fields": 53,
+        "tp": 31,
+        "fp": 4,
+        "fn": 6,
+        "tn": 15,
+        "substitutions": 3,
+        "insertions": 1,
+        "deletions": 3,
+        "pred_populated": 35,
+        "gold_populated": 37,
+        "precision": 0.8857142857142857,
+        "recall": 0.8378378378378378,
+        "f1": 0.8611111111111112,
+        "accuracy": 0.8679245283018868,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 3,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 9,
+            "fp": 3,
+            "fn": 3,
+            "tn": 2,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "tn": 4,
+            "fields": 7
+          },
+          "History": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "tn": 5,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 0,
+            "tn": 1,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "participant_code",
+            "section": "Header",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "Pt-2"
+          },
+          {
+            "field_id": "dob",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "30/05/1995",
+            "photo_gt": "03/05/1995"
+          },
+          {
+            "field_id": "occupation",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "PG J R Community Medicine Department",
+            "photo_gt": "PGR"
+          },
+          {
+            "field_id": "foh_name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Raja Vashne",
+            "photo_gt": "Raja Vaishrey"
+          },
+          {
+            "field_id": "height",
+            "section": "ClinAnthroIndicators",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": 157.5
+          },
+          {
+            "field_id": "bmi",
+            "section": "ClinAnthroIndicators",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": 25.8
+          },
+          {
+            "field_id": "fast_food_habit",
+            "section": "RiskFactors",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          }
+        ]
+      },
+      "Uday": {
+        "fields": 53,
+        "tp": 12,
+        "fp": 16,
+        "fn": 9,
+        "tn": 22,
+        "substitutions": 6,
+        "insertions": 10,
+        "deletions": 3,
+        "pred_populated": 28,
+        "gold_populated": 21,
+        "precision": 0.42857142857142855,
+        "recall": 0.5714285714285714,
+        "f1": 0.48979591836734687,
+        "accuracy": 0.6415094339622641,
+        "section_counts": {
+          "Header": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 4,
+            "fields": 4
+          },
+          "Demographics": {
+            "tp": 6,
+            "fp": 5,
+            "fn": 5,
+            "tn": 3,
+            "fields": 14
+          },
+          "ClinAnthroIndicators": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 6,
+            "fields": 7
+          },
+          "History": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "tn": 6,
+            "fields": 10
+          },
+          "RiskFactors": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 2,
+            "tn": 2,
+            "fields": 7
+          },
+          "GeneralSymptoms": {
+            "tp": 0,
+            "fp": 6,
+            "fn": 0,
+            "tn": 1,
+            "fields": 7
+          },
+          "OralCancer": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "tn": 0,
+            "fields": 4
+          }
+        },
+        "mismatches": [
+          {
+            "field_id": "education",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Masters",
+            "photo_gt": "Graduation"
+          },
+          {
+            "field_id": "address",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Mu2 sector Mu2",
+            "photo_gt": "MW-2"
+          },
+          {
+            "field_id": "self_mobile_no",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "9454892198",
+            "photo_gt": "9454821986"
+          },
+          {
+            "field_id": "foh_name",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "L K Prakash",
+            "photo_gt": "Mr. aulat prakas"
+          },
+          {
+            "field_id": "health_insurance",
+            "section": "Demographics",
+            "error_type": "substitution",
+            "audio_pred": "Ayushman",
+            "photo_gt": "None"
+          },
+          {
+            "field_id": "past_medical_history",
+            "section": "History",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "N"
+          },
+          {
+            "field_id": "family_history_cancer",
+            "section": "History",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": "N"
+          },
+          {
+            "field_id": "alcohol_consumption",
+            "section": "RiskFactors",
+            "error_type": "substitution",
+            "audio_pred": "Never",
+            "photo_gt": "Occasional"
+          },
+          {
+            "field_id": "frequent_fried_processed_food",
+            "section": "RiskFactors",
+            "error_type": "deletion_missed_in_audio",
+            "audio_pred": null,
+            "photo_gt": false
+          },
+          {
+            "field_id": "unexplained_weight_loss",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "Y",
+            "photo_gt": null
+          },
+          {
+            "field_id": "persistent_fever_fatigue",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "non_healing_ulcer",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "lump_or_swelling",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "persistent_pain",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "bleeding_any_site",
+            "section": "GeneralSymptoms",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "difficulty_opening_mouth",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "white_or_red_patch_mouth",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "mouth_ulcer_over_2_weeks",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          },
+          {
+            "field_id": "difficulty_chewing_swallowing",
+            "section": "OralCancer",
+            "error_type": "insertion_extra_in_audio",
+            "audio_pred": "N",
+            "photo_gt": null
+          }
+        ]
+      }
+    },
+    "macro_mean": {
+      "precision": 0.7071428571428571,
+      "recall": 0.7253324753324752,
+      "f1": 0.7134812845325924,
+      "accuracy": 0.7688679245283019
+    },
+    "micro_pooled": {
+      "tp": 96,
+      "fp": 37,
+      "fn": 33,
+      "tn": 67,
+      "total_fields": 212,
+      "precision": 0.7218045112781954,
+      "recall": 0.7441860465116279,
+      "f1": 0.7328244274809159,
+      "accuracy": 0.7688679245283019
+    },
+    "by_section": {
+      "Header": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "tn": 13,
+        "fields": 16,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.8125
+      },
+      "Demographics": {
+        "tp": 28,
+        "fp": 19,
+        "fn": 18,
+        "tn": 7,
+        "fields": 56,
+        "precision": 0.5957446808510638,
+        "recall": 0.6086956521739131,
+        "f1": 0.6021505376344086,
+        "accuracy": 0.625
+      },
+      "ClinAnthroIndicators": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2,
+        "tn": 18,
+        "fields": 28,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "accuracy": 0.8571428571428571
+      },
+      "History": {
+        "tp": 15,
+        "fp": 2,
+        "fn": 4,
+        "tn": 21,
+        "fields": 40,
+        "precision": 0.8823529411764706,
+        "recall": 0.7894736842105263,
+        "f1": 0.8333333333333333,
+        "accuracy": 0.9
+      },
+      "RiskFactors": {
+        "tp": 16,
+        "fp": 2,
+        "fn": 4,
+        "tn": 7,
+        "fields": 28,
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1": 0.8421052631578948,
+        "accuracy": 0.8214285714285714
+      },
+      "GeneralSymptoms": {
+        "tp": 21,
+        "fp": 6,
+        "fn": 0,
+        "tn": 1,
+        "fields": 28,
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1": 0.8750000000000001,
+        "accuracy": 0.7857142857142857
+      },
+      "OralCancer": {
+        "tp": 10,
+        "fp": 6,
+        "fn": 2,
+        "tn": 0,
+        "fields": 16,
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1": 0.7142857142857143,
+        "accuracy": 0.625
+      }
+    }
+  }
+}

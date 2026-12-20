@@ -1,0 +1,69 @@
+CLINICIAN: नमस्ते मेरा नाम Dr. स्वर्णिमा है। मैं आपसे कुछ question पूछना चाहूंगी। आपका नाम?
+RESPONDENT: Dr. प्रवीण कुमार शर्मा
+CLINICIAN: आपकी उम्र?
+RESPONDENT: 30.
+CLINICIAN: आपका date of birth?
+RESPONDENT: 3195.
+CLINICIAN: आपने पढ़ाई कहाँ तक की है?
+RESPONDENT: मेरा MBBS complete है अभी PGJ और Community Medicine में।
+CLINICIAN: आप काम क्या करते हैं?
+RESPONDENT: अभी community medicine में JR ship.
+CLINICIAN: आप शादीशुदा हैं?
+RESPONDENT: नहीं।
+CLINICIAN: आपका पता क्या है?
+RESPONDENT: मैं Bareilly का रहने वाला हूँ।
+CLINICIAN: आपके पिता का नाम?
+RESPONDENT: भगवान दास शर्मा।
+CLINICIAN: Mobile number.
+RESPONDENT: 955738. double 341.
+CLINICIAN: आपकी monthly family income कितनी होती है?
+RESPONDENT: 1,00,000.
+CLINICIAN: आपने किसी भी Government की कोई ऐसी scheme जैसे Ayushman, ESIC में कहीं भी enroll कराया है?
+RESPONDENT: नहीं नहीं।
+CLINICIAN: आपका weight?
+RESPONDENT: 58.
+CLINICIAN: आपकी height?
+RESPONDENT: 168.
+CLINICIAN: आपको कभी पहले कोई लंबी बीमारी रही हो जैसे diabetes, BP, शुगर?
+RESPONDENT: नहीं।
+CLINICIAN: आपने कभी भी किसी भी cancer के जांच करायी है?
+RESPONDENT: नहीं।
+CLINICIAN: cervical, breast, oral. घर में किसी को भी कभी family में cancer?
+RESPONDENT: मैं cancer. मम्मी को।
+CLINICIAN: किस चीज का?
+RESPONDENT: Best.
+CLINICIAN: आपने कभी तंबाकू का सेवन किया है?
+RESPONDENT: नहीं।
+CLINICIAN: तंबाकू, alcohol?
+RESPONDENT: नहीं।
+CLINICIAN: आपने कभी भी तंबाकू का सेवन किया है?
+RESPONDENT: नहीं।
+CLINICIAN: आप शाकाहारी हैं या mix लेते हैं?
+RESPONDENT: शाकाहारी
+CLINICIAN: अब शारीरिक physical activity आप कितनी करते हैं रोजमर्रा में?
+RESPONDENT: रोज़ 1 घंटा।
+CLINICIAN: 1 घंटा।
+RESPONDENT: हम्म।
+CLINICIAN: अब मैं कुछ cancer के लिए related कोई symptoms होते हैं उनके related question पूछना चाहूंगी।
+RESPONDENT: जी।
+CLINICIAN: आपका वज़न पिछले 6 महीने में कभी कम हुआ हो?
+RESPONDENT: नहीं।
+CLINICIAN: पिछले 6 महीने में आपको बुखार या थकान रही हो?
+RESPONDENT: नहीं।
+CLINICIAN: कोई ऐसा घाव शरीर में जो लंबे समय तक हो और ठीक ना हुआ हो।
+RESPONDENT: नहीं।
+CLINICIAN: शरीर में कहीं पर गांठ। पिछले 6 महीने में?
+RESPONDENT: नहीं।
+CLINICIAN: दर्द को किसी कारण किसी वजह से आपको रहा हो?
+RESPONDENT: नहीं, ऐसा नहीं है कुछ।
+CLINICIAN: शरीर के किसी भी जगह से आपको खून निकला हो पिछले 6 महीने में?
+RESPONDENT: नहीं।
+CLINICIAN: लंबे समय की बीमारी तो आपको नहीं है। मुंह खोलने में आपको कभी तकलीफ रही हो?
+RESPONDENT: नहीं।
+CLINICIAN: मुंह में लाल या सफेद color का घाव?
+RESPONDENT: जी।
+CLINICIAN: कोई ऐसा घाव मुँह में जो पिछले 2 हफ्ते में कभी ठीक ना हुआ हो?
+RESPONDENT: नहीं।
+CLINICIAN: कभी चबाने में या?
+RESPONDENT: कोई दिक्कत नहीं।
+CLINICIAN: कोई दिक्कत नहीं हो। आपका धन्यवाद।

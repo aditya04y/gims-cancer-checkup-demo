@@ -1,0 +1,66 @@
+CLINICIAN: नमस्ते Ma'am, मेरा नाम Doctor प्रियांशी चौहान है। मैं आपसे कुछ सवाल पूछना चाहती हूं। आपका नाम क्या है?
+RESPONDENT: स्वर्णिमा।
+CLINICIAN: और आपकी उम्र?
+RESPONDENT: 30.
+CLINICIAN: और आपकी date of birth क्या है?
+RESPONDENT: 30-5-1995.
+CLINICIAN: और आपने कहाँ तक पढ़ाई करी है?
+RESPONDENT: मैंने MBBS किया हुआ है।
+CLINICIAN: और अब अभी आप क्या job कर रहे हैं?
+RESPONDENT: मैं PG J.R. हूँ, Community Medicine Department में।
+CLINICIAN: आपकी शादी हो गई है।
+RESPONDENT: हाँ जी।
+CLINICIAN: और आपका address क्या है?
+RESPONDENT: Noida.
+CLINICIAN: आपके पति का नाम क्या है?
+RESPONDENT: राजा वाष्णे.
+CLINICIAN: आप अपना phone number बता देंगे मेरे को?
+RESPONDENT: 9634551537.
+CLINICIAN: आपकी महीने की family income कितनी है? 1 महीने में।
+RESPONDENT: 2,00,000.
+CLINICIAN: आपने कोई health insurance जैसे कि government का चल रहा है Ayushman, ESIC, किसी में आपने आप avail कर रही हैं कोई?
+RESPONDENT: का चल रहा है।
+RESPONDENT: नहीं।
+RESPONDENT: नहीं।
+CLINICIAN: आपका वज़न कितना होगा?
+RESPONDENT: 64.
+CLINICIAN: और height.
+RESPONDENT: भाई। तो
+CLINICIAN: आपको कोई लंबी बीमारी रही है जैसे कि diabetes, hyper BP? ऐसी कोई बीमारी?
+RESPONDENT: नहीं जी।
+CLINICIAN: आपने कभी किसी तरीके के cancer की जांच कराई है जैसे कि breast cancer, oral cancer?
+RESPONDENT: हाँ।
+RESPONDENT: हाँ।
+CLINICIAN: किस cancer की?
+RESPONDENT: Cervical
+CLINICIAN: आपकी family में कोई है जिसे कभी cancer रहा हो?
+RESPONDENT: है
+RESPONDENT: जिसे नहीं।
+CLINICIAN: आपने कभी शराब या फिर तंबाकू का सेवन किया है?
+RESPONDENT: नहीं।
+CLINICIAN: आप किस तरह का खाना खाती हैं? vegetarian हैं मतलब या फिर मांस भी खाती हैं या फिर fried food ज्यादा खाते हैं या बाहर का खाना ज्यादा खाते हैं?
+RESPONDENT: या बाहर का।
+RESPONDENT: Vegetarian.
+CLINICIAN: आप daily exercise करते हो या फिर कभी-कभी करते हो या बिल्कुल ही exercise नहीं हो पाती?
+RESPONDENT: बिल्कुल ही नहीं हो पाती।
+CLINICIAN: अब कुछ सवाल हैं जो cancer से related symptoms हैं उनसे उनके कुछ सवाल हैं तो आप बताइएगा आपको ऐसा कुछ रहा है या नहीं रहा है कभी अभी पिछले 6 महीने में बिना किसी वजह आपका वज़न कम हुआ है?
+RESPONDENT: नहीं।
+CLINICIAN: कब आपको पिछले 6 महीने में लंबा लंबा बुखार या फिर थकान रही है?
+RESPONDENT: नहीं।
+CLINICIAN: कभी ऐसा हुआ है कि कोई घाव रहा हो, वो ठीक ना हो रहा हो कोई लंबे समय से?
+RESPONDENT: नहीं।
+CLINICIAN: कोई सूजन या फिर किसी तरह की गांठ body शरीर में बन रही हो पिछले 6 महीने में?
+RESPONDENT: नहीं।
+CLINICIAN: बहुत लंबा दर्द रहा हो शरीर में पिछले 6 महीने में किसी भी शरीर के हिस्से में।
+RESPONDENT: नहीं।
+CLINICIAN: किसी भी body के किसी भी part से खून निकल रहा हो पिछले 6 महीने में लगातार।
+CLINICIAN: कोई लंबी बीमारी तो नहीं है आपको?
+CLINICIAN: ऐसा हुआ है कि आपको मुँह खोलने में कभी कोई दिक्कत हो रही हो?
+RESPONDENT: नहीं।
+CLINICIAN: कोई सफेद या लाल रंग का घाव मुंह के आसपास हो रहा हो या मुंह के अंदर हो रहा हो।
+RESPONDENT: नहीं।
+CLINICIAN: ऐसा कोई मुँह में घाव है जो 2 हफ्ते से ज्यादा है अभी आपके?
+RESPONDENT: नहीं।
+CLINICIAN: खाना चबाने या फिर निगलने में कोई दिक्कत?
+RESPONDENT: नहीं।
+CLINICIAN: Okay धन्यवाद।

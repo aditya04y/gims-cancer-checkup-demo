@@ -1,0 +1,659 @@
+{
+  "request_id": "20261208_f98159d2-f290-4c42-a3e8-183b5ed681ee",
+  "transcript": "नमस्ते, मेरा नाम Dr. स्वर्णिमा है। मैं आपसे कुछ प्रश्न पूछना चाहूंगी। आपका नाम? प्रियान जी चौहान। आपकी उम्र? 26 साल। आपका date of birth? 6 July 2000. आपने कहाँ तक पढ़ाई की है? मैं MBBS graduate हूँ। आप काम क्या करते हो? मैं अभी PGJRO Community Medicine Department में हूँ। आपकी शादी हुई है? नहीं अभी मेरी शादी नहीं हुई। आपका पता क्या है? मैं संजय नगर गाजियाबाद में रहती हूँ। आपके पिता का नाम? Mr. Pramod Kumar. आपकी महीने की family income कितनी होगी? 1,00,000 करीब। आपका mobile number? 9315567783. आपने किसी भी government scheme में enroll कराया है जैसे Ayushman, insurance, ESI? नहीं। आपका वज़न? 70. आपकी height? 5 ft 2 in. आपको कोई ऐसी कोई लंबी बीमारी रही है जैसे diabetes, hypertension जैसी कोई? नहीं। आपने कभी भी cancer के लिए कहीं भी जांच कराई है? breast, oral, cervical जैसे? नहीं। आपकी family में किसी को cancer है? हाँ, मैं नानी को था। Breast Cancer का। आपने कभी भी alcohol या तंबाकू का सेवन किया है? नहीं। आपने कभी भी तंबाकू का सेवन किया है हाल फिलहाल में? नहीं। किसी भी form में, बीड़ी, cigarette. नहीं। शराब कभी लियो नहीं। आप शाकाहारी हैं या मांसाहारी हैं? मतलब शाकाहारी और मसालेदार दोनों खा। दोनों खाते हैं। हाँ। आप रोजाना कोई ऐसी शारीरिक मेहनत होती है जैसे घूमना, फिरना, चलना, दौड़ना। नहीं। आपका वज़न हाल फिलहाल पिछले 6 महीने में कम हुआ है? नहीं। आपको हाल फिलहाल में कभी बुखार बहुत लंबे समय तक रहा हो? नहीं। कोई ऐसी घाव जो कभी 6 महीने में हर हाल में भरा ना हो या बहुत समय लगा हो भरने में। नहीं है सब कुछ नहीं है। कहीं पे भी गांठ या कोई swelling जैसी। नहीं। शरीर में कहीं पर है। दर्द आपको पिछले 6 महीने में कहीं पर हुआ हो। नहीं। किसी भी जगह से खून निकलना, कभी कुछ ऐसा हुआ है? नहीं। कोई लंबी बीमारी है आपको? नहीं, नहीं रही है। आपको मुँह खोलने में दिक्कत हुई हो कभी? नहीं। मुंह के आसपास लाल या सफेद घाव, मुंह के अंदर। नहीं के अंदर। नहीं। कोई ऐसा घाव मुँह में हो जो पिछले 2 हफ़्ते तक सही ना हुआ हो या उसे लंबे समय तक। Yes. आपको कुछ खाने या चबाने में कभी दिक्कत आई हो? नहीं। आपका धन्यवाद। Thank you.",
+  "timestamps": {
+    "words": [
+      "नमस्ते, मेरा नाम Dr. स्वर्णिमा है। मैं आपसे कुछ प्रश्न पूछना चाहूंगी। आपका नाम?",
+      "प्रियान जी चौहान।",
+      "आपकी उम्र?",
+      "26 साल।",
+      "आपका date of birth?",
+      "6 July 2000.",
+      "आपने कहाँ तक पढ़ाई की है?",
+      "मैं MBBS graduate हूँ।",
+      "आप काम क्या करते हो?",
+      "मैं अभी PGJRO Community Medicine Department में हूँ।",
+      "आपकी शादी हुई है?",
+      "नहीं अभी मेरी शादी नहीं हुई।",
+      "आपका पता क्या है?",
+      "मैं संजय नगर गाजियाबाद में रहती हूँ।",
+      "आपके पिता का नाम?",
+      "Mr. Pramod Kumar.",
+      "आपकी महीने की family income कितनी होगी?",
+      "1,00,000 करीब।",
+      "आपका mobile number?",
+      "9315567783.",
+      "आपने किसी भी government scheme में enroll कराया है जैसे Ayushman, insurance, ESI?",
+      "नहीं।",
+      "आपका वज़न?",
+      "70.",
+      "आपकी height?",
+      "5 ft 2 in.",
+      "आपको कोई ऐसी कोई लंबी बीमारी रही है जैसे diabetes, hypertension जैसी कोई?",
+      "नहीं।",
+      "आपने कभी भी cancer के लिए कहीं भी जांच कराई है? breast, oral, cervical जैसे?",
+      "नहीं।",
+      "आपकी family में किसी को cancer है?",
+      "हाँ, मैं नानी को था।",
+      "Breast Cancer का।",
+      "आपने कभी भी alcohol या तंबाकू का सेवन किया है?",
+      "नहीं।",
+      "आपने कभी भी तंबाकू का सेवन किया है हाल फिलहाल में?",
+      "नहीं।",
+      "किसी भी form में, बीड़ी, cigarette.",
+      "नहीं।",
+      "शराब कभी लियो नहीं।",
+      "आप शाकाहारी हैं या मांसाहारी हैं?",
+      "मतलब शाकाहारी और मसालेदार दोनों खा।",
+      "दोनों खाते हैं।",
+      "हाँ।",
+      "आप रोजाना कोई ऐसी",
+      "शारीरिक मेहनत होती है जैसे घूमना, फिरना, चलना, दौड़ना।",
+      "नहीं।",
+      "आपका वज़न हाल फिलहाल पिछले 6 महीने में कम हुआ है?",
+      "नहीं।",
+      "आपको हाल फिलहाल में कभी बुखार बहुत लंबे समय तक रहा हो?",
+      "नहीं।",
+      "कोई ऐसी घाव जो कभी 6 महीने में हर हाल में भरा ना हो या बहुत समय लगा हो भरने में।",
+      "नहीं है सब कुछ नहीं है।",
+      "कहीं पे भी गांठ या कोई swelling जैसी।",
+      "नहीं।",
+      "शरीर में कहीं पर है।",
+      "दर्द आपको पिछले 6 महीने में कहीं पर हुआ हो।",
+      "नहीं।",
+      "किसी भी जगह से खून निकलना, कभी कुछ ऐसा हुआ है? नहीं।",
+      "कोई लंबी बीमारी है आपको? नहीं, नहीं रही है।",
+      "आपको मुँह खोलने में दिक्कत हुई हो कभी?",
+      "नहीं।",
+      "मुंह के आसपास लाल या सफेद घाव, मुंह के अंदर।",
+      "नहीं के अंदर।",
+      "नहीं।",
+      "कोई ऐसा घाव मुँह में हो जो पिछले 2 हफ़्ते तक सही ना हुआ हो या उसे लंबे समय तक।",
+      "Yes.",
+      "आपको कुछ खाने या चबाने में कभी दिक्कत आई हो?",
+      "नहीं।",
+      "आपका धन्यवाद।",
+      "Thank you."
+    ],
+    "start_time_seconds": [
+      0.01,
+      5.05,
+      6.05,
+      6.85,
+      7.83,
+      9.05,
+      10.51,
+      11.97,
+      13.63,
+      14.95,
+      17.65,
+      18.71,
+      20.21,
+      22.03,
+      23.95,
+      25.09,
+      26.83,
+      31.33,
+      32.97,
+      34.17,
+      38.05,
+      43.17,
+      45.11,
+      46.35,
+      47.69,
+      48.71,
+      53.19,
+      57.73,
+      60.61,
+      65.63,
+      67.77,
+      69.65,
+      73.29,
+      77.69,
+      80.71,
+      84.49,
+      88.99,
+      90.67,
+      92.93,
+      96.73,
+      110.03,
+      114.43,
+      116.15,
+      116.91,
+      118.47,
+      122.03,
+      127.31,
+      131.57,
+      134.93,
+      137.57,
+      141.45,
+      142.49,
+      148.57,
+      150.25,
+      152.71,
+      152.99,
+      155.77,
+      158.67,
+      160.75,
+      171.97,
+      175.97,
+      178.97,
+      181.01,
+      183.65,
+      184.61,
+      189.61,
+      193.03,
+      195.57,
+      198.67,
+      200.25,
+      201.31
+    ],
+    "end_time_seconds": [
+      5.05,
+      6.07,
+      6.85,
+      7.83,
+      8.99,
+      10.41,
+      11.97,
+      13.63,
+      14.95,
+      17.71,
+      18.73,
+      20.21,
+      22.03,
+      23.95,
+      25.09,
+      26.47,
+      31.17,
+      32.37,
+      34.15,
+      37.53,
+      43.17,
+      43.67,
+      45.97,
+      47.09,
+      48.55,
+      49.93,
+      57.71,
+      58.27,
+      65.63,
+      66.15,
+      69.59,
+      71.35,
+      74.41,
+      80.83,
+      81.17,
+      88.89,
+      89.53,
+      92.83,
+      93.45,
+      98.81,
+      113.77,
+      116.21,
+      116.91,
+      117.27,
+      120.65,
+      127.31,
+      127.89,
+      134.49,
+      135.47,
+      141.45,
+      142.01,
+      148.69,
+      149.75,
+      152.71,
+      153.09,
+      154.19,
+      158.61,
+      159.25,
+      165.57,
+      174.67,
+      179.01,
+      179.49,
+      184.57,
+      184.29,
+      185.13,
+      194.29,
+      193.51,
+      198.67,
+      199.21,
+      201.23,
+      201.95
+    ]
+  },
+  "diarized_transcript": {
+    "entries": [
+      {
+        "transcript": "नमस्ते, मेरा नाम Dr. स्वर्णिमा है। मैं आपसे कुछ प्रश्न पूछना चाहूंगी। आपका नाम?",
+        "start_time_seconds": 0.01,
+        "end_time_seconds": 5.05,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "प्रियान जी चौहान।",
+        "start_time_seconds": 5.05,
+        "end_time_seconds": 6.07,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपकी उम्र?",
+        "start_time_seconds": 6.05,
+        "end_time_seconds": 6.85,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "26 साल।",
+        "start_time_seconds": 6.85,
+        "end_time_seconds": 7.83,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपका date of birth?",
+        "start_time_seconds": 7.83,
+        "end_time_seconds": 8.99,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "6 July 2000.",
+        "start_time_seconds": 9.05,
+        "end_time_seconds": 10.41,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपने कहाँ तक पढ़ाई की है?",
+        "start_time_seconds": 10.51,
+        "end_time_seconds": 11.97,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "मैं MBBS graduate हूँ।",
+        "start_time_seconds": 11.97,
+        "end_time_seconds": 13.63,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आप काम क्या करते हो?",
+        "start_time_seconds": 13.63,
+        "end_time_seconds": 14.95,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "मैं अभी PGJRO Community Medicine Department में हूँ।",
+        "start_time_seconds": 14.95,
+        "end_time_seconds": 17.71,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपकी शादी हुई है?",
+        "start_time_seconds": 17.65,
+        "end_time_seconds": 18.73,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं अभी मेरी शादी नहीं हुई।",
+        "start_time_seconds": 18.71,
+        "end_time_seconds": 20.21,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपका पता क्या है?",
+        "start_time_seconds": 20.21,
+        "end_time_seconds": 22.03,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "मैं संजय नगर गाजियाबाद में रहती हूँ।",
+        "start_time_seconds": 22.03,
+        "end_time_seconds": 23.95,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपके पिता का नाम?",
+        "start_time_seconds": 23.95,
+        "end_time_seconds": 25.09,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "Mr. Pramod Kumar.",
+        "start_time_seconds": 25.09,
+        "end_time_seconds": 26.47,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपकी महीने की family income कितनी होगी?",
+        "start_time_seconds": 26.83,
+        "end_time_seconds": 31.17,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "1,00,000 करीब।",
+        "start_time_seconds": 31.33,
+        "end_time_seconds": 32.37,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपका mobile number?",
+        "start_time_seconds": 32.97,
+        "end_time_seconds": 34.15,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "9315567783.",
+        "start_time_seconds": 34.17,
+        "end_time_seconds": 37.53,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपने किसी भी government scheme में enroll कराया है जैसे Ayushman, insurance, ESI?",
+        "start_time_seconds": 38.05,
+        "end_time_seconds": 43.17,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 43.17,
+        "end_time_seconds": 43.67,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपका वज़न?",
+        "start_time_seconds": 45.11,
+        "end_time_seconds": 45.97,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "70.",
+        "start_time_seconds": 46.35,
+        "end_time_seconds": 47.09,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपकी height?",
+        "start_time_seconds": 47.69,
+        "end_time_seconds": 48.55,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "5 ft 2 in.",
+        "start_time_seconds": 48.71,
+        "end_time_seconds": 49.93,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपको कोई ऐसी कोई लंबी बीमारी रही है जैसे diabetes, hypertension जैसी कोई?",
+        "start_time_seconds": 53.19,
+        "end_time_seconds": 57.71,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 57.73,
+        "end_time_seconds": 58.27,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपने कभी भी cancer के लिए कहीं भी जांच कराई है? breast, oral, cervical जैसे?",
+        "start_time_seconds": 60.61,
+        "end_time_seconds": 65.63,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 65.63,
+        "end_time_seconds": 66.15,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपकी family में किसी को cancer है?",
+        "start_time_seconds": 67.77,
+        "end_time_seconds": 69.59,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "हाँ, मैं नानी को था।",
+        "start_time_seconds": 69.65,
+        "end_time_seconds": 71.35,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "Breast Cancer का।",
+        "start_time_seconds": 73.29,
+        "end_time_seconds": 74.41,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपने कभी भी alcohol या तंबाकू का सेवन किया है?",
+        "start_time_seconds": 77.69,
+        "end_time_seconds": 80.83,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 80.71,
+        "end_time_seconds": 81.17,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपने कभी भी तंबाकू का सेवन किया है हाल फिलहाल में?",
+        "start_time_seconds": 84.49,
+        "end_time_seconds": 88.89,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 88.99,
+        "end_time_seconds": 89.53,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "किसी भी form में, बीड़ी, cigarette.",
+        "start_time_seconds": 90.67,
+        "end_time_seconds": 92.83,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 92.93,
+        "end_time_seconds": 93.45,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "शराब कभी लियो नहीं।",
+        "start_time_seconds": 96.73,
+        "end_time_seconds": 98.81,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "आप शाकाहारी हैं या मांसाहारी हैं?",
+        "start_time_seconds": 110.03,
+        "end_time_seconds": 113.77,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "मतलब शाकाहारी और मसालेदार दोनों खा।",
+        "start_time_seconds": 114.43,
+        "end_time_seconds": 116.21,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "दोनों खाते हैं।",
+        "start_time_seconds": 116.15,
+        "end_time_seconds": 116.91,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "हाँ।",
+        "start_time_seconds": 116.91,
+        "end_time_seconds": 117.27,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आप रोजाना कोई ऐसी",
+        "start_time_seconds": 118.47,
+        "end_time_seconds": 120.65,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "शारीरिक मेहनत होती है जैसे घूमना, फिरना, चलना, दौड़ना।",
+        "start_time_seconds": 122.03,
+        "end_time_seconds": 127.31,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 127.31,
+        "end_time_seconds": 127.89,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपका वज़न हाल फिलहाल पिछले 6 महीने में कम हुआ है?",
+        "start_time_seconds": 131.57,
+        "end_time_seconds": 134.49,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 134.93,
+        "end_time_seconds": 135.47,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपको हाल फिलहाल में कभी बुखार बहुत लंबे समय तक रहा हो?",
+        "start_time_seconds": 137.57,
+        "end_time_seconds": 141.45,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 141.45,
+        "end_time_seconds": 142.01,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "कोई ऐसी घाव जो कभी 6 महीने में हर हाल में भरा ना हो या बहुत समय लगा हो भरने में।",
+        "start_time_seconds": 142.49,
+        "end_time_seconds": 148.69,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं है सब कुछ नहीं है।",
+        "start_time_seconds": 148.57,
+        "end_time_seconds": 149.75,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "कहीं पे भी गांठ या कोई swelling जैसी।",
+        "start_time_seconds": 150.25,
+        "end_time_seconds": 152.71,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 152.71,
+        "end_time_seconds": 153.09,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "शरीर में कहीं पर है।",
+        "start_time_seconds": 152.99,
+        "end_time_seconds": 154.19,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "दर्द आपको पिछले 6 महीने में कहीं पर हुआ हो।",
+        "start_time_seconds": 155.77,
+        "end_time_seconds": 158.61,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 158.67,
+        "end_time_seconds": 159.25,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "किसी भी जगह से खून निकलना, कभी कुछ ऐसा हुआ है? नहीं।",
+        "start_time_seconds": 160.75,
+        "end_time_seconds": 165.57,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "कोई लंबी बीमारी है आपको? नहीं, नहीं रही है।",
+        "start_time_seconds": 171.97,
+        "end_time_seconds": 174.67,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "आपको मुँह खोलने में दिक्कत हुई हो कभी?",
+        "start_time_seconds": 175.97,
+        "end_time_seconds": 179.01,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 178.97,
+        "end_time_seconds": 179.49,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "मुंह के आसपास लाल या सफेद घाव, मुंह के अंदर।",
+        "start_time_seconds": 181.01,
+        "end_time_seconds": 184.57,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं के अंदर।",
+        "start_time_seconds": 183.65,
+        "end_time_seconds": 184.29,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 184.61,
+        "end_time_seconds": 185.13,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "कोई ऐसा घाव मुँह में हो जो पिछले 2 हफ़्ते तक सही ना हुआ हो या उसे लंबे समय तक।",
+        "start_time_seconds": 189.61,
+        "end_time_seconds": 194.29,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "Yes.",
+        "start_time_seconds": 193.03,
+        "end_time_seconds": 193.51,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपको कुछ खाने या चबाने में कभी दिक्कत आई हो?",
+        "start_time_seconds": 195.57,
+        "end_time_seconds": 198.67,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "नहीं।",
+        "start_time_seconds": 198.67,
+        "end_time_seconds": 199.21,
+        "speaker_id": "1"
+      },
+      {
+        "transcript": "आपका धन्यवाद।",
+        "start_time_seconds": 200.25,
+        "end_time_seconds": 201.23,
+        "speaker_id": "0"
+      },
+      {
+        "transcript": "Thank you.",
+        "start_time_seconds": 201.31,
+        "end_time_seconds": 201.95,
+        "speaker_id": "1"
+      }
+    ]
+  },
+  "language_code": "hi-IN",
+  "language_probability": null,
+  "audio_hash": "003a9760a28cb5cc803592eea1b9b1f4",
+  "audio_mime": "audio/wav"
+}

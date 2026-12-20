@@ -1,0 +1,142 @@
+patient_id,turn_index,speaker,entity_text,label,assertion
+Kajal,1,RESPONDENT,काजल,Symptom,PRESENT
+Kajal,21,RESPONDENT,38 केजी,Lab/Measurement,PRESENT
+Kajal,22,CLINICIAN,बिमारी,Disease/Problem,ABSENT
+Kajal,22,CLINICIAN,B.P,Disease/Problem,ABSENT
+Kajal,22,CLINICIAN,सुगर,Disease/Problem,ABSENT
+Kajal,24,CLINICIAN,कैंसर,Disease/Problem,ABSENT
+Kajal,28,CLINICIAN,तबाकू,Social/Family History,ABSENT
+Kajal,28,CLINICIAN,शराप,Social/Family History,ABSENT
+Kajal,34,CLINICIAN,शराब,Social/Family History,ABSENT
+Kajal,37,CLINICIAN,मांसारी,Anatomical Site,PRESENT
+Kajal,38,RESPONDENT,वेजिटेरियन,Diet,PRESENT
+Kajal,43,CLINICIAN,बुखार,Symptom,PRESENT
+Kajal,43,CLINICIAN,कमजोडी,Symptom,PRESENT
+Kajal,45,CLINICIAN,घाउ,Symptom,PRESENT
+Kajal,47,CLINICIAN,गांट,Symptom,ABSENT
+Kajal,47,CLINICIAN,सूजन,Symptom,PRESENT
+Kajal,51,CLINICIAN,खून,Symptom,PRESENT
+Kajal,55,CLINICIAN,मुँ,Anatomical Site,PRESENT
+Kajal,55,CLINICIAN,सफेद,Symptom,ABSENT
+Kajal,55,CLINICIAN,patches,Symptom,ABSENT
+Kajal,55,CLINICIAN,लाल,Symptom,ABSENT
+Kajal,58,RESPONDENT,छाती,Anatomical Site,PRESENT
+Kajal,59,CLINICIAN,निपल,Anatomical Site,PRESENT
+Kajal,59,CLINICIAN,डिस्चार्ज,Symptom,ABSENT
+Kajal,61,CLINICIAN,सेप,Anatomical Site,PRESENT
+Kajal,61,CLINICIAN,साइज,Lab/Measurement,PRESENT
+Kajal,63,CLINICIAN,ब्रेस्ट,Anatomical Site,PRESENT
+Kajal,63,CLINICIAN,दर्द,Symptom,ABSENT
+Kajal,63,CLINICIAN,periods,Symptom,PRESENT
+Kajal,65,CLINICIAN,ब्लीडिंग,Symptom,ABSENT
+Kajal,67,CLINICIAN,बैजाइनल डिस्चार्ज,Symptom,ABSENT
+Kajal,67,CLINICIAN,गंदी स्मैल,Symptom,ABSENT
+Kajal,69,CLINICIAN,सर्वाइकल स्क्रीनिंग,Test/Investigation,ORDERED
+Kajal,69,CLINICIAN,पैप स्मेर,Test/Investigation,ORDERED
+Kajal,73,CLINICIAN,सांस लेने में दिक्कत,Symptom,PRESENT
+Kajal,75,CLINICIAN,सीने में दर्द,Symptom,PRESENT
+Praveen,5,RESPONDENT,तीन एक नाइंटिफाइब,Medication,PRESENT
+Praveen,7,RESPONDENT,बेबेस कमप्लीट,Medication,PRESENT
+Praveen,7,RESPONDENT,जीया,Medication,PRESENT
+Praveen,7,RESPONDENT,कम्योंटी मेडसिन,Medication,PRESENT
+Praveen,9,RESPONDENT,कम्योंटी मेडसिन,Medication,PRESENT
+Praveen,26,CLINICIAN,लंबी विमारी,Disease/Problem,ABSENT
+Praveen,26,CLINICIAN,डाइबिटीज,Disease/Problem,ABSENT
+Praveen,26,CLINICIAN,बीपी,Disease/Problem,ABSENT
+Praveen,26,CLINICIAN,शुगर,Disease/Problem,ABSENT
+Praveen,28,CLINICIAN,बी किसी बी कैंसर,Disease/Problem,ABSENT
+Praveen,30,CLINICIAN,सर्वाइकल,Anatomical Site,PRESENT
+Praveen,30,CLINICIAN,ब्रेस्ट,Anatomical Site,PRESENT
+Praveen,30,CLINICIAN,ओरल,Anatomical Site,PRESENT
+Praveen,33,RESPONDENT,ब्रेस्ट,Anatomical Site,PRESENT
+Praveen,34,CLINICIAN,तमबाकू,Social/Family History,ABSENT
+Praveen,36,CLINICIAN,तमबाकू,Social/Family History,ABSENT
+Praveen,36,CLINICIAN,एलकोहल,Social/Family History,ABSENT
+Praveen,41,RESPONDENT,शाकहारी,Diet,PRESENT
+Praveen,46,CLINICIAN,गंटा,Symptom,PRESENT
+Praveen,47,CLINICIAN,कैंसर,Disease/Problem,UNKNOWN
+Praveen,50,CLINICIAN,बुखार,Symptom,ABSENT
+Praveen,50,CLINICIAN,ठकान,Symptom,ABSENT
+Praveen,54,CLINICIAN,गाण्ट,Symptom,PRESENT
+Praveen,64,CLINICIAN,मुँ,Anatomical Site,PRESENT
+Praveen,64,CLINICIAN,लाल,Symptom,PRESENT
+Praveen,64,CLINICIAN,सफेट कला,Symptom,PRESENT
+Priyanshi,15,CLINICIAN,गर्मन स्कीम,Procedure/Treatment,ABSENT
+Priyanshi,15,CLINICIAN,एंड्रोल,Medication,ABSENT
+Priyanshi,15,CLINICIAN,आयुशमान,Procedure/Treatment,ABSENT
+Priyanshi,15,CLINICIAN,इंशौरेंस,Procedure/Treatment,ABSENT
+Priyanshi,15,CLINICIAN,एसाई,Procedure/Treatment,ABSENT
+Priyanshi,21,CLINICIAN,एसी कोई लंबी बिमारी,Disease/Problem,ABSENT
+Priyanshi,21,CLINICIAN,डाइबिटीज,Disease/Problem,ABSENT
+Priyanshi,21,CLINICIAN,हाइपर्टेंशन,Disease/Problem,ABSENT
+Priyanshi,23,CLINICIAN,कैंसर,Disease/Problem,ABSENT
+Priyanshi,23,CLINICIAN,ब्रेस्ट,Anatomical Site,ABSENT
+Priyanshi,23,CLINICIAN,सर्वाइकल,Anatomical Site,ABSENT
+Priyanshi,27,CLINICIAN,तमाको,Medication,PRESENT
+Priyanshi,29,CLINICIAN,तमाको,Medication,ABSENT
+Priyanshi,31,CLINICIAN,फार्म,Social/Family History,ABSENT
+Priyanshi,31,CLINICIAN,बीडी,Social/Family History,ABSENT
+Priyanshi,31,CLINICIAN,सिगरेट,Social/Family History,ABSENT
+Priyanshi,36,RESPONDENT,शाका हरी,Medication,PRESENT
+Priyanshi,36,RESPONDENT,मासा हरी,Medication,PRESENT
+Priyanshi,37,CLINICIAN,शारेरिक मेहनत,Procedure/Treatment,ABSENT
+Priyanshi,41,CLINICIAN,बुखार,Symptom,ABSENT
+Priyanshi,45,CLINICIAN,गाट,Symptom,PRESENT
+Priyanshi,45,CLINICIAN,स्वेलिंग,Symptom,PRESENT
+Priyanshi,56,CLINICIAN,मुँ,Anatomical Site,PRESENT
+Priyanshi,56,CLINICIAN,लाल,Symptom,PRESENT
+Priyanshi,56,CLINICIAN,घाओ,Symptom,PRESENT
+Priyanshi,56,CLINICIAN,मुँ,Anatomical Site,PRESENT
+Priyanshi,58,CLINICIAN,घाओ,Symptom,PRESENT
+Swarnima,1,RESPONDENT,स्वार्डेमा,Disease/Problem,PRESENT
+Swarnima,26,CLINICIAN,लंबे बिमारी,Disease/Problem,ABSENT
+Swarnima,26,CLINICIAN,diabetes,Disease/Problem,ABSENT
+Swarnima,26,CLINICIAN,hyper,Disease/Problem,ABSENT
+Swarnima,26,CLINICIAN,BP,Disease/Problem,ABSENT
+Swarnima,28,CLINICIAN,कैंसर,Disease/Problem,ABSENT
+Swarnima,28,CLINICIAN,मस्तिष्क कैंसर,Disease/Problem,ABSENT
+Swarnima,28,CLINICIAN,स्तन कैंसर,Disease/Problem,ABSENT
+Swarnima,28,CLINICIAN,मौखिक कैंसर,Disease/Problem,ABSENT
+Swarnima,30,CLINICIAN,कैंसर,Disease/Problem,UNKNOWN
+Swarnima,31,RESPONDENT,cervical,Anatomical Site,PRESENT
+Swarnima,32,CLINICIAN,cancer,Disease/Problem,ABSENT
+Swarnima,34,CLINICIAN,शराब,Social/Family History,ABSENT
+Swarnima,34,CLINICIAN,तमबाको,Social/Family History,ABSENT
+Swarnima,36,CLINICIAN,टरवा,Procedure/Treatment,PRESENT
+Swarnima,36,CLINICIAN,vegetarian,Procedure/Treatment,PRESENT
+Swarnima,36,CLINICIAN,होजानी,Procedure/Treatment,PRESENT
+Swarnima,36,CLINICIAN,phried food,Procedure/Treatment,PRESENT
+Swarnima,36,CLINICIAN,खानी,Procedure/Treatment,PRESENT
+Swarnima,38,CLINICIAN,exercise,Procedure/Treatment,PRESENT
+Swarnima,40,CLINICIAN,cancer,Disease/Problem,UNKNOWN
+Swarnima,40,CLINICIAN,symptoms,Symptom,UNKNOWN
+Swarnima,40,CLINICIAN,वज़े,Symptom,ABSENT
+Swarnima,42,CLINICIAN,भुखार,Symptom,PRESENT
+Swarnima,44,CLINICIAN,घाव,Anatomical Site,ABSENT
+Swarnima,46,CLINICIAN,सूजन,Symptom,ABSENT
+Swarnima,46,CLINICIAN,गाथ बॉड़ी,Symptom,ABSENT
+Swarnima,48,CLINICIAN,दर्द,Symptom,PRESENT
+Swarnima,48,CLINICIAN,शरीर,Anatomical Site,PRESENT
+Swarnima,50,CLINICIAN,भूडी,Anatomical Site,PRESENT
+Swarnima,50,CLINICIAN,खून,Symptom,PRESENT
+Swarnima,56,CLINICIAN,सफेद या लाल रंग का घाब,Symptom,PRESENT
+Uday,20,RESPONDENT,वजिन,Anatomical Site,PRESENT
+Uday,23,CLINICIAN,सूगर,Disease/Problem,ABSENT
+Uday,25,CLINICIAN,कैंसर,Disease/Problem,ABSENT
+Uday,26,RESPONDENT,कैंसर,Disease/Problem,ABSENT
+Uday,38,RESPONDENT,भुखार,Symptom,PRESENT
+Uday,38,RESPONDENT,कमजोड़ी,Symptom,PRESENT
+Uday,39,CLINICIAN,घाओ,Symptom,PRESENT
+Uday,39,CLINICIAN,सरीर,Anatomical Site,PRESENT
+Uday,40,RESPONDENT,दर्द,Symptom,PRESENT
+Uday,41,CLINICIAN,बिमारी,Disease/Problem,ABSENT
+Uday,41,CLINICIAN,सुगर,Disease/Problem,ABSENT
+Uday,45,CLINICIAN,मुँ,Anatomical Site,PRESENT
+Uday,45,CLINICIAN,लाल,Symptom,ABSENT
+Uday,45,CLINICIAN,सबद,Symptom,ABSENT
+Uday,46,RESPONDENT,मुँ,Anatomical Site,PRESENT
+Uday,49,CLINICIAN,सीजन,Anatomical Site,PRESENT
+Uday,49,CLINICIAN,बलगम,Symptom,ABSENT
+Uday,50,RESPONDENT,सांस लेने में कोई दिक्कट,Symptom,PRESENT
+Uday,51,CLINICIAN,सीजन,Social/Family History,PRESENT
+Uday,51,CLINICIAN,दर्ग,Symptom,PRESENT

@@ -1,0 +1,1057 @@
+{
+  "transcript": "Swarnima_diarized.txt",
+  "form": "Cancer Health Check up",
+  "schema_version": "1.0",
+  "reference_date": "2025-11-25",
+  "validation_errors": [],
+  "turns": [
+    {
+      "idx": 0,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "नमस्ते Ma'am, मेरा नाम Doctor प्रियांशी चौहान है। मैं आपसे कुछ सवाल पूछना चाहती हूं। आपका नाम क्या है?"
+    },
+    {
+      "idx": 1,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "स्वर्णिमा।"
+    },
+    {
+      "idx": 2,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "और आपकी उम्र?"
+    },
+    {
+      "idx": 3,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "30."
+    },
+    {
+      "idx": 4,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "और आपकी date of birth क्या है?"
+    },
+    {
+      "idx": 5,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "30-5-1995."
+    },
+    {
+      "idx": 6,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "और आपने कहाँ तक पढ़ाई करी है?"
+    },
+    {
+      "idx": 7,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "मैंने MBBS किया हुआ है।"
+    },
+    {
+      "idx": 8,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "और अब अभी आप क्या job कर रहे हैं?"
+    },
+    {
+      "idx": 9,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "मैं PG J.R. हूँ, Community Medicine Department में।"
+    },
+    {
+      "idx": 10,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपकी शादी हो गई है?"
+    },
+    {
+      "idx": 11,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "हाँ जी।"
+    },
+    {
+      "idx": 12,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "और आपका address क्या है?"
+    },
+    {
+      "idx": 13,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "Noida."
+    },
+    {
+      "idx": 14,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपके पति का नाम क्या है?"
+    },
+    {
+      "idx": 15,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "राजा वाशने।"
+    },
+    {
+      "idx": 16,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आप अपना phone number बता देंगे मेरे को?"
+    },
+    {
+      "idx": 17,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "9634551537."
+    },
+    {
+      "idx": 18,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपकी महीने की family income कितनी है? 1 महीने में?"
+    },
+    {
+      "idx": 19,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "2,00,000."
+    },
+    {
+      "idx": 20,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपने कोई health insurance जैसे कि government का चल रहा है Ayushman, ESIC, किसी में आपने आप avail कर रही हैं कोई?"
+    },
+    {
+      "idx": 21,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 22,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपका वज़न कितना होगा?"
+    },
+    {
+      "idx": 23,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "64."
+    },
+    {
+      "idx": 24,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "और height?"
+    },
+    {
+      "idx": 25,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "भाई। तो"
+    },
+    {
+      "idx": 26,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपको कोई लंबी बीमारी रही है जैसे कि diabetes, hyper BP? ऐसी कोई बीमारी?"
+    },
+    {
+      "idx": 27,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं जी।"
+    },
+    {
+      "idx": 28,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपने कभी किसी तरीके के cancer की जांच कराई है जैसे कि breast cancer, oral cancer?"
+    },
+    {
+      "idx": 29,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "हाँ।"
+    },
+    {
+      "idx": 30,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "किस cancer की?"
+    },
+    {
+      "idx": 31,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "Cervical"
+    },
+    {
+      "idx": 32,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपकी family में कोई है जिसे कभी cancer रहा हो?"
+    },
+    {
+      "idx": 33,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "है जिसे नहीं।"
+    },
+    {
+      "idx": 34,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आपने कभी शराब या फिर तंबाकू का सेवन किया है?"
+    },
+    {
+      "idx": 35,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 36,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आप किस तरह का खाना खाती हैं? vegetarian हैं मतलब या फिर मांस भी खाती हैं या फिर fried food ज्यादा खाते हैं या बाहर का खाना ज्यादा खाते हैं?"
+    },
+    {
+      "idx": 37,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "Vegetarian."
+    },
+    {
+      "idx": 38,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "आप daily exercise करते हो या फिर कभी-कभी करते हो या बिल्कुल ही exercise नहीं हो पाती?"
+    },
+    {
+      "idx": 39,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "बिल्कुल ही नहीं हो पाती।"
+    },
+    {
+      "idx": 40,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "अब कुछ सवाल हैं जो cancer से related symptoms हैं उनसे उनके कुछ सवाल हैं तो आप बताइएगा आपको ऐसा कुछ रहा है या नहीं रहा है कभी अभी पिछले 6 महीने में बिना किसी वजह आपका वज़न कम हुआ है?"
+    },
+    {
+      "idx": 41,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 42,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कब आपको पिछले 6 महीने में लंबा लंबा बुखार या फिर थकान रही है?"
+    },
+    {
+      "idx": 43,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 44,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कभी ऐसा हुआ है कि कोई घाव रहा हो, वो ठीक ना हो रहा हो कोई लंबे समय से?"
+    },
+    {
+      "idx": 45,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 46,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कोई सूजन या फिर किसी तरह की गांठ body शरीर में बन रही हो पिछले 6 महीने में?"
+    },
+    {
+      "idx": 47,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 48,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "बहुत लंबा दर्द रहा हो शरीर में पिछले 6 महीने में किसी भी शरीर के हिस्से में?"
+    },
+    {
+      "idx": 49,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 50,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "किसी भी body के किसी भी part से खून निकल रहा हो पिछले 6 महीने में लगातार?"
+    },
+    {
+      "idx": 51,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कोई लंबी बीमारी तो नहीं है आपको?"
+    },
+    {
+      "idx": 52,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "ऐसा हुआ है कि आपको मुँह खोलने में कभी कोई दिक्कत हो रही हो?"
+    },
+    {
+      "idx": 53,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 54,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "कोई सफेद या लाल रंग का घाव मुंह के आसपास हो रहा हो या मुंह के अंदर हो रहा हो?"
+    },
+    {
+      "idx": 55,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 56,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "ऐसा कोई मुँह में घाव है जो 2 हफ्ते से ज्यादा है अभी आपके?"
+    },
+    {
+      "idx": 57,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 58,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "खाना चबाने या फिर निगलने में कोई दिक्कत?"
+    },
+    {
+      "idx": 59,
+      "speaker": "R",
+      "orig_label": "RESPONDENT",
+      "relabeled": false,
+      "text": "नहीं।"
+    },
+    {
+      "idx": 60,
+      "speaker": "C",
+      "orig_label": "CLINICIAN",
+      "relabeled": false,
+      "text": "Okay धन्यवाद।"
+    }
+  ],
+  "fields": {
+    "form_id": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "cr_no": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "form_date": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "participant_code": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "name": {
+      "value": "Swarnima",
+      "status": "extracted",
+      "confidence": 0.75,
+      "question_turn": 0,
+      "answer_turns": [
+        1
+      ],
+      "question": "नमस्ते Ma'am, मेरा नाम Doctor प्रियांशी चौहान है। मैं आपसे कुछ सवाल पूछना चाहती हूं। आपका नाम क्या है?",
+      "answer": "स्वर्णिमा।",
+      "note": "ASR 'स्वर्णिमा' (≈Svarnima) reconciled with name hint 'Swarnima' (sim 1.00)"
+    },
+    "age": {
+      "value": 30,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 2,
+      "answer_turns": [
+        3
+      ],
+      "question": "और आपकी उम्र?",
+      "answer": "30.",
+      "note": ""
+    },
+    "dob": {
+      "value": "30/05/1995",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 4,
+      "answer_turns": [
+        5
+      ],
+      "question": "और आपकी date of birth क्या है?",
+      "answer": "30-5-1995.",
+      "note": "consistent with stated age 30"
+    },
+    "sex": {
+      "value": "F",
+      "status": "inferred",
+      "confidence": 0.9,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": "inferred from address terms/grammar: ma'am, पति का, पती का"
+    },
+    "education": {
+      "value": "MBBS",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 6,
+      "answer_turns": [
+        7
+      ],
+      "question": "और आपने कहाँ तक पढ़ाई करी है?",
+      "answer": "मैंने MBBS किया हुआ है।",
+      "note": ""
+    },
+    "occupation": {
+      "value": "PG J R Community Medicine Department",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 8,
+      "answer_turns": [
+        9
+      ],
+      "question": "और अब अभी आप क्या job कर रहे हैं?",
+      "answer": "मैं PG J.R. हूँ, Community Medicine Department में।",
+      "note": ""
+    },
+    "marital_status": {
+      "value": "Married",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 10,
+      "answer_turns": [
+        11
+      ],
+      "question": "आपकी शादी हो गई है?",
+      "answer": "हाँ जी।",
+      "note": "yes/no answer 'हाँ जी।' → Married"
+    },
+    "address": {
+      "value": "Noida",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 12,
+      "answer_turns": [
+        13
+      ],
+      "question": "और आपका address क्या है?",
+      "answer": "Noida.",
+      "note": ""
+    },
+    "self_mobile_no": {
+      "value": "9634551537",
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 16,
+      "answer_turns": [
+        17
+      ],
+      "question": "आप अपना phone number बता देंगे मेरे को?",
+      "answer": "9634551537.",
+      "note": ""
+    },
+    "foh_name": {
+      "value": "Raja Vashne",
+      "status": "extracted",
+      "confidence": 0.5,
+      "question_turn": 14,
+      "answer_turns": [
+        15
+      ],
+      "question": "आपके पति का नाम क्या है?",
+      "answer": "राजा वाशने।",
+      "note": "transliterated from ASR 'राजा वाशने' — verify spelling"
+    },
+    "foh_mobile_no": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "monthly_fam_income": {
+      "value": 200000,
+      "status": "extracted",
+      "confidence": 0.7,
+      "question_turn": 18,
+      "answer_turns": [
+        19
+      ],
+      "question": "आपकी महीने की family income कितनी है? 1 महीने में?",
+      "answer": "2,00,000.",
+      "note": ""
+    },
+    "health_insurance": {
+      "value": "None",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 20,
+      "answer_turns": [
+        21
+      ],
+      "question": "आपने कोई health insurance जैसे कि government का चल रहा है Ayushman, ESIC, किसी में आपने आप avail कर रही हैं कोई?",
+      "answer": "नहीं।",
+      "note": "negative answer"
+    },
+    "health_insurance_other": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 20,
+      "answer_turns": [
+        21
+      ],
+      "question": "आपने कोई health insurance जैसे कि government का चल रहा है Ayushman, ESIC, किसी में आपने आप avail कर रही हैं कोई?",
+      "answer": "नहीं।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "weight": {
+      "value": 64,
+      "status": "extracted",
+      "confidence": 0.9,
+      "question_turn": 22,
+      "answer_turns": [
+        23
+      ],
+      "question": "आपका वज़न कितना होगा?",
+      "answer": "64.",
+      "note": ""
+    },
+    "height": {
+      "value": null,
+      "status": "unanswered",
+      "confidence": 0.0,
+      "question_turn": 24,
+      "answer_turns": [
+        25
+      ],
+      "question": "और height?",
+      "answer": "भाई। तो",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "bmi": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "pulse": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "rr": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bp_systolic": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "bp_diastolic": {
+      "value": null,
+      "status": "not_asked",
+      "confidence": 0.0,
+      "question_turn": null,
+      "answer_turns": [],
+      "question": "",
+      "answer": "",
+      "note": ""
+    },
+    "past_medical_history": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "आपको कोई लंबी बीमारी रही है जैसे कि diabetes, hyper BP? ऐसी कोई बीमारी?",
+      "answer": "नहीं जी।",
+      "note": ""
+    },
+    "pmh_conditions": {
+      "value": [],
+      "status": "hidden",
+      "confidence": 0.7,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "आपको कोई लंबी बीमारी रही है जैसे कि diabetes, hyper BP? ऐसी कोई बीमारी?",
+      "answer": "नहीं जी।",
+      "note": "via parent question 'past_medical_history'"
+    },
+    "pmh_other_specify": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "आपको कोई लंबी बीमारी रही है जैसे कि diabetes, hyper BP? ऐसी कोई बीमारी?",
+      "answer": "नहीं जी।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "pmh_duration": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 26,
+      "answer_turns": [
+        27
+      ],
+      "question": "आपको कोई लंबी बीमारी रही है जैसे कि diabetes, hyper BP? ऐसी कोई बीमारी?",
+      "answer": "नहीं जी।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "ever_screened_cancer": {
+      "value": "Y",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 28,
+      "answer_turns": [
+        29
+      ],
+      "question": "आपने कभी किसी तरीके के cancer की जांच कराई है जैसे कि breast cancer, oral cancer?",
+      "answer": "हाँ।",
+      "note": ""
+    },
+    "screened_cancer_types": {
+      "value": [
+        "Cervical"
+      ],
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 30,
+      "answer_turns": [
+        31
+      ],
+      "question": "किस cancer की?",
+      "answer": "Cervical",
+      "note": ""
+    },
+    "family_history_cancer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 32,
+      "answer_turns": [
+        33
+      ],
+      "question": "आपकी family में कोई है जिसे कभी cancer रहा हो?",
+      "answer": "है जिसे नहीं।",
+      "note": ""
+    },
+    "family_history_specify": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.5,
+      "question_turn": 32,
+      "answer_turns": [
+        33
+      ],
+      "question": "आपकी family में कोई है जिसे कभी cancer रहा हो?",
+      "answer": "है जिसे नहीं।",
+      "note": "free text; via parent question 'family_history_cancer'; cleared (hidden by show_if; was 'jise nahin')"
+    },
+    "consume_tobacco_or_alcohol": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 34,
+      "answer_turns": [
+        35
+      ],
+      "question": "आपने कभी शराब या फिर तंबाकू का सेवन किया है?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "tobacco_alcohol_duration": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 34,
+      "answer_turns": [
+        35
+      ],
+      "question": "आपने कभी शराब या फिर तंबाकू का सेवन किया है?",
+      "answer": "नहीं।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "tobacco_use": {
+      "value": "No",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 34,
+      "answer_turns": [
+        35
+      ],
+      "question": "आपने कभी शराब या फिर तंबाकू का सेवन किया है?",
+      "answer": "नहीं।",
+      "note": "negative answer"
+    },
+    "tobacco_duration": {
+      "value": null,
+      "status": "hidden",
+      "confidence": 0.0,
+      "question_turn": 34,
+      "answer_turns": [
+        35
+      ],
+      "question": "आपने कभी शराब या फिर तंबाकू का सेवन किया है?",
+      "answer": "नहीं।",
+      "note": "question asked; answer did not contain a usable value"
+    },
+    "physical_activity": {
+      "value": "Sedentary",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 38,
+      "answer_turns": [
+        39
+      ],
+      "question": "आप daily exercise करते हो या फिर कभी-कभी करते हो या बिल्कुल ही exercise नहीं हो पाती?",
+      "answer": "बिल्कुल ही नहीं हो पाती।",
+      "note": ""
+    },
+    "alcohol_consumption": {
+      "value": "Never",
+      "status": "extracted",
+      "confidence": 0.8,
+      "question_turn": 34,
+      "answer_turns": [
+        35
+      ],
+      "question": "आपने कभी शराब या फिर तंबाकू का सेवन किया है?",
+      "answer": "नहीं।",
+      "note": "negative answer"
+    },
+    "diet_pattern": {
+      "value": "Predominantly vegetarian",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 36,
+      "answer_turns": [
+        37
+      ],
+      "question": "आप किस तरह का खाना खाती हैं? vegetarian हैं मतलब या फिर मांस भी खाती हैं या फिर fried food ज्यादा खाते हैं या बाहर का खाना ज्यादा खाते हैं?",
+      "answer": "Vegetarian.",
+      "note": ""
+    },
+    "frequent_fried_processed_food": {
+      "value": false,
+      "status": "implicit_negative",
+      "confidence": 0.4,
+      "question_turn": 36,
+      "answer_turns": [
+        37
+      ],
+      "question": "आप किस तरह का खाना खाती हैं? vegetarian हैं मतलब या फिर मांस भी खाती हैं या फिर fried food ज्यादा खाते हैं या बाहर का खाना ज्यादा खाते हैं?",
+      "answer": "Vegetarian.",
+      "note": "question asked, no objection/answer recorded; treated as negative"
+    },
+    "fast_food_habit": {
+      "value": "N",
+      "status": "implicit_negative",
+      "confidence": 0.4,
+      "question_turn": 36,
+      "answer_turns": [
+        37
+      ],
+      "question": "आप किस तरह का खाना खाती हैं? vegetarian हैं मतलब या फिर मांस भी खाती हैं या फिर fried food ज्यादा खाते हैं या बाहर का खाना ज्यादा खाते हैं?",
+      "answer": "Vegetarian.",
+      "note": "question asked, no objection/answer recorded; treated as negative"
+    },
+    "unexplained_weight_loss": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 40,
+      "answer_turns": [
+        41
+      ],
+      "question": "अब कुछ सवाल हैं जो cancer से related symptoms हैं उनसे उनके कुछ सवाल हैं तो आप बताइएगा आपको ऐसा कुछ रहा है या नहीं रहा है कभी अभी पिछले 6 महीने में बिना किसी वजह आपका वज़न कम हुआ है?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "persistent_fever_fatigue": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 42,
+      "answer_turns": [
+        43
+      ],
+      "question": "कब आपको पिछले 6 महीने में लंबा लंबा बुखार या फिर थकान रही है?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "non_healing_ulcer": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 44,
+      "answer_turns": [
+        45
+      ],
+      "question": "कभी ऐसा हुआ है कि कोई घाव रहा हो, वो ठीक ना हो रहा हो कोई लंबे समय से?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "lump_or_swelling": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 46,
+      "answer_turns": [
+        47
+      ],
+      "question": "कोई सूजन या फिर किसी तरह की गांठ body शरीर में बन रही हो पिछले 6 महीने में?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "persistent_pain": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 48,
+      "answer_turns": [
+        49
+      ],
+      "question": "बहुत लंबा दर्द रहा हो शरीर में पिछले 6 महीने में किसी भी शरीर के हिस्से में?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "bleeding_any_site": {
+      "value": "N",
+      "status": "implicit_negative",
+      "confidence": 0.4,
+      "question_turn": 50,
+      "answer_turns": [],
+      "question": "किसी भी body के किसी भी part से खून निकल रहा हो पिछले 6 महीने में लगातार?",
+      "answer": "",
+      "note": "question asked, no objection/answer recorded; treated as negative"
+    },
+    "known_chronic_illness": {
+      "value": "N",
+      "status": "implicit_negative",
+      "confidence": 0.4,
+      "question_turn": 51,
+      "answer_turns": [],
+      "question": "कोई लंबी बीमारी तो नहीं है आपको?",
+      "answer": "",
+      "note": "question asked, no objection/answer recorded; treated as negative"
+    },
+    "difficulty_opening_mouth": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 52,
+      "answer_turns": [
+        53
+      ],
+      "question": "ऐसा हुआ है कि आपको मुँह खोलने में कभी कोई दिक्कत हो रही हो?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "white_or_red_patch_mouth": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 54,
+      "answer_turns": [
+        55
+      ],
+      "question": "कोई सफेद या लाल रंग का घाव मुंह के आसपास हो रहा हो या मुंह के अंदर हो रहा हो?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 56,
+      "answer_turns": [
+        57
+      ],
+      "question": "ऐसा कोई मुँह में घाव है जो 2 हफ्ते से ज्यादा है अभी आपके?",
+      "answer": "नहीं।",
+      "note": ""
+    },
+    "difficulty_chewing_swallowing": {
+      "value": "N",
+      "status": "extracted",
+      "confidence": 0.85,
+      "question_turn": 58,
+      "answer_turns": [
+        59
+      ],
+      "question": "खाना चबाने या फिर निगलने में कोई दिक्कत?",
+      "answer": "नहीं।",
+      "note": ""
+    }
+  },
+  "needs_review": [
+    "foh_name",
+    "frequent_fried_processed_food",
+    "fast_food_habit",
+    "bleeding_any_site",
+    "known_chronic_illness"
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "patient_id": "Kajal",
+  "duration_seconds": 204.6199951171875,
+  "total_turns": 77,
+  "total_entities": 36,
+  "annotated_turns": [
+    {
+      "turn_index": 0,
+      "speaker": "CLINICIAN",
+      "text": "का नाम क्या है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "RESPONDENT",
+      "text": "काजल",
+      "entities": [
+        {
+          "text": "काजल",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"काजल\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "CLINICIAN",
+      "text": "उम्र क्या होगा?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "RESPONDENT",
+      "text": "अच्छबिश साल",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "CLINICIAN",
+      "text": "किता पढ़ी हैं?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "RESPONDENT",
+      "text": "B.Sc. Nursing",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "CLINICIAN",
+      "text": "आकूपेशन क्या है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "RESPONDENT",
+      "text": "Nursing Officer",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "CLINICIAN",
+      "text": "शादी हो गई है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "CLINICIAN",
+      "text": "पता बता है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "RESPONDENT",
+      "text": "बरेली",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "CLINICIAN",
+      "text": "मोबाईल लंबर?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "CLINICIAN",
+      "text": "फादर नेम?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "RESPONDENT",
+      "text": "वीरेंद कुमार",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "CLINICIAN",
+      "text": "मंतली इंकम?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 17,
+      "speaker": "RESPONDENT",
+      "text": "25,000",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 18,
+      "speaker": "CLINICIAN",
+      "text": "आपके पास कोई हेल्टी इंसॉरेंस है? जैसे आयुशमान कार्ड होगा? ESI वगरा?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 19,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 20,
+      "speaker": "CLINICIAN",
+      "text": "वजन कितना होगा?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 21,
+      "speaker": "RESPONDENT",
+      "text": "38 केजी",
+      "entities": [
+        {
+          "text": "38 केजी",
+          "label": "Lab/Measurement",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 7
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"38 केजी\", \"label\": \"Lab/Measurement\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 22,
+      "speaker": "CLINICIAN",
+      "text": "पहले आपको कभी कोई ऐसी बिमारी B.P, सुगर जैसे कुछ भी हुआ है?",
+      "entities": [
+        {
+          "text": "बिमारी",
+          "label": "Disease/Problem",
+          "assertion": "ABSENT",
+          "start": 22,
+          "end": 28
+        },
+        {
+          "text": "B.P",
+          "label": "Disease/Problem",
+          "assertion": "ABSENT",
+          "start": 29,
+          "end": 32
+        },
+        {
+          "text": "सुगर",
+          "label": "Disease/Problem",
+          "assertion": "ABSENT",
+          "start": 34,
+          "end": 38
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"बिमारी\", \"label\": \"Disease/Problem\", \"assertion\": \"ABSENT\"}, {\"text\": \"B.P\", \"label\": \"Disease/Problem\", \"assertion\": \"ABSENT\"}, {\"text\": \"सुगर\", \"label\": \"Disease/Problem\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 23,
+      "speaker": "RESPONDENT",
+      "text": "B.P की कभी",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 24,
+      "speaker": "CLINICIAN",
+      "text": "आपने कैंसर का कोई जाच कराया है?",
+      "entities": [
+        {
+          "text": "कैंसर",
+          "label": "Disease/Problem",
+          "assertion": "ABSENT",
+          "start": 5,
+          "end": 10
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"कैंसर\", \"label\": \"Disease/Problem\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 25,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 26,
+      "speaker": "CLINICIAN",
+      "text": "आपके घर में कभी किसी को कैंसर हुआ है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 27,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 28,
+      "speaker": "CLINICIAN",
+      "text": "तबाकू या शराप पीती है?",
+      "entities": [
+        {
+          "text": "तबाकू",
+          "label": "Social/Family History",
+          "assertion": "ABSENT",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "शराप",
+          "label": "Social/Family History",
+          "assertion": "ABSENT",
+          "start": 9,
+          "end": 13
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"तबाकू\", \"label\": \"Social/Family History\", \"assertion\": \"ABSENT\"}, {\"text\": \"शराप\", \"label\": \"Social/Family History\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 29,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 30,
+      "speaker": "CLINICIAN",
+      "text": "कभी सिगरेट पी आये?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 31,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 32,
+      "speaker": "CLINICIAN",
+      "text": "गुटका खाया, कहनी?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 33,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 34,
+      "speaker": "CLINICIAN",
+      "text": "शराप भी कभी नहीं पी",
+      "entities": [
+        {
+          "text": "शराब",
+          "label": "Social/Family History",
+          "assertion": "ABSENT",
+          "start": -1,
+          "end": -1
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"शराब\", \"label\": \"Social/Family History\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 35,
+      "speaker": "CLINICIAN",
+      "text": "एक्सिसाईज वगर है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 36,
+      "speaker": "RESPONDENT",
+      "text": "देली करती हैं कभी-कभी",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 37,
+      "speaker": "CLINICIAN",
+      "text": "देली मांसारी हैं या साकारी हैं?",
+      "entities": [
+        {
+          "text": "मांसारी",
+          "label": "Anatomical Site",
+          "assertion": "PRESENT",
+          "start": 5,
+          "end": 12
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"मांसारी\", \"label\": \"Anatomical Site\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 38,
+      "speaker": "RESPONDENT",
+      "text": "वेजिटेरियन",
+      "entities": [
+        {
+          "text": "वेजिटेरियन",
+          "label": "Diet",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 10
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"वेजिटेरियन\", \"label\": \"Diet\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 39,
+      "speaker": "CLINICIAN",
+      "text": "फास्ट फूड वगर है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 40,
+      "speaker": "RESPONDENT",
+      "text": "खाती हैं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 41,
+      "speaker": "CLINICIAN",
+      "text": "हाँ कभी ऐसा हुआ कि 6 मेंने में अचानक से आपका बहुत ज़्यादे वजन कम हो गया हो?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 42,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 43,
+      "speaker": "CLINICIAN",
+      "text": "बुखार, कमजोडी काफ़ी लम्बे समय से?",
+      "entities": [
+        {
+          "text": "बुखार",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "कमजोडी",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 7,
+          "end": 13
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"बुखार\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}, {\"text\": \"कमजोडी\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 44,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 45,
+      "speaker": "CLINICIAN",
+      "text": "कोई ऐसा घाउ अगर हुआ है जो ठीक ना ओरा हो?",
+      "entities": [
+        {
+          "text": "घाउ",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 8,
+          "end": 11
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"घाउ\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 46,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 47,
+      "speaker": "CLINICIAN",
+      "text": "बॉड़ी में कहीं कोई गांट, कोई सूजन बहुत लम्बे समय से हो?",
+      "entities": [
+        {
+          "text": "गांट",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 19,
+          "end": 23
+        },
+        {
+          "text": "सूजन",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 29,
+          "end": 33
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"गांट\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}, {\"text\": \"सूजन\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 48,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 49,
+      "speaker": "CLINICIAN",
+      "text": "कोई एसा ढर्द हो रा है लेकिन पता नहीं कि क्यों ढर्द हों रा है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 50,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 51,
+      "speaker": "CLINICIAN",
+      "text": "कहीं से खून आ रहा हो सरीर में?",
+      "entities": [
+        {
+          "text": "खून",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 8,
+          "end": 11
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"खून\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 52,
+      "speaker": "RESPONDENT",
+      "text": "लंबे समय से कोई बिमारasında है कि नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 53,
+      "speaker": "CLINICIAN",
+      "text": "मुँ क्ोलने में कोई समस्या हो रहा है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 54,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 55,
+      "speaker": "CLINICIAN",
+      "text": "मुँ में कहीं सफेद, patches वगरा या लाल ऐसा तो कुछ नहीं है?",
+      "entities": [
+        {
+          "text": "मुँ",
+          "label": "Anatomical Site",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "text": "सफेद",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 13,
+          "end": 17
+        },
+        {
+          "text": "patches",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 19,
+          "end": 26
+        },
+        {
+          "text": "लाल",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 35,
+          "end": 38
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"मुँ\", \"label\": \"Anatomical Site\", \"assertion\": \"PRESENT\"}, {\"text\": \"सफेद\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}, {\"text\": \"patches\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}, {\"text\": \"लाल\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 56,
+      "speaker": "RESPONDENT",
+      "text": "मुँ में कोई ग़ाओ वगरा?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 57,
+      "speaker": "CLINICIAN",
+      "text": "कुछ चबाने या निगलने में दिक्कत तो नहीं होता है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 58,
+      "speaker": "RESPONDENT",
+      "text": "छाती में कोई गाट वगरा?",
+      "entities": [
+        {
+          "text": "छाती",
+          "label": "Anatomical Site",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 4
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"छाती\", \"label\": \"Anatomical Site\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 59,
+      "speaker": "CLINICIAN",
+      "text": "निपल से कोई डिस्चार्ज वगरा तो नहीं हाता है?",
+      "entities": [
+        {
+          "text": "निपल",
+          "label": "Anatomical Site",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "डिस्चार्ज",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 12,
+          "end": 21
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"निपल\", \"label\": \"Anatomical Site\", \"assertion\": \"PRESENT\"}, {\"text\": \"डिस्चार्ज\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 60,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 61,
+      "speaker": "CLINICIAN",
+      "text": "ब्रेस्ट का जो भी सेप, साइज है, इसमें तो कोई changes तो नहीं है?",
+      "entities": [
+        {
+          "text": "सेप",
+          "label": "Anatomical Site",
+          "assertion": "PRESENT",
+          "start": 17,
+          "end": 20
+        },
+        {
+          "text": "साइज",
+          "label": "Lab/Measurement",
+          "assertion": "PRESENT",
+          "start": 22,
+          "end": 26
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"सेप\", \"label\": \"Anatomical Site\", \"assertion\": \"PRESENT\"}, {\"text\": \"साइज\", \"label\": \"Lab/Measurement\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 62,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 63,
+      "speaker": "CLINICIAN",
+      "text": "ब्रेस्ट में तो कभी दर्द नहीं होता है, periods के टाइम में?",
+      "entities": [
+        {
+          "text": "ब्रेस्ट",
+          "label": "Anatomical Site",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 7
+        },
+        {
+          "text": "दर्द",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 19,
+          "end": 23
+        },
+        {
+          "text": "periods",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 38,
+          "end": 45
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"ब्रेस्ट\", \"label\": \"Anatomical Site\", \"assertion\": \"PRESENT\"}, {\"text\": \"दर्द\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}, {\"text\": \"periods\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 64,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 65,
+      "speaker": "CLINICIAN",
+      "text": "कोई अबनॉर्मल ब्लीडिंग वगरा हुआ है?",
+      "entities": [
+        {
+          "text": "ब्लीडिंग",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 13,
+          "end": 21
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"ब्लीडिंग\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 66,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 67,
+      "speaker": "CLINICIAN",
+      "text": "कोई ऐसा बैजाइनल डिस्चार्ज हो रहा हो, जिसमें से गंदी स्मैल आती हो, ऐसा तो कुछ भी नहीं है?",
+      "entities": [
+        {
+          "text": "बैजाइनल डिस्चार्ज",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 8,
+          "end": 25
+        },
+        {
+          "text": "गंदी स्मैल",
+          "label": "Symptom",
+          "assertion": "ABSENT",
+          "start": 47,
+          "end": 57
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"बैजाइनल डिस्चार्ज\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}, {\"text\": \"गंदी स्मैल\", \"label\": \"Symptom\", \"assertion\": \"ABSENT\"}]}"
+    },
+    {
+      "turn_index": 68,
+      "speaker": "RESPONDENT",
+      "text": "कभी",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 69,
+      "speaker": "CLINICIAN",
+      "text": "सर्वाइकल स्क्रीनिंग वगरा करा है, पैप स्मेर वगरा जाज करा है अंदर से?",
+      "entities": [
+        {
+          "text": "सर्वाइकल स्क्रीनिंग",
+          "label": "Test/Investigation",
+          "assertion": "ORDERED",
+          "start": 0,
+          "end": 19
+        },
+        {
+          "text": "पैप स्मेर",
+          "label": "Test/Investigation",
+          "assertion": "ORDERED",
+          "start": 33,
+          "end": 42
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"सर्वाइकल स्क्रीनिंग\", \"label\": \"Test/Investigation\", \"assertion\": \"ORDERED\"}, {\"text\": \"पैप स्मेर\", \"label\": \"Test/Investigation\", \"assertion\": \"ORDERED\"}]}"
+    },
+    {
+      "turn_index": 70,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 71,
+      "speaker": "CLINICIAN",
+      "text": "लंबे समय से खासी तो नहीं आ रहा है?",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 72,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 73,
+      "speaker": "CLINICIAN",
+      "text": "सांस लेने में दिक्कत?",
+      "entities": [
+        {
+          "text": "सांस लेने में दिक्कत",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 20
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"सांस लेने में दिक्कत\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 74,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    },
+    {
+      "turn_index": 75,
+      "speaker": "CLINICIAN",
+      "text": "सीने में दर्द?",
+      "entities": [
+        {
+          "text": "सीने में दर्द",
+          "label": "Symptom",
+          "assertion": "PRESENT",
+          "start": 0,
+          "end": 13
+        }
+      ],
+      "raw_response": "{\"entities\": [{\"text\": \"सीने में दर्द\", \"label\": \"Symptom\", \"assertion\": \"PRESENT\"}]}"
+    },
+    {
+      "turn_index": 76,
+      "speaker": "RESPONDENT",
+      "text": "नहीं",
+      "entities": [],
+      "raw_response": "{\"entities\": []}"
+    }
+  ]
+}

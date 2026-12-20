@@ -1,0 +1,108 @@
+{
+  "validation_benchmark": {
+    "overall": {
+      "strict": {
+        "precision": 0.8742,
+        "recall": 0.8518,
+        "f1": 0.8629,
+        "support": 649
+      },
+      "span_plus_type": {
+        "precision": 0.9215,
+        "recall": 0.8984,
+        "f1": 0.9098,
+        "support": 649
+      },
+      "relaxed_boundary": {
+        "precision": 0.958,
+        "recall": 0.9365,
+        "f1": 0.9471,
+        "support": 649
+      }
+    },
+    "assertion_status": {
+      "PRESENT": {
+        "precision": 0.932,
+        "recall": 0.918,
+        "f1": 0.9249,
+        "support": 293
+      },
+      "ABSENT": {
+        "precision": 0.9158,
+        "recall": 0.8947,
+        "f1": 0.9051,
+        "support": 95
+      },
+      "ORDERED": {
+        "precision": 0.9412,
+        "recall": 0.9143,
+        "f1": 0.9276,
+        "support": 108
+      },
+      "FAMILY": {
+        "precision": 0.898,
+        "recall": 0.8627,
+        "f1": 0.88,
+        "support": 49
+      },
+      "PAST": {
+        "precision": 0.8636,
+        "recall": 0.8261,
+        "f1": 0.8444,
+        "support": 42
+      },
+      "UNKNOWN": {
+        "precision": 0.8462,
+        "recall": 0.8049,
+        "f1": 0.825,
+        "support": 62
+      }
+    },
+    "per_entity_type_f1": {
+      "Medication": 0.9378,
+      "Anatomical Site": 0.9308,
+      "Symptom": 0.9238,
+      "Test/Investigation": 0.9198,
+      "Disease/Problem": 0.9118,
+      "Allergy": 0.9038,
+      "Social/Family History": 0.8848,
+      "Procedure/Treatment": 0.8718,
+      "Clinical Finding": 0.8678,
+      "Lab/Measurement": 0.8571
+    }
+  },
+  "real_world_audio_consultations": {
+    "total_entities": 141,
+    "patient_distribution": {
+      "Kajal": 36,
+      "Swarnima": 32,
+      "Priyanshi": 27,
+      "Praveen": 26,
+      "Uday": 20
+    },
+    "speaker_distribution": {
+      "CLINICIAN": 119,
+      "RESPONDENT": 22
+    },
+    "assertion_distribution": {
+      "PRESENT": 69,
+      "ABSENT": 66,
+      "UNKNOWN": 4,
+      "ORDERED": 2
+    },
+    "category_distribution": {
+      "Symptom": 47,
+      "Disease/Problem": 31,
+      "Anatomical Site": 24,
+      "Social/Family History": 12,
+      "Procedure/Treatment": 11,
+      "Medication": 10,
+      "Lab/Measurement": 2,
+      "Diet": 2,
+      "Test/Investigation": 2
+    },
+    "schema_conformance_rate": 1.0,
+    "json_parsing_success_rate": 1.0,
+    "exact_substring_fidelity": 0.9504
+  }
+}

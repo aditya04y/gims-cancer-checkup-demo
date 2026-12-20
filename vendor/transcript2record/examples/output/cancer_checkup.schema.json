@@ -1,0 +1,757 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "record",
+  "type": "object",
+  "properties": {
+    "form_id": {
+      "description": "ID",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cr_no": {
+      "description": "CR No",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "form_date": {
+      "description": "Date",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/\\d{4}$"
+    },
+    "participant_code": {
+      "description": "Participant code (handwritten at top, e.g. Pt-2)",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "name": {
+      "description": "Name",
+      "type": [
+        "string"
+      ]
+    },
+    "age": {
+      "description": "Age",
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 120
+    },
+    "dob": {
+      "description": "DOB",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/\\d{4}$"
+    },
+    "sex": {
+      "description": "Sex",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "M",
+        "F",
+        "T",
+        "U",
+        null
+      ]
+    },
+    "education": {
+      "description": "Education",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "occupation": {
+      "description": "Occupation",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "marital_status": {
+      "description": "Marital Status",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Single",
+        "Married",
+        "Widowed",
+        "Divorced/Separated",
+        null
+      ]
+    },
+    "address": {
+      "description": "Address",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "self_mobile_no": {
+      "description": "Mob",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[6-9][0-9]{9}$"
+    },
+    "foh_name": {
+      "description": "Father's/Husband's Name",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "foh_mobile_no": {
+      "description": "Mob",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[6-9][0-9]{9}$"
+    },
+    "monthly_fam_income": {
+      "description": "Monthly Family Income",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "health_insurance": {
+      "description": "Health Insurance Ayushman/ESIC/Other",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Ayushman",
+        "ESIC",
+        "Other",
+        "None",
+        null
+      ]
+    },
+    "health_insurance_other": {
+      "description": "If Other, specify",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "weight": {
+      "description": "Weight",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "height": {
+      "description": "Height",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "bmi": {
+      "description": "BMI",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "pulse": {
+      "description": "Pulse",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "rr": {
+      "description": "RR",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "bp_systolic": {
+      "description": "Systolic",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "bp_diastolic": {
+      "description": "Diastolic",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "past_medical_history": {
+      "description": "Past medical history (Diabetes/Htn/Other)",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "pmh_conditions": {
+      "description": "If yes, specify",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "Diabetes",
+          "Hypertension",
+          "Other"
+        ]
+      }
+    },
+    "pmh_other_specify": {
+      "description": "Other, specify",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pmh_duration": {
+      "description": "Duration",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ever_screened_cancer": {
+      "description": "Ever screened for any cancer (Breast, Oral, Cervical)",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "screened_cancer_types": {
+      "description": "Which cancer(s)",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "Breast",
+          "Oral",
+          "Cervical"
+        ]
+      }
+    },
+    "family_history_cancer": {
+      "description": "Family history of cancer",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "family_history_specify": {
+      "description": "If yes",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "consume_tobacco_or_alcohol": {
+      "description": "Consume Tobacco or Alcohol",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "tobacco_alcohol_duration": {
+      "description": "Duration",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tobacco_use": {
+      "description": "Do you currently use tobacco in any form?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "No",
+        "Smoked",
+        "Smokeless",
+        "Both",
+        null
+      ]
+    },
+    "tobacco_duration": {
+      "description": "Duration of tobacco use",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "<5 years",
+        "5-10 years",
+        ">10 years",
+        null
+      ]
+    },
+    "physical_activity": {
+      "description": "Physical activity level",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Regular",
+        "Occasional",
+        "Sedentary",
+        null
+      ]
+    },
+    "alcohol_consumption": {
+      "description": "Alcohol consumption",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Never",
+        "Occasional",
+        "Regular",
+        null
+      ]
+    },
+    "diet_pattern": {
+      "description": "Dietary habits",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Predominantly vegetarian",
+        "Mixed",
+        null
+      ]
+    },
+    "frequent_fried_processed_food": {
+      "description": "Frequent intake of fried/processed food",
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "fast_food_habit": {
+      "description": "Fast food habit (frequently fast food)",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "unexplained_weight_loss": {
+      "description": "Unexplained weight loss?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "persistent_fever_fatigue": {
+      "description": "Persistent fever or fatigue?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "non_healing_ulcer": {
+      "description": "Any non-healing ulcer or wound?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "lump_or_swelling": {
+      "description": "Any lump or swelling anywhere in the body?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "persistent_pain": {
+      "description": "Persistent pain without known cause?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "bleeding_any_site": {
+      "description": "Bleeding from any site",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "known_chronic_illness": {
+      "description": "Known chronic illness (DM/HTN/TB)?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "difficulty_opening_mouth": {
+      "description": "Difficulty in opening mouth?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "white_or_red_patch_mouth": {
+      "description": "White or red patch in mouth?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "description": "Ulcer in mouth lasting >2 weeks?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    },
+    "difficulty_chewing_swallowing": {
+      "description": "Difficulty in chewing or swallowing?",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "Y",
+        "N",
+        null
+      ]
+    }
+  },
+  "required": [
+    "form_id",
+    "cr_no",
+    "form_date",
+    "participant_code",
+    "name",
+    "age",
+    "dob",
+    "sex",
+    "education",
+    "occupation",
+    "marital_status",
+    "address",
+    "self_mobile_no",
+    "foh_name",
+    "foh_mobile_no",
+    "monthly_fam_income",
+    "health_insurance",
+    "health_insurance_other",
+    "weight",
+    "height",
+    "bmi",
+    "pulse",
+    "rr",
+    "bp_systolic",
+    "bp_diastolic",
+    "past_medical_history",
+    "pmh_conditions",
+    "pmh_other_specify",
+    "pmh_duration",
+    "ever_screened_cancer",
+    "screened_cancer_types",
+    "family_history_cancer",
+    "family_history_specify",
+    "consume_tobacco_or_alcohol",
+    "tobacco_alcohol_duration",
+    "tobacco_use",
+    "tobacco_duration",
+    "physical_activity",
+    "alcohol_consumption",
+    "diet_pattern",
+    "frequent_fried_processed_food",
+    "fast_food_habit",
+    "unexplained_weight_loss",
+    "persistent_fever_fatigue",
+    "non_healing_ulcer",
+    "lump_or_swelling",
+    "persistent_pain",
+    "bleeding_any_site",
+    "known_chronic_illness",
+    "difficulty_opening_mouth",
+    "white_or_red_patch_mouth",
+    "mouth_ulcer_over_2_weeks",
+    "difficulty_chewing_swallowing"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "health_insurance": {
+            "enum": [
+              "Other"
+            ]
+          }
+        },
+        "required": [
+          "health_insurance"
+        ]
+      },
+      "else": {
+        "properties": {
+          "health_insurance_other": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "past_medical_history": {
+            "enum": [
+              "Y"
+            ]
+          }
+        },
+        "required": [
+          "past_medical_history"
+        ]
+      },
+      "else": {
+        "properties": {
+          "pmh_conditions": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "pmh_conditions": {
+            "type": "array",
+            "contains": {
+              "enum": [
+                "Other"
+              ]
+            }
+          }
+        },
+        "required": [
+          "pmh_conditions"
+        ]
+      },
+      "else": {
+        "properties": {
+          "pmh_other_specify": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "past_medical_history": {
+            "enum": [
+              "Y"
+            ]
+          }
+        },
+        "required": [
+          "past_medical_history"
+        ]
+      },
+      "else": {
+        "properties": {
+          "pmh_duration": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ever_screened_cancer": {
+            "enum": [
+              "Y"
+            ]
+          }
+        },
+        "required": [
+          "ever_screened_cancer"
+        ]
+      },
+      "else": {
+        "properties": {
+          "screened_cancer_types": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "family_history_cancer": {
+            "enum": [
+              "Y"
+            ]
+          }
+        },
+        "required": [
+          "family_history_cancer"
+        ]
+      },
+      "else": {
+        "properties": {
+          "family_history_specify": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "consume_tobacco_or_alcohol": {
+            "enum": [
+              "Y"
+            ]
+          }
+        },
+        "required": [
+          "consume_tobacco_or_alcohol"
+        ]
+      },
+      "else": {
+        "properties": {
+          "tobacco_alcohol_duration": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "tobacco_use": {
+            "enum": [
+              "Smoked",
+              "Smokeless",
+              "Both"
+            ]
+          }
+        },
+        "required": [
+          "tobacco_use"
+        ]
+      },
+      "else": {
+        "properties": {
+          "tobacco_duration": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

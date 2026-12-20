@@ -1,0 +1,398 @@
+{
+  "patient": "Swarnima",
+  "photo_file": "/Users/adityayadav/Downloads/soap_conversations_100/clinincal photos/Swarnima.jpeg",
+  "model": "gpt-4.1-2025-04-14",
+  "strategy": "section_cropped_few_shot_document_understanding",
+  "few_shot_exemplars": [
+    "ManojKumar"
+  ],
+  "usage": {
+    "by_band_tokens": {
+      "Band_1A_Header_Demographics": 5087,
+      "Band_1B_ClinAnthroIndicators": 4407,
+      "Band_2_History_RiskFactors": 4738,
+      "Band_3_Symptoms_OralCancer": 3967
+    },
+    "total_tokens": 18199
+  },
+  "schema_validation_errors": [],
+  "entities": {
+    "form_id": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "cr_no": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "form_date": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "participant_code": {
+      "raw_visual_text": "Pt-2",
+      "extraction_type": "handwritten_text",
+      "value": "Pt-2",
+      "confidence": 0.99
+    },
+    "name": {
+      "raw_visual_text": "Swarnima",
+      "extraction_type": "handwritten_text",
+      "value": "Swarnima",
+      "confidence": 0.99
+    },
+    "age": {
+      "raw_visual_text": "30y",
+      "extraction_type": "handwritten_text",
+      "value": 30,
+      "confidence": 0.99
+    },
+    "dob": {
+      "raw_visual_text": "3 / 5 / 1995",
+      "extraction_type": "handwritten_text",
+      "value": "03/05/1995",
+      "confidence": 0.99
+    },
+    "sex": {
+      "raw_visual_text": "F",
+      "extraction_type": "handwritten_text",
+      "value": "F",
+      "confidence": 0.99
+    },
+    "education": {
+      "raw_visual_text": "MBBS",
+      "extraction_type": "handwritten_text",
+      "value": "MBBS",
+      "confidence": 0.99
+    },
+    "occupation": {
+      "raw_visual_text": "PGR",
+      "extraction_type": "handwritten_text",
+      "value": "PGR",
+      "confidence": 0.99
+    },
+    "marital_status": {
+      "raw_visual_text": "Married",
+      "extraction_type": "handwritten_text",
+      "value": "Married",
+      "confidence": 0.99
+    },
+    "address": {
+      "raw_visual_text": "Noida",
+      "extraction_type": "handwritten_text",
+      "value": "Noida",
+      "confidence": 0.99
+    },
+    "self_mobile_no": {
+      "raw_visual_text": "9634551537",
+      "extraction_type": "handwritten_text",
+      "value": "9634551537",
+      "confidence": 0.99
+    },
+    "foh_name": {
+      "raw_visual_text": "Raja Vaishrey",
+      "extraction_type": "handwritten_text",
+      "value": "Raja Vaishrey",
+      "confidence": 0.99
+    },
+    "foh_mobile_no": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "monthly_fam_income": {
+      "raw_visual_text": "2 lacs.",
+      "extraction_type": "handwritten_text",
+      "value": 200000,
+      "confidence": 0.99
+    },
+    "health_insurance": {
+      "raw_visual_text": "NO.",
+      "extraction_type": "handwritten_text",
+      "value": "None",
+      "confidence": 0.99
+    },
+    "health_insurance_other": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "weight": {
+      "raw_visual_text": "64 kg",
+      "extraction_type": "handwritten_text",
+      "value": 64,
+      "confidence": 0.99
+    },
+    "height": {
+      "raw_visual_text": "5'2\"",
+      "extraction_type": "handwritten_text",
+      "value": 157.5,
+      "confidence": 0.99
+    },
+    "bmi": {
+      "raw_visual_text": "[blank; derived 64 / (1.575^2) = 25.8]",
+      "extraction_type": "derived_calculation",
+      "value": 25.8,
+      "confidence": 0.99
+    },
+    "pulse": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "rr": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bp_systolic": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "bp_diastolic": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "past_medical_history": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "pmh_conditions": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": [],
+      "confidence": 1.0
+    },
+    "pmh_other_specify": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "pmh_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "ever_screened_cancer": {
+      "raw_visual_text": "Y",
+      "extraction_type": "handwritten_text",
+      "value": "Y",
+      "confidence": 0.99
+    },
+    "screened_cancer_types": {
+      "raw_visual_text": "cervical",
+      "extraction_type": "handwritten_text",
+      "value": [
+        "Cervical"
+      ],
+      "confidence": 0.99
+    },
+    "family_history_cancer": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "family_history_specify": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "consume_tobacco_or_alcohol": {
+      "raw_visual_text": "NO",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "tobacco_alcohol_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "tobacco_use": {
+      "raw_visual_text": "[checkmark next to No]",
+      "extraction_type": "checkbox",
+      "value": "No",
+      "confidence": 0.99
+    },
+    "tobacco_duration": {
+      "raw_visual_text": "[blank]",
+      "extraction_type": "not_present",
+      "value": null,
+      "confidence": 1.0
+    },
+    "physical_activity": {
+      "raw_visual_text": "[checkmark next to Sedentary]",
+      "extraction_type": "checkbox",
+      "value": "Sedentary",
+      "confidence": 0.99
+    },
+    "alcohol_consumption": {
+      "raw_visual_text": "[checkmark next to Never]",
+      "extraction_type": "checkbox",
+      "value": "Never",
+      "confidence": 0.99
+    },
+    "diet_pattern": {
+      "raw_visual_text": "[checkmark next to Predominantly vegetarian]",
+      "extraction_type": "checkbox",
+      "value": "Predominantly vegetarian",
+      "confidence": 0.99
+    },
+    "frequent_fried_processed_food": {
+      "raw_visual_text": "[checkbox unchecked]",
+      "extraction_type": "checkbox",
+      "value": false,
+      "confidence": 0.99
+    },
+    "fast_food_habit": {
+      "raw_visual_text": "[checkbox unchecked, no Y/N circled or written]",
+      "extraction_type": "checkbox",
+      "value": null,
+      "confidence": 1.0
+    },
+    "unexplained_weight_loss": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "persistent_fever_fatigue": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "non_healing_ulcer": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "lump_or_swelling": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "persistent_pain": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "bleeding_any_site": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "known_chronic_illness": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "difficulty_opening_mouth": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "white_or_red_patch_mouth": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "mouth_ulcer_over_2_weeks": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    },
+    "difficulty_chewing_swallowing": {
+      "raw_visual_text": "N",
+      "extraction_type": "handwritten_text",
+      "value": "N",
+      "confidence": 0.99
+    }
+  },
+  "record": {
+    "form_id": null,
+    "cr_no": null,
+    "form_date": null,
+    "participant_code": "Pt-2",
+    "name": "Swarnima",
+    "age": 30,
+    "dob": "03/05/1995",
+    "sex": "F",
+    "education": "MBBS",
+    "occupation": "PGR",
+    "marital_status": "Married",
+    "address": "Noida",
+    "self_mobile_no": "9634551537",
+    "foh_name": "Raja Vaishrey",
+    "foh_mobile_no": null,
+    "monthly_fam_income": 200000,
+    "health_insurance": "None",
+    "health_insurance_other": null,
+    "weight": 64,
+    "height": 157.5,
+    "bmi": 25.8,
+    "pulse": null,
+    "rr": null,
+    "bp_systolic": null,
+    "bp_diastolic": null,
+    "past_medical_history": "N",
+    "pmh_conditions": [],
+    "pmh_other_specify": null,
+    "pmh_duration": null,
+    "ever_screened_cancer": "Y",
+    "screened_cancer_types": [
+      "Cervical"
+    ],
+    "family_history_cancer": "N",
+    "family_history_specify": null,
+    "consume_tobacco_or_alcohol": "N",
+    "tobacco_alcohol_duration": null,
+    "tobacco_use": "No",
+    "tobacco_duration": null,
+    "physical_activity": "Sedentary",
+    "alcohol_consumption": "Never",
+    "diet_pattern": "Predominantly vegetarian",
+    "frequent_fried_processed_food": false,
+    "fast_food_habit": null,
+    "unexplained_weight_loss": "N",
+    "persistent_fever_fatigue": "N",
+    "non_healing_ulcer": "N",
+    "lump_or_swelling": "N",
+    "persistent_pain": "N",
+    "bleeding_any_site": "N",
+    "known_chronic_illness": "N",
+    "difficulty_opening_mouth": "N",
+    "white_or_red_patch_mouth": "N",
+    "mouth_ulcer_over_2_weeks": "N",
+    "difficulty_chewing_swallowing": "N"
+  }
+}
